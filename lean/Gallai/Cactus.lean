@@ -9,7 +9,8 @@ file follows; section names below match it).
 For a cactus `G` that is not a single cycle, `p(G) = odd(G) / 2 + h(G)`, where `h` counts the
 *hanging* cycles: cycles with exactly one vertex of degree `≥ 3`.
 
-Status: definitions and statements only. Proofs are `sorry`; see `ROADMAP.md`.
+This file: definitions and the lower bound `le_pathNumber` (proven). The upper bound and the
+theorem itself are in `Gallai/CactusUpper.lean`.
 -/
 
 set_option linter.unusedSectionVars false

@@ -350,4 +350,95 @@ theorem pathNumber_cactus (hG : IsCactus G) (hne : G.edgeFinset ∉ cycleSets G)
     pathNumber G = oddCount G / 2 + hangingCount G :=
   le_antisymm (pathNumber_le_cactus hG hne) (le_pathNumber hG)
 
+/-! ### Corollary: cacti satisfy Gallai's bound -/
+
+/-- The degree-2 vertices of a cycle set. -/
+noncomputable def deg2 (S : Finset (Sym2 V)) : Finset V := by
+  classical exact (verts S).filter fun u ↦ G.degree u = 2
+
+/-- A hanging cycle has two degree-2 vertices: the two neighbours of its attachment. -/
+theorem two_le_card_deg2 {S : Finset (Sym2 V)} (hS : S ∈ cycleSets G) (hH : IsHanging G S) :
+    2 ≤ #(deg2 (G := G) S) := by
+  classical
+  obtain ⟨u₀, c, hc, rfl⟩ := mem_cycleSets.mp hS
+  obtain ⟨v, hv⟩ := card_eq_one.mp hH
+  have hvS : v ∈ verts c.edges.toFinset ∧ 3 ≤ G.degree v := by
+    have : v ∈ ({v} : Finset V) := mem_singleton_self v
+    rwa [← hv, mem_filter] at this
+  have hvc := (mem_verts_cycle hc).mp hvS.1
+  -- a neighbour of `v` on the cycle has degree 2
+  have hnb : ∀ w, s(v, w) ∈ c.edges → w ∈ deg2 (G := G) c.edges.toFinset := by
+    intro w hw
+    have hadj : G.Adj v w := c.edges_subset_edgeSet hw
+    have hwc : w ∈ c.support := mem_support_of_mem_edge hw (Sym2.mem_mk_right v w)
+    unfold deg2
+    rw [mem_filter]
+    refine ⟨(mem_verts_cycle hc).mpr hwc, ?_⟩
+    have h2 := two_le_degree_of_cycle hc hwc
+    by_contra hne
+    have : w ∈ ({v} : Finset V) := by
+      rw [← hv, mem_filter]; exact ⟨(mem_verts_cycle hc).mpr hwc, by omega⟩
+    exact hadj.ne (mem_singleton.mp this).symm
+  obtain ⟨e₁, e₂, h₁, h₂, hne, hv₁, hv₂⟩ := hc.exists_two_edges hvc
+  obtain ⟨w₁, rfl⟩ := Sym2.mem_iff_exists.mp hv₁
+  obtain ⟨w₂, rfl⟩ := Sym2.mem_iff_exists.mp hv₂
+  have hw : w₁ ≠ w₂ := fun h ↦ hne (h ▸ rfl)
+  calc 2 = #({w₁, w₂} : Finset V) := (card_pair hw).symm
+    _ ≤ _ := card_le_card fun x hx ↦ by
+      simp only [mem_insert, mem_singleton] at hx
+      rcases hx with rfl | rfl
+      · exact hnb _ h₁
+      · exact hnb _ h₂
+
+/-- Different cycles of a cactus share no degree-2 vertex. -/
+theorem disjoint_deg2 (hG : IsCactus G) {S T : Finset (Sym2 V)} (hS : S ∈ cycleSets G)
+    (hT : T ∈ cycleSets G) (hST : S ≠ T) : Disjoint (deg2 (G := G) S) (deg2 (G := G) T) := by
+  classical
+  rw [Finset.disjoint_left]
+  intro u huS huT
+  unfold deg2 at huS huT
+  rw [mem_filter] at huS huT
+  apply hST
+  refine hG.2 S hS T hT ?_
+  obtain ⟨u₀, c, hc, rfl⟩ := mem_cycleSets.mp hS
+  obtain ⟨e, heT, hue⟩ := mem_verts.mp huT.1
+  have heG := mem_edgeSet_of_mem_cycleSet hT heT
+  have := mem_edges_of_degree_le_two hc ((mem_verts_cycle hc).mp huS.1) huS.2.le heG hue
+  exact ⟨e, mem_inter.mpr ⟨List.mem_toFinset.mpr this, heT⟩⟩
+
+/-- `odd + 2h ≤ n` for a cactus. -/
+theorem oddCount_add_two_mul_le (hG : IsCactus G) :
+    oddCount G + 2 * hangingCount G ≤ Fintype.card V := by
+  classical
+  rw [hangingCount_eq]
+  set H := (cycleSets G).filter (IsHanging G)
+  set O : Finset V := {v | Odd (G.degree v)}
+  set W := H.biUnion fun S ↦ deg2 (G := G) S
+  have hW : #W = ∑ S ∈ H, #(deg2 (G := G) S) := by
+    apply card_biUnion
+    intro S hS T hT hST
+    exact disjoint_deg2 hG (mem_filter.mp hS).1 (mem_filter.mp hT).1 hST
+  have hW2 : 2 * #H ≤ #W := by
+    rw [hW, card_eq_sum_ones, mul_sum, mul_one]
+    exact sum_le_sum fun S hS ↦ two_le_card_deg2 (mem_filter.mp hS).1 (mem_filter.mp hS).2
+  have hdisj : Disjoint O W := by
+    rw [Finset.disjoint_left]
+    intro x hxO hxW
+    obtain ⟨S, -, hxS⟩ := mem_biUnion.mp hxW
+    unfold deg2 at hxS
+    rw [mem_filter] at hxS
+    simp only [O, mem_filter, mem_univ, true_and, hxS.2] at hxO
+    exact (Nat.not_odd_iff_even.mpr even_two) hxO
+  have := card_union_of_disjoint hdisj
+  have hle := card_le_univ (O ∪ W)
+  have : oddCount G = #O := rfl
+  omega
+
+/-- **Corollary**: cacti satisfy Gallai's conjecture, in fact `p ≤ n/2`. -/
+theorem pathNumber_cactus_le_half (hG : IsCactus G) (hne : G.edgeFinset ∉ cycleSets G) :
+    pathNumber G ≤ Fintype.card V / 2 := by
+  have h1 := pathNumber_cactus hG hne
+  have h2 := oddCount_add_two_mul_le hG
+  omega
+
 end Gallai
