@@ -114,6 +114,78 @@ theorem card_odd_le : oddCount G ≤ 2 * D.paths.length := by
     _ = 2 * D.paths.length := by
       simp [List.length_flatMap, mul_comm]
 
+/-! ### Counting path ends -/
+
+/-- All path ends, with multiplicity: each path with two distinct ends contributes both. -/
+def endList : List V := D.paths.flatMap fun P ↦ if P.s ≠ P.t then [P.s, P.t] else []
+
+/-- `ends x`: how many paths end at `x`. -/
+def ends (x : V) : ℕ := D.endList.count x
+
+theorem endList_length_le : D.endList.length ≤ 2 * D.paths.length := by
+  rw [endList, List.length_flatMap]
+  have : ∀ P ∈ D.paths, (if P.s ≠ P.t then [P.s, P.t] else []).length ≤ 2 := by
+    intro P _; split_ifs <;> simp
+  calc (D.paths.map fun P ↦ (if P.s ≠ P.t then [P.s, P.t] else []).length).sum
+      ≤ (D.paths.map fun _ ↦ 2).sum := List.sum_le_sum (by simpa using this)
+    _ = 2 * D.paths.length := by simp [mul_comm]
+
+theorem mem_endList_iff (x : V) :
+    x ∈ D.endList ↔ ∃ P ∈ D.paths, P.s ≠ P.t ∧ (x = P.s ∨ x = P.t) := by
+  simp only [endList, List.mem_flatMap]
+  refine exists_congr fun P ↦ and_congr_right fun _ ↦ ?_
+  split_ifs with h <;> simp [h]
+
+theorem sum_ends : ∑ x, D.ends x = D.endList.length := by
+  calc ∑ x, D.ends x = ∑ x, (D.endList : Multiset V).count x := by simp [ends]
+    _ = ∑ x ∈ (D.endList : Multiset V).toFinset, (D.endList : Multiset V).count x :=
+        (Finset.sum_subset (subset_univ _) fun x _ hx ↦
+          by simpa using List.count_eq_zero_of_not_mem (by simpa using hx)).symm
+    _ = D.endList.length := by simp
+
+omit [Fintype V] [DecidableRel G.Adj] in
+/-- Per path: ends at `x` have the parity of the path edges at `x`. -/
+theorem count_ends_mod_two (P : GPath G) (x : V) :
+    (if P.s ≠ P.t then [P.s, P.t] else []).count x % 2 =
+      (P.walk.edges.countP fun e ↦ x ∈ e) % 2 := by
+  have hpar := P.isPath.isTrail.even_countP_edges_iff x
+  rw [Nat.even_iff] at hpar
+  by_cases hst : P.s = P.t
+  · have h0 : (P.walk.edges.countP fun e ↦ x ∈ e) % 2 = 0 := hpar.mpr fun h ↦ absurd hst h
+    rw [if_neg (not_not.mpr hst), h0]
+    simp
+  · rw [if_pos hst]
+    have hst' : P.t ≠ P.s := Ne.symm hst
+    by_cases hs : x = P.s
+    · have h1 : (P.walk.edges.countP fun e ↦ x ∈ e) % 2 = 1 := by
+        have : ¬ (P.walk.edges.countP fun e ↦ x ∈ e) % 2 = 0 := fun h ↦ (hpar.mp h hst).1 hs
+        omega
+      rw [h1, hs]
+      simp [List.count_cons, hst']
+    · by_cases ht : x = P.t
+      · have h1 : (P.walk.edges.countP fun e ↦ x ∈ e) % 2 = 1 := by
+          have : ¬ (P.walk.edges.countP fun e ↦ x ∈ e) % 2 = 0 := fun h ↦ (hpar.mp h hst).2 ht
+          omega
+        rw [h1, ht]
+        simp [List.count_cons, hst]
+      · have h0 : (P.walk.edges.countP fun e ↦ x ∈ e) % 2 = 0 := hpar.mpr fun _ ↦ ⟨hs, ht⟩
+        rw [h0]
+        simp [Ne.symm hs, Ne.symm ht]
+
+omit [Fintype V] [DecidableEq V] [DecidableRel G.Adj] in
+theorem sum_mod_two {α : Type*} (l : List α) (f g : α → ℕ) (h : ∀ a ∈ l, f a % 2 = g a % 2) :
+    (l.map f).sum % 2 = (l.map g).sum % 2 := by
+  induction l with
+  | nil => rfl
+  | cons a l ih =>
+    simp only [List.map_cons, List.sum_cons]
+    rw [Nat.add_mod, h a (by simp), ih (fun b hb ↦ h b (by simp [hb])), ← Nat.add_mod]
+
+/-- Ends at `x` have the parity of the degree of `x`. -/
+theorem ends_mod_two (x : V) : D.ends x % 2 = G.degree x % 2 := by
+  rw [D.degree_eq_sum x, ends, endList, List.count_flatMap]
+  exact sum_mod_two _ _ _ fun P _ ↦ count_ends_mod_two P x
+
 end PathDecomposition
 
 omit [Fintype V] [DecidableEq V] [DecidableRel G.Adj] in
