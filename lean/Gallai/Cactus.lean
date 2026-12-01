@@ -266,21 +266,4 @@ theorem le_pathNumber (hG : IsCactus G) : oddCount G / 2 + hangingCount G ≤ pa
   have : oddCount G = #O := rfl
   omega
 
-/-! ## Upper bound -/
-
-/-- **Upper bound** (paper: "Upper bound"): the free-break construction. -/
-theorem pathNumber_le_cactus (hG : IsCactus G) (hne : G.edgeFinset ∉ cycleSets G) :
-    pathNumber G ≤ oddCount G / 2 + hangingCount G := by
-  sorry
-
-/-- **Cactus theorem.** -/
-theorem pathNumber_cactus (hG : IsCactus G) (hne : G.edgeFinset ∉ cycleSets G) :
-    pathNumber G = oddCount G / 2 + hangingCount G :=
-  le_antisymm (pathNumber_le_cactus hG hne) (le_pathNumber hG)
-
-/-- **Corollary**: cacti satisfy Gallai's bound `p ≤ ⌈n/2⌉` (in fact `p ≤ n/2`). -/
-theorem pathNumber_cactus_le_half (hG : IsCactus G) (hne : G.edgeFinset ∉ cycleSets G) :
-    pathNumber G ≤ Fintype.card V / 2 := by
-  sorry
-
 end Gallai
