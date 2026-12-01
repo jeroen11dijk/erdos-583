@@ -52,12 +52,14 @@ def Follows {a b : V} (p : G.Walk a b) : Prop :=
   ∀ u ∈ p.support, u ≠ a → u ≠ b → ∀ e₁ ∈ p.edges, ∀ e₂ ∈ p.edges, e₁ ≠ e₂ → u ∈ e₁ → u ∈ e₂ →
     T.r u e₁ e₂
 
-theorem Follows.reverse {a b : V} {p : G.Walk a b} (h : T.Follows p) : T.Follows p.reverse := by
+theorem Follows.reverse {T : Transitions G} {a b : V} {p : G.Walk a b} (h : T.Follows p) :
+    T.Follows p.reverse := by
   intro u hu hub hua e₁ he₁ e₂ he₂ hne h₁ h₂
   simp only [Walk.support_reverse, List.mem_reverse, Walk.edges_reverse] at hu he₁ he₂
   exact h u hu hua hub e₁ he₁ e₂ he₂ hne h₁ h₂
 
-theorem Follows.copy {a b a' b' : V} {p : G.Walk a b} (h : T.Follows p) (ha : a = a')
+theorem Follows.copy {T : Transitions G} {a b a' b' : V} {p : G.Walk a b} (h : T.Follows p)
+    (ha : a = a')
     (hb : b = b') : T.Follows (p.copy ha hb) := by
   subst ha hb; simpa using h
 
@@ -127,7 +129,8 @@ namespace Transitions
 variable {G : SimpleGraph V} (T : Transitions G)
 
 /-- Following `T` passes to initial segments of a path. -/
-theorem Follows.takeUntil {a b x : V} {p : G.Walk a b} (hp : p.IsPath) (h : T.Follows p)
+theorem Follows.takeUntil {T : Transitions G} {a b x : V} {p : G.Walk a b} (hp : p.IsPath)
+    (h : T.Follows p)
     (hx : x ∈ p.support) : T.Follows (p.takeUntil x hx) := by
   intro u hu hua hux e₁ he₁ e₂ he₂ hne h₁ h₂
   have he₁' := p.edges_takeUntil_subset_edges hx he₁
@@ -338,6 +341,282 @@ theorem freeCount_restrict [DecidableRel G.Adj] {x y : V} (hxy : x ≠ y)
   have h2 := hsum (fun v ↦ #(T.partners s(x, y) v)) fun v h₁ h₂ ↦ (hout v h₁ h₂).2
   rw [← h1, ← h2, freeCount, freeCount, ← sum_add_distrib, ← sum_add_distrib]
   exact sum_congr rfl fun v _ ↦ T.card_freeAt_restrict _ v
+
+/-! ### The transition theorem -/
+
+/-- A path of `G - e`, read in `G`. -/
+def liftPath (e : Sym2 V) (P : GPath (G.deleteEdges {e})) : GPath G :=
+  ⟨P.s, P.t, P.walk.mapLe (G.deleteEdges_le _), P.isPath.mapLe _⟩
+
+@[simp] theorem liftPath_edges (e : Sym2 V) (P : GPath (G.deleteEdges {e})) :
+    (liftPath e P).walk.edges = P.walk.edges := Walk.edges_mapLe_eq_edges _ _
+
+theorem ne_of_mem_deleteEdges {e f : Sym2 V} (hf : f ∈ (G.deleteEdges {e}).edgeSet) : f ≠ e := by
+  rw [edgeSet_deleteEdges] at hf; exact hf.2
+
+theorem mem_deleteEdges {e f : Sym2 V} :
+    f ∈ (G.deleteEdges {e}).edgeSet ↔ f ∈ G.edgeSet ∧ f ≠ e := by
+  rw [edgeSet_deleteEdges]; rfl
+
+omit [Fintype V] [DecidableEq V] in
+/-- A path with an edge has two different ends. -/
+theorem _root_.Gallai.GPath.ne_of_mem_edges {H : SimpleGraph V} (P : GPath H) {f : Sym2 V}
+    (hf : f ∈ P.walk.edges) : P.s ≠ P.t := by
+  obtain ⟨s, t, p, hp⟩ := P
+  intro hst
+  simp only at hst hf
+  subst hst
+  rw [Walk.isPath_iff_eq_nil] at hp
+  subst hp
+  simp at hf
+
+/-- A path of `G - e` that has `y` as an end, turned around to start at `y`. -/
+theorem exists_from {e : Sym2 V} (P : GPath (G.deleteEdges {e}))
+    (hf : (T.restrict e).Follows P.walk) {y : V} (hy : y = P.s ∨ y = P.t) :
+    ∃ (w : V) (R : G.Walk y w), R.IsPath ∧ T.Follows R ∧ R.edges.Perm P.walk.edges ∧
+      (y = P.s → w = P.t) ∧ (y ≠ P.s → w = P.s) := by
+  set Q : G.Walk P.s P.t := P.walk.mapLe (G.deleteEdges_le _)
+  have hQ : Q.IsPath := P.isPath.mapLe _
+  have hQf : T.Follows Q := Follows.mapLe hf
+  have hQe : Q.edges = P.walk.edges := Walk.edges_mapLe_eq_edges _ _
+  by_cases hs : y = P.s
+  · exact ⟨P.t, Q.copy hs.symm rfl, (Walk.isPath_copy _ _ _).mpr hQ,
+      hQf.copy _ _, by rw [Walk.edges_copy, hQe], fun _ ↦ rfl, fun h ↦ absurd hs h⟩
+  · have ht : P.t = y := (hy.resolve_left hs).symm
+    exact ⟨P.s, Q.reverse.copy ht rfl, (Walk.isPath_copy _ _ _).mpr hQ.reverse,
+      hQf.reverse.copy _ _,
+      by rw [Walk.edges_copy, Walk.edges_reverse, hQe]; exact List.reverse_perm _,
+      fun h ↦ absurd h hs, fun _ ↦ rfl⟩
+
+/-- **Transition theorem.** If every cycle has two breaks, there is a path decomposition that
+follows the pairings, with `freeCount / 2` paths. -/
+theorem exists_decomposition (n : ℕ) : ∀ (G : SimpleGraph V) [DecidableRel G.Adj]
+    (T : Transitions G), #G.edgeFinset = n → T.TwoBreaks →
+    ∃ D : PathDecomposition G, (∀ P ∈ D.paths, T.Follows P.walk) ∧
+      2 * D.paths.length = T.freeCount := by
+  induction n using Nat.strong_induction_on with
+  | _ n ih =>
+  intro G _ T hn hT
+  classical
+  by_cases hE : G.edgeFinset = ∅
+  · -- no edges: no paths, no free ends
+    have hnot : ∀ f, f ∉ G.edgeSet := fun f hf ↦ by
+      have : f ∈ G.edgeFinset := mem_edgeFinset.mpr hf
+      simp [hE] at this
+    have hfree : T.freeCount = 0 := by
+      apply sum_eq_zero
+      intro v _
+      rw [card_eq_zero, eq_empty_iff_forall_notMem]
+      intro f hf
+      exact hnot f (T.mem_freeAt.mp hf).1.1
+    exact ⟨⟨[], by simp, fun f hf ↦ absurd hf (hnot f)⟩, by simp, by simp [hfree]⟩
+  -- deleting one edge and recursing
+  have step : ∀ x y, G.Adj x y → ∃ D' : PathDecomposition (G.deleteEdges {s(x, y)}),
+      (∀ P ∈ D'.paths, (T.restrict s(x, y)).Follows P.walk) ∧
+        2 * D'.paths.length = (T.restrict s(x, y)).freeCount := by
+    intro x y hxy
+    refine ih _ ?_ _ (T.restrict s(x, y)) rfl (hT.restrict _)
+    rw [← hn]
+    apply card_lt_card
+    rw [Finset.ssubset_iff_of_subset (edgeFinset_mono (G.deleteEdges_le _))]
+    refine ⟨s(x, y), mem_edgeFinset.mpr hxy, fun h ↦ ?_⟩
+    exact ne_of_mem_deleteEdges (mem_edgeFinset.mp h) rfl
+  by_cases hF : ∃ v, (T.freeAt v).Nonempty
+  · -- an unpaired end `x` of an edge `e = xy`
+    obtain ⟨x, f, hf⟩ := hF
+    obtain ⟨⟨hfG, hxf⟩, hfree⟩ := T.mem_freeAt.mp hf
+    obtain ⟨y, rfl⟩ := Sym2.mem_iff_exists.mp hxf
+    have hxy : G.Adj x y := hfG
+    obtain ⟨D', hD'f, hD'n⟩ := step x y hxy
+    have hcount := T.freeCount_restrict hxy.ne
+    rw [if_pos hf, T.partners_eq_empty_of_free hf, card_empty] at hcount
+    have hEdge : ∀ g, g ∈ D'.edgeList → g ≠ s(x, y) := fun g hg ↦
+      ne_of_mem_deleteEdges ((D'.mem_edgeList_iff g).mp hg)
+    by_cases hy : s(x, y) ∈ T.freeAt y
+    · -- `e` unpaired at both ends: it becomes a path of its own
+      rw [if_pos hy, T.partners_eq_empty_of_free hy, card_empty] at hcount
+      let S : GPath G := ⟨x, y, Walk.cons hxy Walk.nil, by simp [Walk.cons_isPath_iff, hxy.ne]⟩
+      have hflat : (S :: D'.paths.map (liftPath _)).flatMap (fun P ↦ P.walk.edges) =
+          s(x, y) :: D'.edgeList := by
+        simp [S, List.flatMap_map, PathDecomposition.edgeList]
+      refine ⟨⟨S :: D'.paths.map (liftPath _), ?_, ?_⟩, ?_, ?_⟩
+      · rw [hflat, List.nodup_cons]
+        exact ⟨fun h ↦ hEdge _ h rfl, D'.nodup⟩
+      · intro g hg
+        by_cases hge : g = s(x, y)
+        · exact ⟨S, List.mem_cons_self .., by simp [S, hge]⟩
+        · obtain ⟨P, hP, hgP⟩ := D'.covers g (mem_deleteEdges.mpr ⟨hg, hge⟩)
+          exact ⟨liftPath _ P, List.mem_cons_of_mem _ (List.mem_map_of_mem hP), by simpa⟩
+      · intro P hP
+        rcases List.mem_cons.mp hP with rfl | hP
+        · intro u hu hux huy
+          simp [S] at hu
+          tauto
+        · obtain ⟨P', hP', rfl⟩ := List.mem_map.mp hP
+          exact Follows.mapLe (hD'f P' hP')
+      · simp only [List.length_cons, List.length_map]
+        omega
+    · -- `e` paired at `y` with `e'`: attach `e` to the path that ends with `e'` at `y`
+      obtain ⟨e', hpair⟩ : ∃ e', T.r y s(x, y) e' := by
+        by_contra hc
+        push Not at hc
+        exact hy (T.mem_freeAt.mpr ⟨⟨hfG, Sym2.mem_mk_right x y⟩, hc⟩)
+      rw [if_neg hy, T.card_partners_of_pair hpair] at hcount
+      have he'G : e' ∈ G.edgeSet := (T.inc (T.symm hpair)).1
+      have hye' : y ∈ e' := (T.inc (T.symm hpair)).2
+      have he'ne : e' ≠ s(x, y) := (T.ne hpair).symm
+      obtain ⟨P, hP, he'P⟩ := D'.covers e' (mem_deleteEdges.mpr ⟨he'G, he'ne⟩)
+      have heP : s(x, y) ∉ P.walk.edges := fun h ↦
+        ne_of_mem_deleteEdges (P.walk.edges_subset_edgeSet h) rfl
+      have hend := T.end_of_partner (liftPath _ P).isPath (Follows.mapLe (hD'f P hP))
+        (by simpa using heP) (by simpa using he'P) hye' hpair
+      obtain ⟨w, R, hR, hRf, hRe, -, -⟩ := T.exists_from P (hD'f P hP) hend
+      have heR : s(x, y) ∉ R.edges := fun h ↦ heP (hRe.mem_iff.mp h)
+      have he'R : e' ∈ R.edges := hRe.mem_iff.mpr he'P
+      -- `x` is not on `R`, otherwise we close a loop
+      have hx : x ∉ R.support := by
+        intro hx
+        have hR' := hR.takeUntil hx
+        have hR'f := hRf.takeUntil hR hx
+        have heR' : s(x, y) ∉ (R.takeUntil x hx).edges := fun h ↦
+          heR (R.edges_takeUntil_subset_edges hx h)
+        obtain ⟨g, hg, hyg⟩ := (Walk.mem_support_iff_exists_mem_edges.mp
+          (R.takeUntil x hx).start_mem_support).resolve_left hxy.ne.symm
+        have hge' : g = e' := hR.eq_of_start (R.edges_takeUntil_subset_edges hx hg) he'R hyg hye'
+        subst hge'
+        exact T.not_close hT hxy hR' hR'f heR' hg hye' hpair
+      let N : G.Walk x w := Walk.cons hxy R
+      have hN : N.IsPath := (Walk.cons_isPath_iff hxy R).mpr ⟨hR, hx⟩
+      have hNf : T.Follows N := by
+        intro u hu hux huw e₁ he₁ e₂ he₂ hne h₁ h₂
+        have huR : u ∈ R.support := by
+          simp only [N, Walk.support_cons, List.mem_cons] at hu
+          exact hu.resolve_left hux
+        simp only [N, Walk.edges_cons, List.mem_cons] at he₁ he₂
+        by_cases huy : u = y
+        · subst huy
+          have hcase : ∀ g, g = s(x, u) ∨ g ∈ R.edges → u ∈ g → g = s(x, u) ∨ g = e' := by
+            rintro g (rfl | hg) hug
+            · exact Or.inl rfl
+            · exact Or.inr (hR.eq_of_start hg he'R hug hye')
+          rcases hcase e₁ he₁ h₁ with rfl | rfl <;> rcases hcase e₂ he₂ h₂ with rfl | rfl
+          · exact absurd rfl hne
+          · exact hpair
+          · exact T.symm hpair
+          · exact absurd rfl hne
+        · have hnot : ∀ g, g = s(x, y) ∨ g ∈ R.edges → u ∈ g → g ∈ R.edges := by
+            rintro g (rfl | hg) hug
+            · simp only [Sym2.mem_iff] at hug; tauto
+            · exact hg
+          exact hRf u huR huy huw e₁ (hnot e₁ he₁ h₁) e₂ (hnot e₂ he₂ h₂) hne h₁ h₂
+      -- replace `P` by the extended path
+      obtain ⟨l₁, l₂, hsplit⟩ := List.append_of_mem hP
+      let NP : GPath G := ⟨x, w, N, hN⟩
+      have hperm : List.Perm ((NP :: (l₁ ++ l₂).map (liftPath _)).flatMap (fun P ↦ P.walk.edges))
+          (s(x, y) :: D'.edgeList) := by
+        have h1 : List.Perm D'.edgeList
+            (P.walk.edges ++ (l₁ ++ l₂).flatMap (fun P ↦ P.walk.edges)) := by
+          rw [PathDecomposition.edgeList, hsplit]
+          have := (List.perm_middle (a := P) (l₁ := l₁) (l₂ := l₂)).flatMap_right
+            (fun P ↦ P.walk.edges)
+          simpa using this
+        simp only [List.flatMap_cons, NP, N, Walk.edges_cons, List.flatMap_map, liftPath_edges,
+          List.cons_append]
+        exact List.Perm.cons _ ((hRe.append_right _).trans h1.symm)
+      refine ⟨⟨NP :: (l₁ ++ l₂).map (liftPath _), ?_, ?_⟩, ?_, ?_⟩
+      · rw [hperm.nodup_iff, List.nodup_cons]
+        exact ⟨fun h ↦ hEdge _ h rfl, D'.nodup⟩
+      · intro g hg
+        by_cases hge : g = s(x, y)
+        · exact ⟨NP, List.mem_cons_self .., by simp [NP, N, hge]⟩
+        · obtain ⟨P₂, hP₂, hgP₂⟩ := D'.covers g (mem_deleteEdges.mpr ⟨hg, hge⟩)
+          rw [hsplit, List.mem_append, List.mem_cons] at hP₂
+          rcases hP₂ with h | rfl | h
+          · exact ⟨liftPath _ P₂, List.mem_cons_of_mem _ (List.mem_map_of_mem
+              (List.mem_append_left _ h)), by simpa⟩
+          · exact ⟨NP, List.mem_cons_self .., by
+              simp only [NP, N, Walk.edges_cons, List.mem_cons]
+              exact Or.inr (hRe.mem_iff.mpr hgP₂)⟩
+          · exact ⟨liftPath _ P₂, List.mem_cons_of_mem _ (List.mem_map_of_mem
+              (List.mem_append_right _ h)), by simpa⟩
+      · intro Q hQ
+        rcases List.mem_cons.mp hQ with rfl | hQ
+        · exact hNf
+        · obtain ⟨P', hP', rfl⟩ := List.mem_map.mp hQ
+          have : P' ∈ D'.paths := by
+            rw [hsplit]; rcases List.mem_append.mp hP' with h | h
+            · exact List.mem_append_left _ h
+            · exact List.mem_append_right _ (List.mem_cons_of_mem _ h)
+          exact Follows.mapLe (hD'f P' this)
+      · have hlen : D'.paths.length = (l₁ ++ l₂).length + 1 := by
+          rw [hsplit]; simp; omega
+        simp only [List.length_cons, List.length_map]
+        omega
+  · -- no unpaired ends anywhere: deleting an edge leaves one path, which closes a loop
+    push Not at hF
+    exfalso
+    have hfree0 : ∀ v, T.freeAt v = ∅ := hF
+    have hF0 : T.freeCount = 0 := by simp [freeCount, hfree0]
+    obtain ⟨f, hf⟩ := nonempty_iff_ne_empty.mpr hE
+    induction f using Sym2.ind with
+    | _ x y =>
+    have hxy : G.Adj x y := mem_edgeFinset.mp hf
+    have paired : ∀ v ∈ s(x, y), ∃ g, T.r v s(x, y) g := by
+      intro v hv
+      by_contra hc
+      push Not at hc
+      have : s(x, y) ∈ T.freeAt v := T.mem_freeAt.mpr ⟨⟨hxy, hv⟩, hc⟩
+      simp [hfree0] at this
+    obtain ⟨ex, hpx⟩ := paired x (Sym2.mem_mk_left x y)
+    obtain ⟨ey, hpy⟩ := paired y (Sym2.mem_mk_right x y)
+    obtain ⟨D', hD'f, hD'n⟩ := step x y hxy
+    have hcount := T.freeCount_restrict hxy.ne
+    rw [if_neg (T.not_mem_freeAt_of_pair hpx), if_neg (T.not_mem_freeAt_of_pair hpy),
+      T.card_partners_of_pair hpx, T.card_partners_of_pair hpy, hF0] at hcount
+    -- exactly one path
+    obtain ⟨P, hDP⟩ : ∃ P, D'.paths = [P] := by
+      match h : D'.paths with
+      | [P] => exact ⟨P, rfl⟩
+      | [] => rw [h] at hD'n; simp at hD'n; omega
+      | _ :: _ :: _ => rw [h] at hD'n; simp at hD'n; omega
+    have hcov : ∀ g, g ∈ G.edgeSet → g ≠ s(x, y) → g ∈ P.walk.edges := by
+      intro g hg hne
+      obtain ⟨P₂, hP₂, hgP₂⟩ := D'.covers g (mem_deleteEdges.mpr ⟨hg, hne⟩)
+      rw [hDP, List.mem_singleton] at hP₂
+      exact hP₂ ▸ hgP₂
+    have hPf := hD'f P (by simp [hDP])
+    have heP : s(x, y) ∉ P.walk.edges := fun h ↦
+      ne_of_mem_deleteEdges (P.walk.edges_subset_edgeSet h) rfl
+    have hexP := hcov ex (T.inc (T.symm hpx)).1 (T.ne hpx).symm
+    have heyP := hcov ey (T.inc (T.symm hpy)).1 (T.ne hpy).symm
+    have hxend := T.end_of_partner (liftPath _ P).isPath (Follows.mapLe hPf)
+      (by simpa using heP) (by simpa using hexP) (T.inc (T.symm hpx)).2 hpx
+    have hyend := T.end_of_partner (liftPath _ P).isPath (Follows.mapLe hPf)
+      (by simpa using heP) (by simpa using heyP) (T.inc (T.symm hpy)).2 hpy
+    obtain ⟨w, R, hR, hRf, hRe, hws, hwns⟩ := T.exists_from P hPf hyend
+    have hst := P.ne_of_mem_edges heyP
+    -- the far end of `R` is `x`
+    have hwx : w = x := by
+      by_cases hys : y = P.s
+      · rw [hws hys]
+        rcases hxend with hxs | hxt
+        · exact absurd (hys.trans hxs.symm) hxy.ne.symm
+        · exact hxt.symm
+      · rw [hwns hys]
+        have hyt : y = P.t := hyend.resolve_left hys
+        rcases hxend with hxs | hxt
+        · exact hxs.symm
+        · exact absurd (hyt.trans hxt.symm) hxy.ne.symm
+    subst hwx
+    exact T.not_close hT hxy hR hRf (fun h ↦ heP (hRe.mem_iff.mp h))
+      (hRe.mem_iff.mpr heyP) (T.inc (T.symm hpy)).2 hpy
+
+/-- **Upper bound from pairings:** if every cycle has two breaks, `p(G) ≤ freeCount / 2`. -/
+theorem pathNumber_le [DecidableRel G.Adj] (hT : T.TwoBreaks) :
+    pathNumber G ≤ T.freeCount / 2 := by
+  obtain ⟨D, -, hD⟩ := exists_decomposition _ G T rfl hT
+  have := Gallai.pathNumber_le D
+  omega
 
 end Transitions
 
