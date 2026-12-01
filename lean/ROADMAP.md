@@ -9,45 +9,42 @@ Check that nothing hides a sorry: `#print axioms <theorem>` should list only
 
 Paper proof followed: vault `Areas/Algorithmics/Graph theory/Proofs/Cactus theorem.md`.
 
-## Done (no sorry)
+## Done: the cactus theorem, no sorry anywhere (2026-12-02)
 
-- **Decomposition.lean**: `PathDecomposition`, `pathNumber`; degree = Σ per-path counts;
-  path-end counting (`endList`, `ends`, `ends x ≡ deg x mod 2`);
-  **p ≥ odd/2 for every finite simple graph** (`card_odd_div_two_le_pathNumber`).
-- **Cycles.lean**: a path has ≤ 2 edges at a vertex and ≤ 1 at an end; every cycle vertex
-  lies on two cycle edges; **no path contains all edges of a cycle**
-  (`IsPath.not_contains_cycle`).
-- **Forest.lean**: **every forest splits into exactly odd/2 paths**
-  (`forest_decomposition`), so **p(F) = odd(F)/2** (`pathNumber_forest`). Induction:
-  path between two leaves, delete its edges, recurse.
-- **Cactus.lean, lower bound**: **odd/2 + h ≤ p for every cactus** (`le_pathNumber`).
-  The cactus hypothesis is only used to give different hanging cycles different vertices.
+`Gallai.pathNumber_cactus`: for a cactus `G` that is not a single cycle,
+`pathNumber G = oddCount G / 2 + hangingCount G`.
+`Gallai.pathNumber_cactus_le_half`: so `pathNumber G ≤ n / 2` (Gallai holds for cacti).
 
-## Open (2 sorry)
+| file | what |
+|---|---|
+| `Decomposition.lean` | path decompositions, `pathNumber`, path-end counting; **p ≥ odd/2 for all graphs** |
+| `Cycles.lean` | path edge counts at a vertex; **no path contains a whole cycle** |
+| `Forest.lean` | **forests: p = odd/2** (leaf-to-leaf path, delete, recurse) |
+| `Cactus.lean` | definitions (cycle sets, cactus, hanging); **lower bound odd/2 + h ≤ p** |
+| `Transitions.lean` | **transition theorem** (any graph): pairings at vertices with ≥ 2 breaks per cycle give a decomposition into (unpaired ends)/2 paths |
+| `FreeBreak.lean` | free-break lemma: pair across classes of size ≤ 2, leave ≤ #s mod 2 |
+| `CactusUpper.lean` | cactus pairings, two breaks per cycle, ≤ odd + 2h unpaired ends; **upper bound, theorem, corollary** |
+| `Examples.lean` | sanity: the triangle is a cycle set; the 5-vertex path has p = 1 |
 
-- [ ] **M3 Free-break lemma**: pure finite combinatorics. Classes of size ≤ 2, d ≥ 3 elements
-  → a pairing that leaves d mod 2 free and never pairs within a class.
-- [ ] **M4 Upper bound** (`pathNumber_le_cactus`). Plan: **split vertices, then use the forest
-  theorem.**
-  1. Choose pairings at each vertex as in the paper (free-break lemma, plus one extra break
-     per hanging cycle).
-  2. Build the split graph `G*`: one copy of `v` per pair, and one per free edge-end
-     (vertex type `V × Sym2 (Sym2 V)`, copy = the pair as an unordered pair of edges).
-     `G*` has max degree 2 and the same edges as `G`, and its odd vertices are the free ends:
-     odd(G) + 2h of them.
-  3. `G*` is acyclic, and each `G*`-path maps to a `G`-path. Both come from one lemma:
-     a compatible walk that repeats a vertex contains a cycle of `G` with at most one break.
-  4. The forest theorem on `G*` gives (odd + 2h)/2 paths; map them to `G`.
-  Rejected: induction on leaf blocks. The splice at a hanging cycle needs control over
-  *where* paths end, which forces a statement as strong as the pairing construction anyway.
-- [ ] **M5 Corollary** `pathNumber_cactus_le_half` (p ≤ n/2): M4 plus "hanging cycles have
-  ≥ 2 private degree-2 vertices".
+Design notes:
+- The upper bound went through a general **transition theorem**, by induction on edges
+  (delete an edge at an unpaired end, recurse, reattach). This replaced the split-graph plan:
+  no route-following and no auxiliary graph.
+- In Lean the lower bound needs no "not a single cycle" condition.
 
-## Later: other results worth formalizing
-- Lovász 1968 (decomposition into ⌊n/2⌋ paths *and cycles*), the root of the literature.
+## Next ideas
+- **Converse of the transition theorem** (likely folklore): every path decomposition comes
+  from pairings with ≥ 2 breaks per cycle (else one path would contain a whole cycle). Then
+  `p(G) = min over such pairings of (unpaired ends)/2`, an exact restatement of Gallai's
+  conjecture as a pairing problem. Most pieces exist (`not_contains_cycle`, closure along
+  a cycle).
+- Beyond cacti (handover question): the transition theorem applies to every graph, so
+  "find pairings with two breaks per cycle and few unpaired ends" is the general tool.
+- Lovász 1968 (decomposition into ⌊n/2⌋ paths and cycles), the root of the literature.
 - Small exhaustive results (n ≤ 11 runs) are too big for `decide`. Individual
   certificates (a given graph's decomposition) can be checked by kernel computation.
 
 ## Housekeeping
 - Mathlib files are in the new module system; ours aren't (warnings only). Switch with
   `module` + `public import` once the API settles.
+- `FreeBreak.lean` imports `Mathlib.Tactic` (slow first build); could be trimmed.
