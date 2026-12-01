@@ -182,6 +182,163 @@ theorem end_of_partner {a b y : V} {p : G.Walk a b} (hp : p.IsPath) (hf : T.Foll
   subst this
   exact he hf'
 
+/-! ### Deleting an edge -/
+
+/-- Delete the edge `e`: keep the pairs that don't involve `e`. -/
+def restrict (e : Sym2 V) : Transitions (G.deleteEdges {e}) where
+  r v a b := T.r v a b ∧ a ≠ e ∧ b ≠ e
+  symm h := ⟨T.symm h.1, h.2.2, h.2.1⟩
+  inc h := by
+    have := T.inc h.1
+    exact ⟨by rw [edgeSet_deleteEdges]; exact ⟨this.1, h.2.1⟩, this.2⟩
+  ne h := T.ne h.1
+  uniq h₁ h₂ := T.uniq h₁.1 h₂.1
+
+theorem TwoBreaks.restrict {T : Transitions G} (hT : T.TwoBreaks) (e : Sym2 V) :
+    (T.restrict e).TwoBreaks := by
+  intro u c hc
+  obtain ⟨v₁, h₁, v₂, h₂, hne, hb₁, hb₂⟩ :=
+    hT u (c.mapLe (G.deleteEdges_le _)) ((Walk.isCycle_mapLe _).mpr hc)
+  rw [Walk.support_mapLe_eq_support] at h₁ h₂
+  refine ⟨v₁, h₁, v₂, h₂, hne, ?_, ?_⟩ <;> rintro ⟨e₁, he₁, e₂, he₂, hne', hv₁, hv₂, hr⟩
+  · exact hb₁ ⟨e₁, by rwa [Walk.edges_mapLe_eq_edges], e₂, by rwa [Walk.edges_mapLe_eq_edges],
+      hne', hv₁, hv₂, hr.1⟩
+  · exact hb₂ ⟨e₁, by rwa [Walk.edges_mapLe_eq_edges], e₂, by rwa [Walk.edges_mapLe_eq_edges],
+      hne', hv₁, hv₂, hr.1⟩
+
+theorem Follows.mapLe {T : Transitions G} {e : Sym2 V} {a b : V}
+    {p : (G.deleteEdges {e}).Walk a b} (h : (T.restrict e).Follows p) :
+    T.Follows (p.mapLe (G.deleteEdges_le _)) := by
+  intro u hu hua hub e₁ he₁ e₂ he₂ hne h₁ h₂
+  rw [Walk.support_mapLe_eq_support] at hu
+  rw [Walk.edges_mapLe_eq_edges] at he₁ he₂
+  exact (h u hu hua hub e₁ he₁ e₂ he₂ hne h₁ h₂).1
+
+/-! ### Counting unpaired edge-ends -/
+
+/-- The unpaired edges at `v`. -/
+noncomputable def freeAt [DecidableRel G.Adj] (v : V) : Finset (Sym2 V) := by
+  classical exact (G.incidenceFinset v).filter fun f ↦ ∀ g, ¬ T.r v f g
+
+/-- The number of unpaired edge-ends. -/
+noncomputable def freeCount [DecidableRel G.Adj] : ℕ := ∑ v, #(T.freeAt v)
+
+/-- The edges at `v` that are paired with `e`. -/
+noncomputable def partners [DecidableRel G.Adj] (e : Sym2 V) (v : V) : Finset (Sym2 V) := by
+  classical exact (G.incidenceFinset v).filter fun f ↦ T.r v f e
+
+theorem mem_freeAt [DecidableRel G.Adj] {v : V} {f : Sym2 V} :
+    f ∈ T.freeAt v ↔ (f ∈ G.edgeSet ∧ v ∈ f) ∧ ∀ g, ¬ T.r v f g := by
+  classical
+  unfold freeAt
+  rw [mem_filter, mem_incidenceFinset]
+  rfl
+
+theorem mem_partners [DecidableRel G.Adj] {e : Sym2 V} {v : V} {f : Sym2 V} :
+    f ∈ T.partners e v ↔ (f ∈ G.edgeSet ∧ v ∈ f) ∧ T.r v f e := by
+  classical
+  unfold partners
+  rw [mem_filter, mem_incidenceFinset]
+  rfl
+
+/-- Per vertex: deleting `e` frees `e`'s partner and loses `e` itself. -/
+theorem card_freeAt_restrict [DecidableRel G.Adj] (e : Sym2 V)
+    [DecidableRel (G.deleteEdges {e}).Adj] (v : V) :
+    #((T.restrict e).freeAt v) + (if e ∈ T.freeAt v then 1 else 0) =
+      #(T.freeAt v) + #(T.partners e v) := by
+  classical
+  set A := (T.restrict e).freeAt v
+  set B : Finset (Sym2 V) := if e ∈ T.freeAt v then {e} else ∅
+  have hB : #B = if e ∈ T.freeAt v then 1 else 0 := by
+    simp only [B]; split_ifs <;> simp
+  have hA : ∀ f, f ∈ A ↔ ((f ∈ G.edgeSet ∧ f ≠ e) ∧ v ∈ f) ∧
+      ∀ g, ¬ (T.r v f g ∧ f ≠ e ∧ g ≠ e) := by
+    intro f
+    rw [mem_freeAt, edgeSet_deleteEdges]
+    rfl
+  have hAB : Disjoint A B := by
+    rw [Finset.disjoint_left]
+    intro f hfA hfB
+    simp only [B] at hfB
+    split_ifs at hfB
+    · rw [mem_singleton] at hfB
+      exact ((hA f).mp hfA).1.1.2 hfB
+    · simp at hfB
+  have hCD : Disjoint (T.freeAt v) (T.partners e v) := by
+    rw [Finset.disjoint_left]
+    intro f hfC hfD
+    exact (T.mem_freeAt.mp hfC).2 e (T.mem_partners.mp hfD).2
+  have hunion : A ∪ B = T.freeAt v ∪ T.partners e v := by
+    ext f
+    rw [mem_union, mem_union, hA, T.mem_freeAt, T.mem_partners]
+    simp only [B]
+    constructor
+    · rintro (⟨⟨⟨hfG, hfe⟩, hvf⟩, hfree⟩ | hfB)
+      · by_cases hex : ∃ g, T.r v f g
+        · obtain ⟨g, hg⟩ := hex
+          have hge : g = e := by
+            by_contra hge; exact hfree g ⟨hg, hfe, hge⟩
+          subst hge
+          exact Or.inr ⟨⟨hfG, hvf⟩, hg⟩
+        · push Not at hex
+          exact Or.inl ⟨⟨hfG, hvf⟩, hex⟩
+      · split_ifs at hfB with he
+        · rw [mem_singleton] at hfB
+          subst hfB
+          exact Or.inl (T.mem_freeAt.mp he)
+        · simp at hfB
+    · rintro (⟨⟨hfG, hvf⟩, hfree⟩ | ⟨⟨hfG, hvf⟩, hr⟩)
+      · by_cases hfe : f = e
+        · subst hfe
+          right
+          rw [if_pos (T.mem_freeAt.mpr ⟨⟨hfG, hvf⟩, hfree⟩), mem_singleton]
+        · exact Or.inl ⟨⟨⟨hfG, hfe⟩, hvf⟩, fun g hg ↦ hfree g hg.1⟩
+      · refine Or.inl ⟨⟨⟨hfG, T.ne hr⟩, hvf⟩, fun g hg ↦ hg.2.2 (T.uniq hg.1 hr)⟩
+  have := congrArg card hunion
+  rw [card_union_of_disjoint hAB, card_union_of_disjoint hCD, hB] at this
+  exact this
+
+theorem partners_eq_empty_of_free [DecidableRel G.Adj] {e : Sym2 V} {v : V}
+    (he : e ∈ T.freeAt v) : T.partners e v = ∅ := by
+  rw [eq_empty_iff_forall_notMem]
+  intro f hf
+  exact (T.mem_freeAt.mp he).2 f (T.symm (T.mem_partners.mp hf).2)
+
+theorem card_partners_of_pair [DecidableRel G.Adj] {e g : Sym2 V} {v : V} (h : T.r v e g) :
+    #(T.partners e v) = 1 := by
+  rw [card_eq_one]
+  refine ⟨g, eq_singleton_iff_unique_mem.mpr ⟨?_, fun f hf ↦ ?_⟩⟩
+  · have := T.inc (T.symm h)
+    exact T.mem_partners.mpr ⟨this, T.symm h⟩
+  · exact T.uniq (T.symm (T.mem_partners.mp hf).2) h
+
+theorem not_mem_freeAt_of_pair [DecidableRel G.Adj] {e g : Sym2 V} {v : V} (h : T.r v e g) :
+    e ∉ T.freeAt v := fun he ↦ (T.mem_freeAt.mp he).2 g h
+
+/-- Deleting `e = xy` changes the number of unpaired ends only at `x` and `y`. -/
+theorem freeCount_restrict [DecidableRel G.Adj] {x y : V} (hxy : x ≠ y)
+    [DecidableRel (G.deleteEdges {s(x, y)}).Adj] :
+    (T.restrict s(x, y)).freeCount + ((if s(x, y) ∈ T.freeAt x then 1 else 0) +
+      (if s(x, y) ∈ T.freeAt y then 1 else 0)) =
+      T.freeCount + (#(T.partners s(x, y) x) + #(T.partners s(x, y) y)) := by
+  classical
+  have hout : ∀ v, v ≠ x → v ≠ y →
+      (if s(x, y) ∈ T.freeAt v then 1 else 0) = 0 ∧ #(T.partners s(x, y) v) = 0 := by
+    intro v hvx hvy
+    have hv : v ∉ s(x, y) := by simp [hvx, hvy]
+    refine ⟨if_neg fun h ↦ hv (T.mem_freeAt.mp h).1.2, card_eq_zero.mpr ?_⟩
+    rw [eq_empty_iff_forall_notMem]
+    intro f hf
+    exact hv (T.inc (T.symm (T.mem_partners.mp hf).2)).2
+  have hsum : ∀ (g : V → ℕ), (∀ v, v ≠ x → v ≠ y → g v = 0) → ∑ v, g v = g x + g y := by
+    intro g hg
+    rw [← sum_subset (subset_univ {x, y}) (fun v _ hv ↦ by
+      simp only [mem_insert, mem_singleton, not_or] at hv; exact hg v hv.1 hv.2), sum_pair hxy]
+  have h1 := hsum (fun v ↦ if s(x, y) ∈ T.freeAt v then 1 else 0) fun v h₁ h₂ ↦ (hout v h₁ h₂).1
+  have h2 := hsum (fun v ↦ #(T.partners s(x, y) v)) fun v h₁ h₂ ↦ (hout v h₁ h₂).2
+  rw [← h1, ← h2, freeCount, freeCount, ← sum_add_distrib, ← sum_add_distrib]
+  exact sum_congr rfl fun v _ ↦ T.card_freeAt_restrict _ v
+
 end Transitions
 
 end Gallai
