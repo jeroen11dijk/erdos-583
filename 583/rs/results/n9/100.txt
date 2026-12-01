@@ -1,0 +1,7 @@
+STAT	HEr~vz}	27	5	0
+STAT	HEr~vz|	27	4	0
+STAT	HEr~vz~	28	7	0
+STAT	HEr~v~}	28	4	0
+STAT	HEr~v~~	29	5	0
+STAT	HEr~~~~	30	9	0
+SUMMARY	graphs=6	ok=6	semi=0	fail=0	nodes=34	maxnodes=9	maxg6=HEr~~~~

@@ -1,0 +1,2 @@
+HIST	m=66	odd=12	lb=6	1
+SUMMARY	graphs=1	ok=1	semi=0	fail=0	nodes=0	maxnodes=0	maxg6=	greedy=1	beats=0	undecided=0

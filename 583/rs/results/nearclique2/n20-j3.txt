@@ -1,0 +1,10 @@
+FALLBACK	S~~~~~~~~~~~~~~~~~~~~~~~~~~~~w~~{	187	2169
+FALLBACK	S~~~~~~~~~~~~~~~~~~~~~~~~~z~~x~~{	187	2613
+FALLBACK	S~~~~~~~~~~~~~~~~~~~~~~~~~z~~{~~{	187	1408
+FALLBACK	S~~~~~~~~~~~~~~~~~~~~~~~~~z~~z~~w	187	1766
+FALLBACK	S~~~~~~~~~~~~~~~~~~~~~~|~~|~~}~~{	187	2708
+HIST	m=187	odd=14	lb=10	1
+HIST	m=187	odd=16	lb=10	2
+HIST	m=187	odd=18	lb=10	1
+HIST	m=187	odd=20	lb=10	1
+SUMMARY	graphs=5	ok=5	semi=0	fail=0	nodes=10664	maxnodes=2708	maxg6=S~~~~~~~~~~~~~~~~~~~~~~|~~|~~}~~{	greedy=0	beats=0	undecided=0

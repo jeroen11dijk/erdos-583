@@ -1,0 +1,1 @@
+PROBE	nearclique n=25 k=12 F=triangle seed=1	25	288	10	12	12	search	12	10320	91	12	91

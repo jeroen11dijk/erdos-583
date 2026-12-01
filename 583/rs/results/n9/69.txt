@@ -1,0 +1,22 @@
+STAT	HCZ~vr{	24	5	0
+STAT	HCZ~vru	24	5	0
+STAT	HCZ~vrm	24	4	0
+STAT	HCZ~vr]	24	8	0
+STAT	HCZ~vrf	24	4	0
+STAT	HCZ~vrV	24	4	0
+STAT	HCZ~vrN	24	5	0
+STAT	HCZ~vpn	24	4	0
+STAT	HCZ~vq^	24	16	0
+STAT	HCZ~vr}	25	15	0
+STAT	HCZ~vrv	25	4	0
+STAT	HCZ~vrn	25	19	0
+STAT	HCZ~vr^	25	4	0
+STAT	HCZ~vr~	26	4	0
+STAT	HCZ~vz}	26	4	0
+STAT	HCZ~vz|	26	6	0
+STAT	HCZ~vzv	26	28	0
+STAT	HCZ~vz~	27	5	0
+STAT	HCZ~v~}	27	5	0
+STAT	HCZ~v~~	28	4	0
+STAT	HCZ~~~~	29	4	0
+SUMMARY	graphs=21	ok=21	semi=0	fail=0	nodes=157	maxnodes=28	maxg6=HCZ~vzv

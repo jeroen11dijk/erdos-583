@@ -1,0 +1,12 @@
+# build output
+rs/target*/
+__pycache__/
+*.tmp
+# bulk per-slice results (GBs); summaries are kept
+rs/results/n11/*
+!rs/results/n11/SUMMARY*
+rs/results/euler12/*
+!rs/results/euler12/SUMMARY
+rs/results/euler13/*
+!rs/results/euler13/SUMMARY
+walecki/out/k*/

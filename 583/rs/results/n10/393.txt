@@ -1,0 +1,68 @@
+BEATS	I?zUvJNro	26	3
+BEATS	I?zUvj]vO	27	3
+BEATS	I?zUvj]uo	27	3
+BEATS	I?zUuzuro	27	3
+BEATS	I?zUun{v_	27	3
+BEATS	I?zUun{uo	27	3
+BEATS	I?zUun{ro	27	3
+HIST	m=25	odd=2	lb=3	1
+HIST	m=25	odd=4	lb=3	6
+HIST	m=25	odd=6	lb=3	15
+HIST	m=25	odd=8	lb=4	3
+HIST	m=26	odd=0	lb=3	9
+HIST	m=26	odd=2	lb=3	167
+HIST	m=26	odd=4	lb=3	246
+HIST	m=26	odd=4	lb=4	10
+HIST	m=26	odd=6	lb=3	45
+HIST	m=26	odd=6	lb=4	20
+HIST	m=26	odd=8	lb=4	6
+HIST	m=27	odd=0	lb=3	2
+HIST	m=27	odd=2	lb=3	16
+HIST	m=27	odd=2	lb=4	113
+HIST	m=27	odd=4	lb=3	10
+HIST	m=27	odd=4	lb=4	487
+HIST	m=27	odd=6	lb=4	288
+HIST	m=27	odd=8	lb=4	27
+HIST	m=28	odd=0	lb=4	8
+HIST	m=28	odd=2	lb=4	197
+HIST	m=28	odd=4	lb=4	572
+HIST	m=28	odd=6	lb=4	383
+HIST	m=28	odd=6	lb=5	1
+HIST	m=28	odd=8	lb=4	46
+HIST	m=28	odd=10	lb=5	1
+HIST	m=29	odd=0	lb=4	7
+HIST	m=29	odd=2	lb=4	132
+HIST	m=29	odd=2	lb=5	8
+HIST	m=29	odd=4	lb=4	416
+HIST	m=29	odd=4	lb=5	25
+HIST	m=29	odd=6	lb=4	287
+HIST	m=29	odd=6	lb=5	11
+HIST	m=29	odd=8	lb=4	39
+HIST	m=29	odd=10	lb=5	1
+HIST	m=30	odd=0	lb=4	4
+HIST	m=30	odd=2	lb=4	72
+HIST	m=30	odd=2	lb=5	8
+HIST	m=30	odd=4	lb=4	218
+HIST	m=30	odd=4	lb=5	32
+HIST	m=30	odd=6	lb=4	119
+HIST	m=30	odd=6	lb=5	35
+HIST	m=30	odd=8	lb=4	9
+HIST	m=30	odd=8	lb=5	4
+HIST	m=31	odd=0	lb=4	1
+HIST	m=31	odd=2	lb=4	39
+HIST	m=31	odd=2	lb=5	5
+HIST	m=31	odd=4	lb=4	65
+HIST	m=31	odd=4	lb=5	30
+HIST	m=31	odd=6	lb=4	14
+HIST	m=31	odd=6	lb=5	32
+HIST	m=31	odd=8	lb=5	5
+HIST	m=32	odd=2	lb=4	3
+HIST	m=32	odd=2	lb=5	3
+HIST	m=32	odd=4	lb=4	4
+HIST	m=32	odd=4	lb=5	21
+HIST	m=32	odd=6	lb=5	11
+HIST	m=32	odd=8	lb=5	1
+HIST	m=33	odd=4	lb=5	4
+HIST	m=33	odd=6	lb=5	3
+HIST	m=34	odd=6	lb=5	1
+SUMMARY	graphs=4348	ok=4348	semi=0	fail=0	nodes=0	maxnodes=0	maxg6=	greedy=4348	beats=7

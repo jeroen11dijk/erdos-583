@@ -1,0 +1,1 @@
+PROBE	hanging hubs=15 cyc/hub=2 lens=[3, 4, 5] cycles=30 forced=35 seed=1	100	129	10	5	50	greedy	36	0	0	35	169

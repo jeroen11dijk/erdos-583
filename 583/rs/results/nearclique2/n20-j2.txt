@@ -1,0 +1,6 @@
+FALLBACK	S~~~~~~~~~~~~~~~~~~~~~~~~~~~~x~~{	188	5611
+STAT	S~~~~~~~~~~~~~~~~~~~~~~~~~~~~x~~{	188	5611	4
+FALLBACK	S~~~~~~~~~~~~~~~~~~~~~~~~~z~~|~~{	188	4414
+HIST	m=188	odd=16	lb=10	1
+HIST	m=188	odd=18	lb=10	1
+SUMMARY	graphs=2	ok=2	semi=0	fail=0	nodes=10025	maxnodes=5611	maxg6=S~~~~~~~~~~~~~~~~~~~~~~~~~~~~x~~{	greedy=0	beats=0	undecided=0

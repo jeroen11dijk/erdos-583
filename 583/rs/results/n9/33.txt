@@ -1,0 +1,27 @@
+STAT	H?z~vz|	26	16	0
+STAT	H?z~vzv	26	4	0
+STAT	H?z~vz~	27	6	0
+STAT	H?z~v~~	28	8	0
+STAT	H?z~~~~	29	6	0
+STAT	HUz^vz}	28	4	0
+STAT	HUz^vz|	28	18	0
+STAT	HUz^vzz	28	9	0
+STAT	HUz^vz~	29	7	0
+STAT	HUz^vvz	28	8	0
+STAT	HUz^vvv	28	14	0
+STAT	HUz^vv^	28	7	0
+STAT	HUz^vv~	29	5	0
+STAT	HUz^u~}	28	7	0
+STAT	HUz^u~|	28	4	0
+STAT	HUz^u~^	28	6	0
+STAT	HUz^u~~	29	6	0
+STAT	HUz^v~~	30	4	0
+STAT	HUz]}~^	28	5	0
+STAT	HUz]}~~	29	6	0
+STAT	HUz]~~~	30	5	0
+STAT	HUz^~z}	29	6	0
+STAT	HUz^~zz	29	5	0
+STAT	HUz^~z^	29	7	0
+STAT	HUz^~z~	30	4	0
+STAT	HUz^~~~	31	6	0
+SUMMARY	graphs=26	ok=26	semi=0	fail=0	nodes=183	maxnodes=18	maxg6=HUz^vz|

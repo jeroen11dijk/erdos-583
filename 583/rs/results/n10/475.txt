@@ -1,0 +1,10 @@
+HIST	m=32	odd=8	lb=4	7
+HIST	m=33	odd=8	lb=4	4
+HIST	m=34	odd=6	lb=4	1
+HIST	m=34	odd=8	lb=4	1
+HIST	m=34	odd=10	lb=5	1
+HIST	m=35	odd=6	lb=4	1
+HIST	m=35	odd=8	lb=5	1
+HIST	m=36	odd=8	lb=5	1
+HIST	m=37	odd=10	lb=5	1
+SUMMARY	graphs=18	ok=18	semi=0	fail=0	nodes=0	maxnodes=0	maxg6=	greedy=18	beats=0

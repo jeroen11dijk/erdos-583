@@ -1,0 +1,6 @@
+STAT	HEv~vz|	28	8	0
+STAT	HEv~vzv	28	4	0
+STAT	HEv~vz~	29	4	0
+STAT	HEv~v~~	30	9	0
+STAT	HEv~~~~	31	18	0
+SUMMARY	graphs=5	ok=5	semi=0	fail=0	nodes=43	maxnodes=18	maxg6=HEv~~~~

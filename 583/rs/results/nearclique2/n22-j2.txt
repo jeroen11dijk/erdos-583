@@ -1,0 +1,5 @@
+FALLBACK	U~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~N~~w	229	4586
+FALLBACK	U~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~|~~~n~~w	229	3781
+HIST	m=229	odd=18	lb=11	1
+HIST	m=229	odd=20	lb=11	1
+SUMMARY	graphs=2	ok=2	semi=0	fail=0	nodes=8367	maxnodes=4586	maxg6=U~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~N~~w	greedy=0	beats=0	undecided=0

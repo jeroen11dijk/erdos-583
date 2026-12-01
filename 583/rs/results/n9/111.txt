@@ -1,0 +1,20 @@
+STAT	HEj~vru	25	4	0
+STAT	HEj~vr]	25	4	0
+STAT	HEj~vp}	25	4	0
+STAT	HEj~vrf	25	4	0
+STAT	HEj~vqv	25	4	0
+STAT	HEj~vpv	25	4	0
+STAT	HEj~vq^	25	4	0
+STAT	HEj~vp^	25	4	0
+STAT	HEj~vr}	26	18	0
+STAT	HEj~vrv	26	4	0
+STAT	HEj~vr^	26	4	0
+STAT	HEj~vp~	26	4	0
+STAT	HEj~vr~	27	4	0
+STAT	HEj~vz}	27	4	0
+STAT	HEj~vz|	27	10	0
+STAT	HEj~vz~	28	5	0
+STAT	HEj~v~}	28	6	0
+STAT	HEj~v~~	29	4	0
+STAT	HEj~~~~	30	8	0
+SUMMARY	graphs=19	ok=19	semi=0	fail=0	nodes=103	maxnodes=18	maxg6=HEj~vr}

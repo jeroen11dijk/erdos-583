@@ -1,0 +1,9 @@
+FALLBACK	K~~~~~~~x~x}	61	16
+FALLBACK	K~~~~~~^x~v|	61	11
+HIST	m=61	odd=2	lb=6	1
+HIST	m=61	odd=4	lb=6	2
+HIST	m=61	odd=6	lb=6	7
+HIST	m=61	odd=8	lb=6	8
+HIST	m=61	odd=10	lb=6	7
+HIST	m=61	odd=12	lb=6	1
+SUMMARY	graphs=26	ok=26	semi=0	fail=0	nodes=27	maxnodes=16	maxg6=K~~~~~~~x~x}	greedy=24	beats=0	undecided=0

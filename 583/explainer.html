@@ -1,0 +1,456 @@
+<title>Gallai's Path Conjecture</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@500;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a single reading column like a transit authority's explainer leaflet; graphs are drawn as line maps (each path = one coloured line), wide figures break out of the column. */
+:root {
+  --paper: #f3f5f6;
+  --panel: #ffffff;
+  --ink: #18202b;
+  --muted: #5b6673;
+  --rule: #d5dbe0;
+  --station: #ffffff;
+  --idle: #b7c0c9;
+  --l1: #d8402c; --l2: #1d6fd0; --l3: #11975a; --l4: #e09a00; --l5: #8a4fd0; --l6: #0f9db3;
+  --ok: #11975a; --warn: #c26b00;
+  --display: "Overpass", "Helvetica Neue", Arial, sans-serif;
+  --body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #12171d; --panel: #1a2129; --ink: #e6ebf0; --muted: #94a0ad; --rule: #2c3640;
+    --station: #12171d; --idle: #46525e;
+    --l1: #ff6a52; --l2: #5a9dff; --l3: #3ccf86; --l4: #ffbf3a; --l5: #b588ff; --l6: #39c9de;
+    --ok: #3ccf86; --warn: #ffb347;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #12171d; --panel: #1a2129; --ink: #e6ebf0; --muted: #94a0ad; --rule: #2c3640;
+  --station: #12171d; --idle: #46525e;
+  --l1: #ff6a52; --l2: #5a9dff; --l3: #3ccf86; --l4: #ffbf3a; --l5: #b588ff; --l6: #39c9de;
+  --ok: #3ccf86; --warn: #ffb347;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--paper); color: var(--ink);
+  font-family: var(--body); font-size: 17px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 64px;
+}
+main { max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 72px; }
+.col { max-width: 680px; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.1; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.3rem, 6vw, 3.6rem); font-weight: 800; letter-spacing: -0.02em; }
+h2 { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.01em; }
+h3 { font-size: 1.1rem; font-weight: 700; }
+p { margin: 0; }
+.stack { display: flex; flex-direction: column; gap: 16px; }
+.eyebrow { font-family: var(--display); font-weight: 700; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+code, .mono { font-family: var(--mono); font-size: 0.86em; }
+a { color: var(--l2); }
+em { font-style: italic; }
+.math { font-family: var(--body); font-style: italic; white-space: nowrap; }
+
+/* hero */
+header.hero { padding-top: 40px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+.hero .lede { font-size: 1.2rem; }
+.claim { border-left: 4px solid var(--ink); padding: 4px 0 4px 16px; font-size: 1.15rem; }
+.hero figure { margin: 0; }
+.hero figcaption, figcaption { font-family: var(--display); font-size: 0.85rem; color: var(--muted); }
+@media (max-width: 760px) { header.hero { grid-template-columns: 1fr; } }
+
+/* line map svg */
+svg.map { display: block; width: 100%; height: auto; }
+svg.map .edge { stroke-linecap: round; fill: none; }
+svg.map .hit { stroke: transparent; stroke-width: 22; cursor: pointer; fill: none; }
+svg.map .stn { fill: var(--station); stroke: var(--ink); stroke-width: 2.5; }
+svg.map .end { fill: var(--station); stroke-width: 4.5; }
+svg.map text { font-family: var(--display); font-weight: 700; fill: var(--ink); font-size: 13px; text-anchor: middle; dominant-baseline: central; }
+
+/* rules */
+.rules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.rule { display: flex; flex-direction: column; gap: 8px; }
+.rule svg { max-width: 180px; }
+.rule p { font-size: 0.95rem; }
+.verdict { font-family: var(--display); font-weight: 700; font-size: 0.85rem; }
+.verdict.yes { color: var(--ok); } .verdict.no { color: var(--l1); }
+@media (max-width: 700px) { .rules { grid-template-columns: 1fr; } }
+
+/* bounds */
+.bounds { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+@media (max-width: 900px) { .bounds { grid-template-columns: 1fr; } }
+.bound { background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+.bound .formula { font-family: var(--mono); font-size: 0.95rem; }
+@media (max-width: 700px) { .bounds { grid-template-columns: 1fr; } }
+
+/* puzzle */
+.puzzle { background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; padding: 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; }
+.puzzle .board { max-width: 420px; width: 100%; justify-self: center; }
+.puzzle .side { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.meter { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.meter div { display: flex; flex-direction: column; }
+.meter b { font-family: var(--display); font-size: 1.6rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.meter span { font-family: var(--display); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.btns { display: flex; flex-wrap: wrap; gap: 8px; }
+button {
+  font-family: var(--display); font-weight: 700; font-size: 0.9rem;
+  background: var(--paper); color: var(--ink); border: 1.5px solid var(--ink); border-radius: 999px;
+  padding: 6px 14px; cursor: pointer;
+}
+button:hover { background: var(--ink); color: var(--paper); }
+button:focus-visible, .card:focus-visible { outline: 3px solid var(--l2); outline-offset: 2px; }
+button.primary { background: var(--ink); color: var(--paper); }
+.msg { font-size: 0.95rem; min-height: 3.2em; }
+.msg.good { color: var(--ok); } .msg.bad { color: var(--l1); }
+.routes { display: flex; flex-direction: column; gap: 4px; font-family: var(--mono); font-size: 0.85rem; }
+.routes div { display: flex; gap: 8px; align-items: center; overflow-wrap: anywhere; }
+.swatch { width: 18px; height: 6px; border-radius: 3px; flex: none; }
+@media (max-width: 760px) { .puzzle { grid-template-columns: 1fr; } }
+
+/* gallery */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.filters button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 12px; }
+.card { background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; padding: 8px 8px 10px; cursor: pointer; display: flex; flex-direction: column; gap: 6px; }
+.card:hover { border-color: var(--ink); }
+.card .cap { display: flex; justify-content: space-between; font-family: var(--display); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+.card .cap b { font-weight: 800; }
+.tag { font-family: var(--display); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 1px 6px; border-radius: 3px; align-self: flex-start; border: 1px solid currentColor; }
+.tag.semi { color: var(--l1); } .tag.beats { color: var(--warn); }
+.tags { display: flex; gap: 4px; flex-wrap: wrap; min-height: 18px; }
+
+/* tables */
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; font-family: var(--display); font-size: 0.92rem; font-variant-numeric: tabular-nums; min-width: 560px; width: 100%; }
+th, td { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+td.num { text-align: right; padding-right: 20px; }
+th.num { text-align: right; padding-right: 20px; }
+.src { font-family: var(--body); font-size: 0.85rem; color: var(--muted); }
+.pending { color: var(--warn); font-weight: 700; }
+ol.steps { margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 10px; }
+footer { font-size: 0.9rem; color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { svg.map .edge { transition: stroke 0.15s; } }
+</style>
+
+<main>
+  <header class="hero">
+    <div class="stack">
+      <span class="eyebrow">Erdős problem #583 · open since 1968</span>
+      <h1>Gallai's Path Conjecture</h1>
+      <p class="claim">Every connected graph on <span class="math">n</span> vertices can be cut into at most <span class="math">⌈n/2⌉</span> paths, with every edge in exactly one path.</p>
+      <p class="lede">Think of it as a route-planning question. The graph is a network of stations. You want to run as few lines as possible, every track served by exactly one line, and no line may visit a station twice. Gallai guessed you never need more than half as many lines as there are stations, rounded up.</p>
+    </div>
+    <figure class="stack">
+      <div id="heroMap"></div>
+      <figcaption>The complete graph on 7 stations has 21 tracks. Four lines cover it, which is ⌈7/2⌉ = 4. Three lines can't: a line on 7 stations has at most 6 tracks, and 3 × 6 = 18 &lt; 21.</figcaption>
+    </figure>
+  </header>
+
+  <section class="stack">
+    <span class="eyebrow">The rules</span>
+    <h2>What counts as a path decomposition</h2>
+    <p class="col">All three examples below use the same graph: a triangle 1–2–3 with a tail 0–1, so four edges in total. The question is how to split those four edges into lines. The goal is not to reach every station: one line 0–1–2–3 already visits them all but leaves edge 1–3 unused. Lines may only run along edges that exist (there is no 0–3 here), and every existing edge must belong to exactly one line.</p>
+    <p class="col">A <em>path</em> walks along edges and never repeats a vertex, so it can't close into a loop. A <em>decomposition</em> uses every edge exactly once. Both rules matter, and it is easy to relax one by accident. A 2024 blog claimed a computer check through 11 vertices, but its code allowed loops and allowed an edge to be covered twice, so the claim doesn't count.</p>
+    <div class="rules">
+      <div class="rule"><div id="r1"></div><span class="verdict yes">Valid</span><p>Two paths, red 0–1–2–3 and blue 1–3. Every edge used once, no station repeated within a line. One line can't do it: a path on 4 stations has at most 3 edges, and red can't continue 3–1 without returning to station 1.</p></div>
+      <div class="rule"><div id="r2"></div><span class="verdict no">Not a path</span><p>One line 1–2–3–1–0 returns to station 1. That's a trail with a loop in it, which isn't allowed.</p></div>
+      <div class="rule"><div id="r3"></div><span class="verdict no">Edge used twice</span><p>Red and blue both run over 1–3. A decomposition is a partition: each edge belongs to exactly one line.</p></div>
+    </div>
+  </section>
+
+  <section class="stack">
+    <span class="eyebrow">Why half</span>
+    <h2>Three ways to count, and where ⌈n/2⌉ comes from</h2>
+    <p class="col">Before searching for a decomposition you can often prove you need at least some number of paths, just by counting. These three arguments give the lower bounds the conjecture is measured against. The first two explain the ⌈n/2⌉, and the computer search uses them to skip hopeless branches.</p>
+    <div class="bounds">
+      <div class="bound">
+        <h3>Odd stations are line ends</h3>
+        <p class="formula">p ≥ (number of odd-degree vertices) / 2</p>
+        <p>A line passing <em>through</em> a station uses two of its tracks. Only a line that <em>ends</em> there uses one. So a station with an odd number of tracks must be the end of at least one line. Each line has two ends, so with <span class="math">t</span> odd stations you need at least <span class="math">t/2</span> lines. At most all <span class="math">n</span> vertices are odd, which gives <span class="math">n/2</span>.</p>
+      </div>
+      <div class="bound">
+        <h3>Lines have limited length</h3>
+        <p class="formula">p ≥ m / (n − 1)</p>
+        <p>A path visits each station at most once, so it has at most <span class="math">n − 1</span> edges. With <span class="math">m</span> edges you need at least <span class="math">m/(n−1)</span> paths. The complete graph has <span class="math">n(n−1)/2</span> edges, so it needs at least <span class="math">n/2</span>. For odd <span class="math">n</span> that rounds up to <span class="math">⌈n/2⌉</span>, which is why the conjecture says ceiling.</p>
+      </div>
+      <div class="bound">
+        <h3>Busy stations need many lines</h3>
+        <p class="formula">p ≥ ⌈deg(v) / 2⌉ for every vertex v</p>
+        <p>A path passes through a station at most once and uses at most two of its tracks there. A hub with 5 tracks needs at least 3 lines touching it. This bound never exceeds <span class="math">⌈(n−1)/2⌉</span>, so it doesn't change the conjecture, but it explains many small graphs that the first two bounds miss.</p>
+      </div>
+    </div>
+    <p class="col">So the conjecture says the worst case is exactly what counting already forces. The graphs that reach <span class="math">⌈n/2⌉</span> for odd <span class="math">n</span> are the <em>odd semi-cliques</em>: the complete graph on <span class="math">2k+1</span> vertices with at most <span class="math">k−1</span> edges removed. They still have more than <span class="math">k(2k)</span> edges, so <span class="math">k</span> paths can't hold them. Bonamy and Perrett asked whether these are the only graphs that need more than <span class="math">⌊n/2⌋</span>. That stronger question is still open too.</p>
+  </section>
+
+  <section class="stack" id="try">
+    <span class="eyebrow">Try it</span>
+    <h2>Build the lines yourself</h2>
+    <p class="col">Click tracks one by one to extend the current line from either end. Start a new line when the current one can't go further. Pick any graph from the gallery below to load it here.</p>
+    <div class="puzzle">
+      <div class="board" id="board"></div>
+      <div class="side">
+        <div class="meter">
+          <div><b id="mCovered">0/0</b><span>Tracks covered</span></div>
+          <div><b id="mPaths">0</b><span>Your lines</span></div>
+          <div><b id="mGoal">0</b><span>Best possible</span></div>
+        </div>
+        <p class="msg" id="msg">Click a track to start the first line.</p>
+        <div class="btns">
+          <button id="bNew" class="primary">New line</button>
+          <button id="bUndo">Undo</button>
+          <button id="bClear">Clear</button>
+          <button id="bSolve">Show a best solution</button>
+        </div>
+        <div class="routes" id="routes"></div>
+        <p class="src" id="gInfo"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="stack" id="gallery">
+    <span class="eyebrow">Every small graph</span>
+    <h2>The conjecture holding, graph by graph</h2>
+    <p class="col">These are all connected graphs on 2 to 6 vertices, plus the four 7-vertex graphs that need 4 paths. Each one is drawn with a smallest possible decomposition, found and checked by computer. The number shown is the path number <span class="math">p</span>, against the conjecture's limit <span class="math">⌈n/2⌉</span>. None goes over.</p>
+    <p class="col">Two tags mark the interesting ones. <span class="tag semi">semi-clique</span> graphs need the full <span class="math">⌈n/2⌉</span>. <span class="tag beats">beats counting</span> graphs need more paths than all three counting bounds predict. Only three graphs up to 6 vertices do this, and they show why the problem is hard: counting alone never proves the answer for them.</p>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="stack">
+    <span class="eyebrow">Why it's hard</span>
+    <h2>Loops are the enemy</h2>
+    <div class="col stack">
+      <p>Take the graph the puzzle opens with: triangle 0–2–4 and triangle 1–3–5, joined by the bridge 0–5. The best counting bound says 2 paths (7 edges, at most 5 per path). The real answer is 3. Here is why 2 can't work. Two paths have 4 ends. Stations 0 and 5 have odd degree, so each needs an end: that's 2. Now suppose no line ends at 2 or 4. Then a line passes through 2 (using 0–2 and 2–4 back to back) and through 4 (using 2–4 and 4–0), which makes the loop 0–2–4–0. Not allowed, so some line ends at 2 or 4. Those stations have even degree, so ends there come in pairs: triangle 0–2–4 holds at least 2 ends. The other triangle does too. That makes 2 + 2 + 2 = 6 ends, so at least 3 paths.</p>
+      <p>The counting bounds only see totals: how many odd stations, how many edges, the busiest station. The obstacle here is a shape: a triangle of even-degree stations forces two extra line ends that no total reveals. The other two <span class="tag beats">beats counting</span> graphs (a triangle on a forked tail, and K<sub>4</sub> beside a hub) fail counting the same way.</p>
+      <p>In 1968 László Lovász proved the version with loops allowed: every graph on <span class="math">n</span> vertices splits into at most <span class="math">⌊n/2⌋</span> pieces that are paths <em>or cycles</em>. Gallai's conjecture asks you to get rid of the cycles without paying for more pieces. Breaking a cycle costs a path, so the trick has to be to reroute rather than to cut, and nobody has found a way that works in general.</p>
+      <p>Proofs exist for special families where cycles are controlled: planar graphs, graphs with maximum degree at most 5, and sparse "degenerate" graphs. The general bound is still above <span class="math">n/2</span>, by a lower-order term.</p>
+    </div>
+  </section>
+
+  <section class="stack">
+    <span class="eyebrow">What's known</span>
+    <h2>The frontier</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Result</th><th>Who, when</th><th>Source checked</th></tr></thead>
+        <tbody>
+          <tr><td>Paths and cycles: at most ⌊n/2⌋ pieces</td><td>Lovász, 1968</td><td class="src">Cited in the Formal Conjectures Lean file</td></tr>
+          <tr><td>General bound n/2 + O(n<sup>3/4</sup>) paths</td><td>Pyber, 1996</td><td class="src">Secondhand (Erdős Problem a Day report)</td></tr>
+          <tr><td>True when maximum degree ≤ 5</td><td>Bonamy &amp; Perrett, 2019</td><td class="src">Cited in the Lean file; scope from the site report</td></tr>
+          <tr><td>Planar graphs: ⌊n/2⌋ paths, except K<sub>3</sub> and K<sub>5</sub> minus an edge</td><td>Blanché, Bonamy &amp; Bonichon</td><td class="src"><a href="https://arxiv.org/abs/2110.08870">arXiv 2110.08870</a>, abstract read</td></tr>
+          <tr><td>2-degenerate graphs: ⌊n/2⌋ paths, except the triangle</td><td>Anto &amp; Basavaraju, 2023</td><td class="src"><a href="https://arxiv.org/abs/2211.07159">arXiv 2211.07159</a>, abstract read</td></tr>
+          <tr><td>Computer check: every connected graph up to 8 vertices</td><td>Erdős Problem a Day, Jul 2026</td><td class="src"><a href="https://erdosproblemaday.com/report/583">Site report</a>; reproduced here</td></tr>
+          <tr><td>Computer check: every connected graph on 9 vertices (261,080)</td><td>This project, Nov 2026</td><td class="src" id="n9cell">Done: all pass. Exactly 9 graphs need 5 paths, the semi-cliques (K<sub>9</sub> minus ≤ 3 edges), so the Bonamy–Perrett form holds too.</td></tr>
+          <tr><td>Computer check: every connected graph on 10 vertices (11,716,571)</td><td>This project, Nov 2026</td><td class="src">Done: all split into at most 5 paths. 4 min 48 s on 16 cores with a Rust solver using randomized restarts.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="stack">
+    <span class="eyebrow">How the check works</span>
+    <h2>Testing every graph up to n vertices</h2>
+    <ol class="steps col">
+      <li><b>List every graph once.</b> nauty's <code>geng -c n</code> prints each connected graph on <span class="math">n</span> vertices exactly once up to relabelling: 853 for n = 7, 11,117 for n = 8, 261,080 for n = 9.</li>
+      <li><b>Prune with counting.</b> For a set of leftover edges, the search adds up the odd-vertex and edge-count bounds per connected component. If they already exceed the paths left, that branch is dead.</li>
+      <li><b>Branch on a forced choice.</b> If some vertex has odd degree, one line must end there, so the search only tries lines starting at that vertex. If every degree is even, it takes the lowest leftover edge and tries every line through it. Long lines are tried first.</li>
+      <li><b>Check the answer separately.</b> Each decomposition the search returns is rechecked by a few lines of code that share nothing with it: each piece is a real path, every edge appears exactly once, and the count is within the bound.</li>
+    </ol>
+    <p class="col">To find a decomposition the search only needs one lucky branch. Proving the exact minimum means ruling out every smaller one, which is far slower: 5 seconds versus 275 seconds for all graphs on 8 vertices.</p>
+  </section>
+
+  <footer class="col">Code and data: <code>~/Documents/erdos/583</code> (<code>gallai.py</code>, <code>gallery_data.py</code>). Problem page: <a href="https://erdosproblemaday.com/problem/583">erdosproblemaday.com/problem/583</a>.</footer>
+</main>
+
+<script>
+(function () {
+  const NS = "http://www.w3.org/2000/svg";
+  const LINES = ["--l1", "--l2", "--l3", "--l4", "--l5", "--l6"];
+  const lineColor = i => `var(${LINES[i % LINES.length]})`;
+
+  function layout(n, size, pad) {
+    const r = size / 2 - pad, c = size / 2;
+    return Array.from({ length: n }, (_, i) => {
+      const a = -Math.PI / 2 + (2 * Math.PI * i) / n;
+      return [c + r * Math.cos(a), c + r * Math.sin(a)];
+    });
+  }
+  function el(tag, attrs, parent) {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  // edge key independent of direction
+  const key = (a, b) => (a < b ? a + "-" + b : b + "-" + a);
+
+  // Draw graph: edges coloured by path index (or idle), path endpoints ringed.
+  function drawMap(container, n, edges, paths, opts = {}) {
+    const size = opts.size || 300, pad = opts.pad || 30, w = opts.width || 7;
+    const pos = layout(n, size, pad);
+    const svg = el("svg", { viewBox: `0 0 ${size} ${size}`, class: "map", role: "img", "aria-label": opts.label || `graph on ${n} vertices` });
+    const colorOf = {};
+    (paths || []).forEach((p, i) => { for (let j = 0; j + 1 < p.length; j++) colorOf[key(p[j], p[j + 1])] = i; });
+    const edgeEls = {};
+    edges.forEach(([a, b], idx) => {
+      const k = key(a, b), ci = colorOf[k];
+      const ln = el("line", { x1: pos[a][0], y1: pos[a][1], x2: pos[b][0], y2: pos[b][1], class: "edge", "stroke-width": ci === undefined ? w * 0.55 : w }, svg);
+      ln.style.stroke = ci === undefined ? "var(--idle)" : lineColor(ci);
+      edgeEls[k] = ln;
+    });
+    if (opts.onEdge) edges.forEach(([a, b]) => {
+      const h = el("line", { x1: pos[a][0], y1: pos[a][1], x2: pos[b][0], y2: pos[b][1], class: "hit" }, svg);
+      h.addEventListener("click", () => opts.onEdge(a, b));
+    });
+    const ends = {};
+    (paths || []).forEach((p, i) => { if (p.length > 1) { ends[p[0]] = ends[p[0]] ?? i; ends[p[p.length - 1]] = ends[p[p.length - 1]] ?? i; } });
+    const rr = opts.r || 11;
+    pos.forEach(([x, y], v) => {
+      const c = el("circle", { cx: x, cy: y, r: rr, class: ends[v] !== undefined ? "stn end" : "stn" }, svg);
+      if (ends[v] !== undefined) c.style.stroke = lineColor(ends[v]);
+      if (opts.labels !== false) { const t = el("text", { x, y }, svg); t.textContent = v; }
+    });
+    container.replaceChildren(svg);
+    return svg;
+  }
+
+  // ---------- static figures
+  const HERO = { n: 7, edges: [], paths: [[6,5,4,3,2,0,1],[1,2,4,0,5,3,6],[4,1,5,2,6,0,3],[3,1,6,4]] };
+  for (let i = 0; i < 7; i++) for (let j = i + 1; j < 7; j++) HERO.edges.push([i, j]);
+  drawMap(document.getElementById("heroMap"), 7, HERO.edges, HERO.paths, { size: 340, pad: 34, width: 7, label: "K7 split into 4 coloured paths" });
+
+  const E4 = [[0,1],[1,2],[2,3],[1,3]];
+  drawMap(document.getElementById("r1"), 4, E4, [[0,1,2,3],[1,3]], { size: 180, pad: 24, width: 6, r: 10 });
+  drawMap(document.getElementById("r2"), 4, E4, [[1,2,3,1,0]], { size: 180, pad: 24, width: 6, r: 10 });
+  const s3 = drawMap(document.getElementById("r3"), 4, E4, [[0,1,3],[3,1,2,3]], { size: 180, pad: 24, width: 6, r: 10 });
+  // show the doubled edge 1-3 as two parallel strokes
+  (function () {
+    const pos = layout(4, 180, 24), [a, b] = [pos[1], pos[3]];
+    const dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy), ox = -dy / L * 4, oy = dx / L * 4;
+    const first = s3.querySelector("circle");
+    for (const [s, col] of [[1, "var(--l1)"], [-1, "var(--l2)"]]) {
+      const ln = el("line", { x1: a[0] + s * ox, y1: a[1] + s * oy, x2: b[0] + s * ox, y2: b[1] + s * oy, class: "edge", "stroke-width": 4 });
+      ln.style.stroke = col; s3.insertBefore(ln, first);
+    }
+  })();
+
+  // ---------- puzzle
+  const P = { g: null, paths: [], cur: -1 };
+  const $ = id => document.getElementById(id);
+  function used() { const s = new Set(); P.paths.forEach(p => { for (let j = 0; j + 1 < p.length; j++) s.add(key(p[j], p[j + 1])); }); return s; }
+  function say(text, cls) { const m = $("msg"); m.textContent = text; m.className = "msg" + (cls ? " " + cls : ""); }
+  function render() {
+    const g = P.g;
+    drawMap($("board"), g.n, g.edges, P.paths, { size: 340, pad: 34, width: 8, onEdge: clickEdge, label: "puzzle graph, click tracks to build lines" });
+    const u = used(), lines = P.paths.filter(p => p.length > 1).length;
+    $("mCovered").textContent = `${u.size}/${g.edges.length}`;
+    $("mPaths").textContent = lines;
+    $("mGoal").textContent = g.p;
+    const box = $("routes"); box.replaceChildren();
+    P.paths.forEach((p, i) => {
+      if (p.length < 2) return;
+      const d = document.createElement("div"), s = document.createElement("span");
+      s.className = "swatch"; s.style.background = lineColor(i);
+      d.append(s, document.createTextNode(p.join(" – ") + (i === P.cur ? "   (current)" : "")));
+      box.appendChild(d);
+    });
+    $("gInfo").textContent = `n = ${g.n} vertices, m = ${g.edges.length} edges. Conjecture limit ⌈n/2⌉ = ${Math.ceil(g.n / 2)}. Counting bounds: ${Math.max(1, g.lbOdd)} from odd vertices (${g.odd} odd), ${g.lbEdge} from edge count, ${Math.ceil(maxDeg(g) / 2)} from the busiest station. graph6: ${g.g6}`;
+    if (u.size === g.edges.length && g.edges.length) {
+      if (lines <= g.p) say(`Done in ${lines} lines, which is the best possible.`, "good");
+      else if (lines <= Math.ceil(g.n / 2)) say(`All tracks covered in ${lines} lines. Within Gallai's limit of ${Math.ceil(g.n / 2)}, but ${g.p} is possible. Try again?`, "");
+      else say(`All tracks covered with ${lines} lines, over the limit of ${Math.ceil(g.n / 2)}. The conjecture says you can do better, and here ${g.p} works.`, "bad");
+    }
+  }
+  function load(g) { P.g = g; P.paths = []; P.cur = -1; say("Click a track to start the first line."); render(); }
+  function clickEdge(a, b) {
+    const u = used(), k = key(a, b);
+    if (u.has(k)) {
+      // allow removing the last edge of the current path from either end
+      const p = P.paths[P.cur];
+      if (p && p.length > 1 && (key(p[0], p[1]) === k || key(p[p.length - 2], p[p.length - 1]) === k)) {
+        if (key(p[p.length - 2], p[p.length - 1]) === k) p.pop(); else p.shift();
+        if (p.length < 2) { P.paths.splice(P.cur, 1); P.cur = P.paths.length - 1; }
+        say("Removed that track from the current line."); render(); return;
+      }
+      say("That track already belongs to a line. Each track is used exactly once.", "bad"); return;
+    }
+    let p = P.paths[P.cur];
+    if (!p) { P.paths.push([a, b]); P.cur = P.paths.length - 1; say("Line started. Keep extending it from either end."); render(); return; }
+    const has = v => p.includes(v), s = p[0], e = p[p.length - 1];
+    if (e === a && !has(b)) p.push(b);
+    else if (e === b && !has(a)) p.push(a);
+    else if (s === a && !has(b)) p.unshift(b);
+    else if (s === b && !has(a)) p.unshift(a);
+    else {
+      if ((a === s || a === e || b === s || b === e)) say("That would revisit a station on this line and close a loop. Start a new line for it.", "bad");
+      else say("That track doesn't touch an end of the current line. Press New line to start another.", "bad");
+      return;
+    }
+    say("Extended."); render();
+  }
+  $("bNew").addEventListener("click", () => {
+    if (P.cur >= 0 && P.paths[P.cur].length < 2) return;
+    P.cur = P.paths.length; P.paths.push([]); say("New line: click any free track."); render();
+  });
+  $("bUndo").addEventListener("click", () => {
+    const p = P.paths[P.cur];
+    if (!p) return;
+    if (p.length > 2) p.pop(); else { P.paths.splice(P.cur, 1); P.cur = P.paths.length - 1; }
+    say("Undone."); render();
+  });
+  $("bClear").addEventListener("click", () => load(P.g));
+  $("bSolve").addEventListener("click", () => {
+    P.paths = P.g.paths.map(p => p.slice()); P.cur = P.paths.length - 1;
+    render(); say(`A best decomposition: ${P.g.p} lines. Clear to try your own.`, "good");
+  });
+
+  // ---------- gallery
+  let DATA = [], filter = "6";
+  const maxDeg = g => { const d = new Array(g.n).fill(0); g.edges.forEach(([a, b]) => { d[a]++; d[b]++; }); return Math.max(...d); };
+  const beats = g => g.p > Math.max(1, g.lbOdd, g.lbEdge, Math.ceil(maxDeg(g) / 2));
+  const FILTERS = [["3", "n = 3"], ["4", "n = 4"], ["5", "n = 5"], ["6", "n = 6"], ["7", "n = 7 (extremal)"], ["semi", "Semi-cliques"], ["beats", "Beats counting"]];
+  function buildFilters() {
+    const box = $("filters"); box.replaceChildren();
+    FILTERS.forEach(([k, label]) => {
+      const b = document.createElement("button"); b.textContent = label; b.id = "f-" + k;
+      b.setAttribute("aria-pressed", String(k === filter));
+      b.addEventListener("click", () => { filter = k; buildFilters(); buildGrid(); });
+      box.appendChild(b);
+    });
+  }
+  function buildGrid() {
+    const pick = DATA.filter(g => filter === "semi" ? g.semi : filter === "beats" ? beats(g) : String(g.n) === filter);
+    const grid = $("grid"); grid.replaceChildren();
+    pick.forEach(g => {
+      const c = document.createElement("div"); c.className = "card"; c.tabIndex = 0; c.setAttribute("role", "button");
+      c.setAttribute("aria-label", `Load graph ${g.g6} into the puzzle`);
+      const m = document.createElement("div");
+      drawMap(m, g.n, g.edges, g.paths, { size: 120, pad: 12, width: 4, r: 4.5, labels: false });
+      const cap = document.createElement("div"); cap.className = "cap";
+      cap.innerHTML = `<span>p = <b>${g.p}</b></span><span>limit ${Math.ceil(g.n / 2)}</span>`;
+      const tags = document.createElement("div"); tags.className = "tags";
+      if (g.semi) tags.innerHTML += `<span class="tag semi">semi-clique</span>`;
+      if (beats(g)) tags.innerHTML += `<span class="tag beats">beats counting</span>`;
+      c.append(m, cap, tags);
+      const go = () => { load(g); $("try").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
+      c.addEventListener("click", go);
+      c.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+      grid.appendChild(c);
+    });
+  }
+
+  fetch("gallery.json").then(r => r.json()).then(d => {
+    DATA = d;
+    buildFilters(); buildGrid();
+    // start the puzzle on a "beats counting" graph: two triangles sharing a bridge are a good first lesson
+    load(DATA.find(g => g.g6 === "EQjO") || DATA.find(g => g.n === 5));
+  }).catch(() => { $("grid").textContent = "The graph data didn't load. Reload the page to try again."; });
+})();
+</script>

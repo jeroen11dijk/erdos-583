@@ -1,0 +1,865 @@
+BEATS	I?`Dd_wx?	15	2
+BEATS	I?`Dd_w\?	15	2
+BEATS	I?`Dd_wpG	15	2
+BEATS	I?`Dd_wz?	16	3
+BEATS	I?`Dd_w^?	16	3
+BEATS	I?`Dd_wr_	16	3
+BEATS	I?`Dd_wZ_	16	3
+BEATS	I?`Dd_wrG	16	3
+BEATS	I?`Dd`cm?	15	2
+BEATS	I?`Dd`ck_	15	2
+BEATS	I?`Dd`cgo	15	2
+BEATS	I?`Dd`cao	15	2
+BEATS	I?`Dd`cIo	15	2
+BEATS	I?`Dd`cEo	15	2
+BEATS	I?`Dd`ckG	15	2
+BEATS	I?`Dd`ceG	15	2
+BEATS	I?`Dd`ccg	15	2
+BEATS	I?`Dd`cEg	15	2
+BEATS	I?`Dd`cCw	15	2
+BEATS	I?`Dd`cm_	16	3
+BEATS	I?`Dd`cko	16	3
+BEATS	I?`Dd`cio	16	3
+BEATS	I?`Dd`ceo	16	3
+BEATS	I?`Dd`cMo	16	3
+BEATS	I?`Dd`cmo	17	3
+BEATS	I?`Dd`Km?	15	3
+BEATS	I?`Dd`KM_	15	3
+BEATS	I?`Dd`Kgo	15	2
+BEATS	I?`Dd`KKo	15	2
+BEATS	I?`Dd`Kao	15	2
+BEATS	I?`Dd`KIo	15	2
+BEATS	I?`Dd`KkG	15	2
+BEATS	I?`Dd`KiG	15	2
+BEATS	I?`Dd`KMG	15	3
+BEATS	I?`Dd`KKg	15	2
+BEATS	I?`Dd`KIg	15	2
+BEATS	I?`Dd`Km_	16	3
+BEATS	I?`Dd`Kko	16	3
+BEATS	I?`Dd`Kio	16	3
+BEATS	I?`Dd`KMo	16	3
+BEATS	I?`Dd`KmG	16	3
+BEATS	I?`Dd`KMg	16	3
+BEATS	I?`Dd`Kmo	17	3
+BEATS	I?`DdboKo	16	2
+BEATS	I?`DdawxG	17	3
+BEATS	I?`DdawrG	17	4
+BEATS	I?`DdawzG	18	3
+BEATS	I?`DdbKm_	17	3
+BEATS	I?`DdbKMg	17	3
+BEATS	I?`DdbKmg	18	3
+BEATS	I?`Dd`kEo	16	2
+BEATS	I?`Dd`kmG	17	3
+BEATS	I?`Dd`kMg	17	3
+BEATS	I?`Ddaqx_	17	3
+BEATS	I?`Ddaqr_	17	3
+BEATS	I?`Ddaqpo	17	3
+BEATS	I?`Ddaqpg	17	4
+BEATS	I?`DdaqXg	17	3
+BEATS	I?`DdaqRg	17	3
+BEATS	I?`DdaqPw	17	3
+BEATS	I?`Ddaqxg	18	3
+BEATS	I?`Ddaqrg	18	3
+BEATS	I?`Ddaqpw	18	3
+BEATS	I?`Dd_yRO	16	2
+BEATS	I?`Dd_yXg	17	3
+BEATS	I?`Dd_yRg	17	4
+BEATS	I?`Dd_yPw	17	3
+BEATS	I?`Dd_yrg	18	3
+BEATS	I?`Dd_yZg	18	3
+BEATS	I?`Dd_yRw	18	3
+BEATS	I?`DdbEMg	17	3
+BEATS	I?`DdbEKw	17	3
+BEATS	I?`DdbEmg	18	3
+BEATS	I?`DdbEkw	18	3
+BEATS	I?`Dd`Mm_	17	3
+BEATS	I?`Dd`MmG	17	3
+BEATS	I?`Dd`MMW	17	3
+BEATS	I?`Dd`Mmg	18	3
+BEATS	I?`Dd`MMw	18	3
+BEATS	I?`Ddayz_	19	3
+BEATS	I?`Ddayro	19	3
+BEATS	I?`DdbMmo	19	3
+BEATS	I?`DdbMmg	19	3
+BEATS	I?`DdarXo	18	3
+BEATS	I?`DdarRo	18	3
+BEATS	I?`Ddarxo	19	3
+BEATS	I?`Ddarro	19	3
+BEATS	I?`DdajTo	18	3
+BEATS	I?`DdajRo	18	3
+BEATS	I?`Ddajv_	19	3
+BEATS	I?`Ddajto	19	3
+BEATS	I?`Ddajro	19	3
+BEATS	I?`DdajVo	19	3
+BEATS	I?`Ddajvo	20	4
+BEATS	I?`Dd_zpo	18	3
+BEATS	I?`Dd_zXo	18	3
+BEATS	I?`Dd_zRo	18	4
+BEATS	I?`Dd_zro	19	3
+BEATS	I?`Dd_zZo	19	3
+BEATS	I?`DdbFmo	19	3
+BEATS	I?`DdbFkw	19	3
+BEATS	I?`Dd`Nmo	19	3
+BEATS	I?`Dd`NMw	19	3
+BEATS	I?`DdbNmo	20	3
+BEATS	I?`DdbNmw	21	4
+BEATS	I?`DeRHRW	17	3
+BEATS	I?`DeRHKw	17	3
+BEATS	I?`DeRHrW	18	3
+BEATS	I?`DeRHkw	18	3
+BEATS	I?`DePLrO	17	3
+BEATS	I?`DePLrW	18	3
+BEATS	I?`DePLLw	18	3
+BEATS	I?`DeRLlo	19	3
+BEATS	I?`DeRLrW	19	3
+BEATS	I?`D`pcm?	15	3
+BEATS	I?`D`pce_	15	3
+BEATS	I?`D`pcgo	15	2
+BEATS	I?`D`pcco	15	2
+BEATS	I?`D`pcao	15	2
+BEATS	I?`D`pckG	15	2
+BEATS	I?`D`pciG	15	2
+BEATS	I?`D`pceG	15	3
+BEATS	I?`D`pccg	15	2
+BEATS	I?`D`pcag	15	2
+BEATS	I?`D`pcEg	15	2
+BEATS	I?`D`pcm_	16	3
+BEATS	I?`D`pcko	16	3
+BEATS	I?`D`pcio	16	3
+BEATS	I?`D`pceo	16	3
+BEATS	I?`D`pcmG	16	3
+BEATS	I?`D`pceg	16	3
+BEATS	I?`D`pcmo	17	3
+BEATS	I?`D`qwR_	16	2
+BEATS	I?`D`qwPo	16	2
+BEATS	I?`D`rcm?	16	2
+BEATS	I?`D`rceO	16	2
+BEATS	I?`D`rcEo	16	2
+BEATS	I?`D`rcmG	17	3
+BEATS	I?`D`rceg	17	3
+BEATS	I?`D`rcMg	17	3
+BEATS	I?`D`rceW	17	3
+BEATS	I?`D`rcMW	17	3
+BEATS	I?`D`rcEw	17	3
+BEATS	I?`D`psm?	16	2
+BEATS	I?`D`psao	16	2
+BEATS	I?`D`psmG	17	3
+BEATS	I?`D`psig	17	3
+BEATS	I?`D`psaw	17	3
+BEATS	I?`D`rKM_	16	2
+BEATS	I?`D`rKKo	16	2
+BEATS	I?`D`rKmG	17	3
+BEATS	I?`D`rKkg	17	3
+BEATS	I?`D`rKMg	17	3
+BEATS	I?`D`qqRO	16	2
+BEATS	I?`D`qqpg	17	3
+BEATS	I?`D`qqXg	17	3
+BEATS	I?`D`qqPw	17	3
+BEATS	I?`D`qqrg	18	3
+BEATS	I?`D`qqZg	18	3
+BEATS	I?`D`qqRw	18	3
+BEATS	I?`D`rEm_	17	3
+BEATS	I?`D`rEmG	17	3
+BEATS	I?`D`rEMW	17	3
+BEATS	I?`D`rEmg	18	3
+BEATS	I?`D`rEMw	18	3
+BEATS	I?`D`peeO	16	2
+BEATS	I?`D`pem_	17	3
+BEATS	I?`D`peeo	17	3
+BEATS	I?`D`pemG	17	3
+BEATS	I?`D`peeW	17	3
+BEATS	I?`D`pemg	18	3
+BEATS	I?`D`peew	18	3
+BEATS	I?`D`qrpo	18	3
+BEATS	I?`D`qrXo	18	3
+BEATS	I?`D`qrRo	18	4
+BEATS	I?`D`qrro	19	3
+BEATS	I?`D`qrZo	19	3
+BEATS	I?`D`qjpo	18	3
+BEATS	I?`D`qjto	19	3
+BEATS	I?`D`qj\o	19	3
+BEATS	I?`D`rFmo	19	3
+BEATS	I?`D`rFMw	19	3
+BEATS	I?`D`pfio	18	3
+BEATS	I?`D`pfeo	18	4
+BEATS	I?`D`pfmo	19	3
+BEATS	I?`D`pfew	19	3
+BEATS	I?`DeGwM?	14	4
+BEATS	I?`DeGwkO	15	2
+BEATS	I?`DeGwiO	15	2
+BEATS	I?`DeGwMO	15	3
+BEATS	I?`DeGwKo	15	2
+BEATS	I?`DeGwIo	15	2
+BEATS	I?`DeGwkG	15	2
+BEATS	I?`DeGwiG	15	2
+BEATS	I?`DeGwMG	15	3
+BEATS	I?`DeGwgg	15	2
+BEATS	I?`DeGwKg	15	2
+BEATS	I?`DeGwag	15	2
+BEATS	I?`DeGwIg	15	2
+BEATS	I?`DeGwKW	15	2
+BEATS	I?`DeGwIW	15	2
+BEATS	I?`DeGwm_	16	3
+BEATS	I?`DeGwmO	16	3
+BEATS	I?`DeGwMo	16	3
+BEATS	I?`DeGwmG	16	3
+BEATS	I?`DeGwkg	16	3
+BEATS	I?`DeGwig	16	3
+BEATS	I?`DeGwMg	16	3
+BEATS	I?`DeGwMW	16	3
+BEATS	I?`DeGwmg	17	3
+BEATS	I?`DeIwm_	17	3
+BEATS	I?`DeIwmO	17	3
+BEATS	I?`DeIwmG	17	4
+BEATS	I?`DeIwkW	17	3
+BEATS	I?`DeIwmg	18	3
+BEATS	I?`DeIwmW	18	3
+BEATS	I?`DeJKkg	17	3
+BEATS	I?`DeJKpW	17	3
+BEATS	I?`DeJKmg	18	3
+BEATS	I?`DeJKrW	18	3
+BEATS	I?`DeGxmO	17	3
+BEATS	I?`DeGxMo	17	3
+BEATS	I?`DeGxmG	17	3
+BEATS	I?`DeGxMg	17	3
+BEATS	I?`DeGxMW	17	4
+BEATS	I?`DeGxmW	18	3
+BEATS	I?`DeGxMw	18	3
+BEATS	I?`DeJDko	17	3
+BEATS	I?`DeJDRW	17	3
+BEATS	I?`DeJDKw	17	3
+BEATS	I?`DeJDrW	18	3
+BEATS	I?`DeJDkw	18	3
+BEATS	I?`DeHLrO	17	3
+BEATS	I?`DeHLrG	17	3
+BEATS	I?`DeHLrW	18	3
+BEATS	I?`DeHLMw	18	3
+BEATS	I?`DeIymo	19	3
+BEATS	I?`DeIymg	19	3
+BEATS	I?`DeIxmo	19	3
+BEATS	I?`DeIxmW	19	3
+BEATS	I?`DeJLmo	19	3
+BEATS	I?`DeJLrW	19	3
+BEATS	I?`DeIrmo	19	3
+BEATS	I?`DeIrkw	19	3
+BEATS	I?`DeIjmo	19	3
+BEATS	I?`DeIjiw	19	3
+BEATS	I?`DeGzmo	19	3
+BEATS	I?`DeGzMw	19	3
+BEATS	I?`DeIzmo	20	3
+BEATS	I?`DeIzmw	21	4
+BEATS	I?`DbIweO	16	2
+BEATS	I?`DbIwEo	16	2
+BEATS	I?`DbIwm_	17	3
+BEATS	I?`DbIwmG	17	3
+BEATS	I?`DbIwkg	17	3
+BEATS	I?`DbIwmg	18	3
+BEATS	I?`DbJcXO	16	2
+BEATS	I?`DbHsXO	16	2
+BEATS	I?`DbHkXO	16	2
+BEATS	I?`DbIqkg	17	3
+BEATS	I?`DbIqig	17	3
+BEATS	I?`DbIqeg	17	3
+BEATS	I?`DbIqMg	17	3
+BEATS	I?`DbIqmg	18	3
+BEATS	I?`DbIim_	17	3
+BEATS	I?`DbIimG	17	3
+BEATS	I?`DbIiig	17	3
+BEATS	I?`DbIimg	18	3
+BEATS	I?`DbIYXO	16	2
+BEATS	I?`DbIYm_	17	3
+BEATS	I?`DbIYx_	17	3
+BEATS	I?`DbIYMo	17	3
+BEATS	I?`DbIYXo	17	3
+BEATS	I?`DbIYmG	17	3
+BEATS	I?`DbIYxG	17	3
+BEATS	I?`DbIYig	17	3
+BEATS	I?`DbIYeg	17	3
+BEATS	I?`DbIYXW	17	3
+BEATS	I?`DbIYmg	18	3
+BEATS	I?`DbIYMw	18	3
+BEATS	I?`DbGyeO	16	2
+BEATS	I?`DbGym_	17	3
+BEATS	I?`DbGyeo	17	3
+BEATS	I?`DbGyig	17	3
+BEATS	I?`DbGyeg	17	4
+BEATS	I?`DbGyaw	17	3
+BEATS	I?`DbGymg	18	3
+BEATS	I?`DbGyew	18	3
+BEATS	I?`DbHdxO	17	3
+BEATS	I?`DbHdXW	17	3
+BEATS	I?`DbHdxW	18	3
+BEATS	I?`DbHdew	18	3
+BEATS	I?`DbIymg	19	3
+BEATS	I?`DbIZmo	19	3
+BEATS	I?`DbGzio	18	3
+BEATS	I?`DbGzeo	18	4
+BEATS	I?`DbGzmo	19	3
+BEATS	I?`DbGzew	19	3
+BEATS	I?`DaYwkO	16	2
+BEATS	I?`DaYwKo	16	2
+BEATS	I?`DaYwm_	17	3
+BEATS	I?`DaYwmG	17	3
+BEATS	I?`DaYwmg	18	3
+BEATS	I?`DaZKr?	16	2
+BEATS	I?`DaZKqO	16	2
+BEATS	I?`DaZKRO	16	2
+BEATS	I?`DaZKKo	16	2
+BEATS	I?`DaZKrO	17	3
+BEATS	I?`DaZKrG	17	3
+BEATS	I?`DaZKrW	18	3
+BEATS	I?`DaXkRO	16	2
+BEATS	I?`DaYqRO	16	2
+BEATS	I?`DaYqm_	17	3
+BEATS	I?`DaYqr_	17	3
+BEATS	I?`DaYqMo	17	3
+BEATS	I?`DaYqRo	17	3
+BEATS	I?`DaYqkg	17	3
+BEATS	I?`DaYqMg	17	4
+BEATS	I?`DaYqKw	17	3
+BEATS	I?`DaYqIw	17	3
+BEATS	I?`DaYqmg	18	3
+BEATS	I?`DaYqMw	18	3
+BEATS	I?`DaXqbO	16	2
+BEATS	I?`DaXqr_	17	3
+BEATS	I?`DaXqbo	17	3
+BEATS	I?`DaXqrG	17	3
+BEATS	I?`DaXqbW	17	3
+BEATS	I?`DaWypO	16	2
+BEATS	I?`DaWym_	17	3
+BEATS	I?`DaWyr_	17	3
+BEATS	I?`DaWypo	17	3
+BEATS	I?`DaWymG	17	3
+BEATS	I?`DaWyrG	17	3
+BEATS	I?`DaWyMg	17	3
+BEATS	I?`DaWykW	17	3
+BEATS	I?`DaWypW	17	3
+BEATS	I?`DaWyKw	17	3
+BEATS	I?`DaWymg	18	3
+BEATS	I?`DaWykw	18	3
+BEATS	I?`DaXLrO	17	3
+BEATS	I?`DaXLRW	17	3
+BEATS	I?`DaXLrW	18	3
+BEATS	I?`DaXLkw	18	3
+BEATS	I?`DaYymg	19	3
+BEATS	I?`DaZLrW	19	3
+BEATS	I?`DaYrmo	19	3
+BEATS	I?`DaYrMw	19	3
+BEATS	I?`DaWzmo	19	3
+BEATS	I?`DfRgY_	17	2
+BEATS	I?`DdqwpW	18	4
+BEATS	I?`DdqwXW	18	3
+BEATS	I?`DdqwRW	18	3
+BEATS	I?`DdqwPw	18	3
+BEATS	I?`DdqwxW	19	3
+BEATS	I?`DdqwrW	19	3
+BEATS	I?`Ddqwpw	19	3
+BEATS	I?`Ddpwm?	17	2
+BEATS	I?`Ddpwk_	17	2
+BEATS	I?`DdpwM_	17	2
+BEATS	I?`DdrcmG	18	3
+BEATS	I?`Ddrceg	18	3
+BEATS	I?`DdrckW	18	3
+BEATS	I?`DdrciW	18	3
+BEATS	I?`DdrceW	18	4
+BEATS	I?`DdrcMW	18	3
+BEATS	I?`Ddrccw	18	3
+BEATS	I?`Ddrcaw	18	3
+BEATS	I?`DdrcEw	18	3
+BEATS	I?`DdrcmW	19	3
+BEATS	I?`Ddrcew	19	3
+BEATS	I?`DdpsiW	18	3
+BEATS	I?`DdpsMW	18	3
+BEATS	I?`Ddpsaw	18	3
+BEATS	I?`DdpsIw	18	3
+BEATS	I?`DdrKko	18	3
+BEATS	I?`DdrKmG	18	3
+BEATS	I?`DdrKkg	18	3
+BEATS	I?`DdrKkW	18	4
+BEATS	I?`DdrKiW	18	3
+BEATS	I?`DdrKMW	18	3
+BEATS	I?`DdrKgw	18	3
+BEATS	I?`DdrKKw	18	3
+BEATS	I?`DdrKmW	19	3
+BEATS	I?`DdrKkw	19	3
+BEATS	I?`DdpkkW	18	3
+BEATS	I?`DdpkeW	18	3
+BEATS	I?`DdpkMW	18	3
+BEATS	I?`Ddpkcw	18	3
+BEATS	I?`DdpkKw	18	3
+BEATS	I?`DdpkEw	18	3
+BEATS	I?`DdqyXo	19	3
+BEATS	I?`DdqyRo	19	3
+BEATS	I?`Ddqyxo	20	3
+BEATS	I?`Ddqyro	20	3
+BEATS	I?`Ddremo	20	3
+BEATS	I?`Ddreew	20	3
+BEATS	I?`Ddpuio	19	3
+BEATS	I?`DdrMmo	20	3
+BEATS	I?`DdrMkw	20	3
+BEATS	I?`Ddpmeo	19	3
+BEATS	I?`DdrFmg	20	3
+BEATS	I?`DfJcX_	17	2
+BEATS	I?`DfIyMo	19	3
+BEATS	I?`DfIymo	20	3
+BEATS	I?`Dbhs\?	17	2
+BEATS	I?`Dbiyio	19	3
+BEATS	I?`DbiyMo	19	3
+BEATS	I?`DeZKrO	18	3
+BEATS	I?`DeZKRW	18	3
+BEATS	I?`DeZKKw	18	3
+BEATS	I?`DeZKrW	19	3
+BEATS	I?`DeZKkw	19	3
+BEATS	I?`DeYyMo	19	3
+BEATS	I?`DeYymo	20	3
+BEATS	I?`DeZLrW	20	3
+BEATS	I?`DbYyko	19	3
+BEATS	I?`DbYyeo	19	3
+BEATS	I?`DbYyMo	19	3
+BEATS	I?`Ddewpo	18	3
+BEATS	I?`DdewRo	18	3
+BEATS	I?`DdewrG	18	3
+BEATS	I?`Ddewpg	18	3
+BEATS	I?`DdewRg	18	3
+BEATS	I?`DdewPw	18	3
+BEATS	I?`Ddewro	19	3
+BEATS	I?`Ddewrg	19	3
+BEATS	I?`Ddewpw	19	3
+BEATS	I?`DdewRw	19	3
+BEATS	I?`Ddewrw	20	4
+BEATS	I?`Ddfceo	18	3
+BEATS	I?`Ddfckg	18	3
+BEATS	I?`Ddfceg	18	3
+BEATS	I?`Ddfcgw	18	3
+BEATS	I?`Ddfccw	18	4
+BEATS	I?`DdfcKw	18	3
+BEATS	I?`Ddfcaw	18	3
+BEATS	I?`DdfcEw	18	3
+BEATS	I?`Ddfckw	19	3
+BEATS	I?`Ddfcew	19	3
+BEATS	I?`Dddsgw	18	3
+BEATS	I?`DddsKw	18	3
+BEATS	I?`Dddsaw	18	3
+BEATS	I?`DddsIw	18	3
+BEATS	I?`DdfKr_	18	3
+BEATS	I?`DdfKko	18	3
+BEATS	I?`DdfKrG	18	3
+BEATS	I?`DdfKkg	18	3
+BEATS	I?`DdfKqg	18	3
+BEATS	I?`DdfKig	18	3
+BEATS	I?`DdfKMg	18	3
+BEATS	I?`DdfKpg	18	3
+BEATS	I?`DdfKRg	18	3
+BEATS	I?`DdfKgw	18	3
+BEATS	I?`DdfKKw	18	3
+BEATS	I?`DdfKaw	18	3
+BEATS	I?`DdfKIw	18	3
+BEATS	I?`DdfKmo	19	3
+BEATS	I?`DdfKmg	19	3
+BEATS	I?`DdfKrg	19	3
+BEATS	I?`DdfKkw	19	3
+BEATS	I?`DdfKiw	19	3
+BEATS	I?`DdfKMw	19	3
+BEATS	I?`DdfKmw	20	4
+BEATS	I?`Dddkeg	18	3
+BEATS	I?`DddkMg	18	3
+BEATS	I?`Dddkcw	18	3
+BEATS	I?`DddkKw	18	3
+BEATS	I?`Dddkaw	18	3
+BEATS	I?`DddkIw	18	3
+BEATS	I?`DddkEw	18	4
+BEATS	I?`Dddkew	19	3
+BEATS	I?`DddkMw	19	3
+BEATS	I?`Ddfkmo	20	3
+BEATS	I?`Ddd{io	19	3
+BEATS	I?`Ddd{Mo	19	3
+BEATS	I?`DdeyzO	20	3
+BEATS	I?`DdfMmo	20	3
+BEATS	I?`DdfMmW	20	3
+BEATS	I?`Ddej~?	20	3
+BEATS	I?`Ddejv_	20	3
+BEATS	I?`DdejvG	20	3
+BEATS	I?`Dbfo{?	17	2
+BEATS	I?`DbfKbg	18	3
+BEATS	I?`DbfKRg	18	3
+BEATS	I?`DdUwpo	18	3
+BEATS	I?`DdUwpg	18	3
+BEATS	I?`DdUwTg	18	3
+BEATS	I?`DdUwpW	18	3
+BEATS	I?`DdUwTW	18	3
+BEATS	I?`DdUwPw	18	3
+BEATS	I?`DdUwto	19	3
+BEATS	I?`DdUwtg	19	3
+BEATS	I?`DdUwtW	19	3
+BEATS	I?`DdUwpw	19	3
+BEATS	I?`DdUwTw	19	3
+BEATS	I?`DdUwtw	20	4
+BEATS	I?`DdVceo	18	3
+BEATS	I?`DdVcig	18	3
+BEATS	I?`DdVceg	18	3
+BEATS	I?`DdVciW	18	3
+BEATS	I?`DdVceW	18	3
+BEATS	I?`DdVccw	18	3
+BEATS	I?`DdVcaw	18	4
+BEATS	I?`DdVcIw	18	3
+BEATS	I?`DdVcEw	18	3
+BEATS	I?`DdVciw	19	3
+BEATS	I?`DdVcew	19	3
+BEATS	I?`DdVSio	18	3
+BEATS	I?`DdVSMo	18	3
+BEATS	I?`DdVSkg	18	3
+BEATS	I?`DdVSig	18	3
+BEATS	I?`DdVSeg	18	3
+BEATS	I?`DdVSMg	18	3
+BEATS	I?`DdVSTg	18	3
+BEATS	I?`DdVSkW	18	3
+BEATS	I?`DdVSiW	18	3
+BEATS	I?`DdVSeW	18	3
+BEATS	I?`DdVSMW	18	3
+BEATS	I?`DdVSTW	18	3
+BEATS	I?`DdVScw	18	3
+BEATS	I?`DdVSKw	18	3
+BEATS	I?`DdVSaw	18	3
+BEATS	I?`DdVSIw	18	3
+BEATS	I?`DdVSEw	18	3
+BEATS	I?`DdVSmo	19	3
+BEATS	I?`DdVSmg	19	3
+BEATS	I?`DdVSmW	19	3
+BEATS	I?`DdVSkw	19	3
+BEATS	I?`DdVSiw	19	3
+BEATS	I?`DdVSew	19	3
+BEATS	I?`DdVSMw	19	3
+BEATS	I?`DdVSmw	20	4
+BEATS	I?`DdTseo	18	3
+BEATS	I?`DdTseg	18	3
+BEATS	I?`DdTsMg	18	3
+BEATS	I?`DdTseW	18	3
+BEATS	I?`DdTsMW	18	3
+BEATS	I?`DdTscw	18	3
+BEATS	I?`DdTsKw	18	3
+BEATS	I?`DdTsaw	18	3
+BEATS	I?`DdTsIw	18	3
+BEATS	I?`DdTsEw	18	4
+BEATS	I?`DdTsew	19	3
+BEATS	I?`DdTsMw	19	3
+BEATS	I?`DdVKko	18	3
+BEATS	I?`DdVKkg	18	3
+BEATS	I?`DdVKig	18	3
+BEATS	I?`DdVKkW	18	3
+BEATS	I?`DdVKiW	18	3
+BEATS	I?`DdVKKw	18	3
+BEATS	I?`DdVKaw	18	3
+BEATS	I?`DdVKIw	18	3
+BEATS	I?`DdVKkw	19	3
+BEATS	I?`DdVKiw	19	3
+BEATS	I?`DdTkgw	18	3
+BEATS	I?`DdTkcw	18	3
+BEATS	I?`DdTkKw	18	3
+BEATS	I?`DdTkaw	18	3
+BEATS	I?`DdTkIw	18	3
+BEATS	I?`DdTkEw	18	3
+BEATS	I?`DdT[ko	18	3
+BEATS	I?`DdT[kg	18	3
+BEATS	I?`DdT[Mg	18	3
+BEATS	I?`DdT[kW	18	3
+BEATS	I?`DdT[MW	18	3
+BEATS	I?`DdT[gw	18	3
+BEATS	I?`DdT[cw	18	3
+BEATS	I?`DdT[Kw	18	4
+BEATS	I?`DdT[Iw	18	3
+BEATS	I?`DdT[Ew	18	3
+BEATS	I?`DdT[kw	19	3
+BEATS	I?`DdT[Mw	19	3
+BEATS	I?`DdVsmo	20	3
+BEATS	I?`DdVsew	20	3
+BEATS	I?`DdV[mo	20	3
+BEATS	I?`DdT{eo	19	3
+BEATS	I?`DdUy|O	20	3
+BEATS	I?`DdUyvO	20	3
+BEATS	I?`DdUyto	20	3
+BEATS	I?`DdVUmo	20	3
+BEATS	I?`DdVUmW	20	3
+BEATS	I?`DdUx|_	20	3
+BEATS	I?`DdUxv_	20	3
+BEATS	I?`DdVTmo	20	3
+BEATS	I?`DdVTmg	20	3
+BEATS	I?`DdUZ~?	20	3
+BEATS	I?`D`uwpo	18	3
+BEATS	I?`D`uwpg	18	3
+BEATS	I?`D`uwXg	18	3
+BEATS	I?`D`uwRg	18	3
+BEATS	I?`D`uwPw	18	4
+BEATS	I?`D`uwpw	19	3
+BEATS	I?`D`uwXw	19	3
+BEATS	I?`D`vcMo	18	3
+BEATS	I?`D`vceg	18	3
+BEATS	I?`D`vcMg	18	3
+BEATS	I?`D`vceW	18	3
+BEATS	I?`D`vcMW	18	3
+BEATS	I?`D`vccw	18	3
+BEATS	I?`D`vcKw	18	3
+BEATS	I?`D`vcaw	18	3
+BEATS	I?`D`vcIw	18	3
+BEATS	I?`D`vcEw	18	4
+BEATS	I?`D`vcew	19	3
+BEATS	I?`D`vcMw	19	3
+BEATS	I?`D`tsio	18	3
+BEATS	I?`D`tsig	18	3
+BEATS	I?`D`tsgw	18	3
+BEATS	I?`D`tsaw	18	4
+BEATS	I?`D`tsiw	19	3
+BEATS	I?`D`vKko	18	3
+BEATS	I?`D`vKkg	18	3
+BEATS	I?`D`vKMg	18	3
+BEATS	I?`D`vKpg	18	3
+BEATS	I?`D`vKRg	18	3
+BEATS	I?`D`vKgw	18	3
+BEATS	I?`D`vKKw	18	4
+BEATS	I?`D`vKkw	19	3
+BEATS	I?`D`vsio	19	3
+BEATS	I?`D`vkko	19	3
+BEATS	I?`D`vkeo	19	3
+BEATS	I?`DeMwmO	18	3
+BEATS	I?`DeMwmG	18	3
+BEATS	I?`DeMwMg	18	3
+BEATS	I?`DeMwkW	18	3
+BEATS	I?`DeMwiW	18	3
+BEATS	I?`DeMwMW	18	3
+BEATS	I?`DeMwgw	18	3
+BEATS	I?`DeMwKw	18	3
+BEATS	I?`DeMwaw	18	3
+BEATS	I?`DeMwIw	18	3
+BEATS	I?`DeMwmo	19	3
+BEATS	I?`DeMwmg	19	3
+BEATS	I?`DeMwmW	19	3
+BEATS	I?`DeMwkw	19	3
+BEATS	I?`DeMwiw	19	3
+BEATS	I?`DeMwMw	19	3
+BEATS	I?`DeMwmw	20	4
+BEATS	I?`DbMweo	18	3
+BEATS	I?`DbMwMo	18	3
+BEATS	I?`DbMweg	18	3
+BEATS	I?`DbMwMg	18	3
+BEATS	I?`DbMweW	18	3
+BEATS	I?`DbMwMW	18	3
+BEATS	I?`DbMwcw	18	3
+BEATS	I?`DbMwKw	18	3
+BEATS	I?`DbMwaw	18	3
+BEATS	I?`DbMwIw	18	3
+BEATS	I?`DbMwEw	18	4
+BEATS	I?`DbMwew	19	3
+BEATS	I?`DbMwMw	19	3
+BEATS	I?`Da]wkg	18	3
+BEATS	I?`Da]wMg	18	3
+BEATS	I?`Da]wkW	18	3
+BEATS	I?`Da]wMW	18	3
+BEATS	I?`Da]wgw	18	3
+BEATS	I?`Da]wKw	18	4
+BEATS	I?`Da]wIw	18	3
+BEATS	I?`Da]wkw	19	3
+BEATS	I?`Da]wMw	19	3
+BEATS	ICpf^Zkz_	26	3
+BEATS	ICpf^Zkyo	26	3
+BEATS	ICpf^Zkxo	26	3
+BEATS	ICpf^Zkro	26	3
+BEATS	ICpf^Zkjo	26	3
+BEATS	ICpf^Zkww	26	3
+BEATS	ICpf^Zkqw	26	3
+BEATS	ICpf^Zkiw	26	3
+BEATS	ICpf^ZkYw	26	3
+BEATS	ICpf^Zkpw	26	3
+BEATS	ICpf^Zkhw	26	3
+BEATS	ICpf^Zkbw	26	3
+BEATS	ICpf^ZkRw	26	3
+BEATS	ICpf^ZkJw	26	3
+BEATS	ICpf^Z{xo	27	3
+BEATS	ICpf^Z{ro	27	3
+BEATS	ICpf^Z{jo	27	3
+HIST	m=14	odd=8	lb=4	9
+HIST	m=14	odd=10	lb=5	1
+HIST	m=15	odd=0	lb=2	6
+HIST	m=15	odd=2	lb=2	200
+HIST	m=15	odd=4	lb=2	611
+HIST	m=15	odd=6	lb=3	383
+HIST	m=15	odd=8	lb=4	69
+HIST	m=16	odd=0	lb=2	28
+HIST	m=16	odd=2	lb=2	411
+HIST	m=16	odd=2	lb=3	87
+HIST	m=16	odd=4	lb=2	893
+HIST	m=16	odd=4	lb=3	619
+HIST	m=16	odd=6	lb=3	1077
+HIST	m=16	odd=8	lb=4	252
+HIST	m=16	odd=10	lb=5	6
+HIST	m=17	odd=0	lb=2	10
+HIST	m=17	odd=0	lb=3	12
+HIST	m=17	odd=2	lb=2	39
+HIST	m=17	odd=2	lb=3	952
+HIST	m=17	odd=4	lb=2	5
+HIST	m=17	odd=4	lb=3	4910
+HIST	m=17	odd=6	lb=3	5188
+HIST	m=17	odd=8	lb=4	1278
+HIST	m=17	odd=10	lb=5	46
+HIST	m=18	odd=0	lb=3	67
+HIST	m=18	odd=2	lb=3	2303
+HIST	m=18	odd=2	lb=4	41
+HIST	m=18	odd=4	lb=3	10076
+HIST	m=18	odd=4	lb=4	242
+HIST	m=18	odd=6	lb=3	10778
+HIST	m=18	odd=6	lb=4	237
+HIST	m=18	odd=8	lb=4	2792
+HIST	m=18	odd=10	lb=5	87
+HIST	m=19	odd=0	lb=3	87
+HIST	m=19	odd=0	lb=4	2
+HIST	m=19	odd=2	lb=3	2956
+HIST	m=19	odd=2	lb=4	256
+HIST	m=19	odd=4	lb=3	12108
+HIST	m=19	odd=4	lb=4	1998
+HIST	m=19	odd=6	lb=3	10758
+HIST	m=19	odd=6	lb=4	2902
+HIST	m=19	odd=8	lb=4	2761
+HIST	m=19	odd=10	lb=5	64
+HIST	m=20	odd=0	lb=3	93
+HIST	m=20	odd=0	lb=4	5
+HIST	m=20	odd=2	lb=3	2868
+HIST	m=20	odd=2	lb=4	737
+HIST	m=20	odd=2	lb=5	2
+HIST	m=20	odd=4	lb=3	9276
+HIST	m=20	odd=4	lb=4	5232
+HIST	m=20	odd=4	lb=5	12
+HIST	m=20	odd=6	lb=3	6187
+HIST	m=20	odd=6	lb=4	7474
+HIST	m=20	odd=6	lb=5	6
+HIST	m=20	odd=8	lb=4	3107
+HIST	m=20	odd=10	lb=5	86
+HIST	m=21	odd=0	lb=3	57
+HIST	m=21	odd=0	lb=4	15
+HIST	m=21	odd=2	lb=3	1401
+HIST	m=21	odd=2	lb=4	1403
+HIST	m=21	odd=2	lb=5	5
+HIST	m=21	odd=4	lb=3	3167
+HIST	m=21	odd=4	lb=4	7978
+HIST	m=21	odd=4	lb=5	67
+HIST	m=21	odd=6	lb=3	1295
+HIST	m=21	odd=6	lb=4	8971
+HIST	m=21	odd=6	lb=5	97
+HIST	m=21	odd=8	lb=4	2310
+HIST	m=21	odd=8	lb=5	27
+HIST	m=21	odd=10	lb=5	57
+HIST	m=22	odd=0	lb=3	10
+HIST	m=22	odd=0	lb=4	45
+HIST	m=22	odd=2	lb=3	169
+HIST	m=22	odd=2	lb=4	1536
+HIST	m=22	odd=2	lb=5	15
+HIST	m=22	odd=4	lb=3	248
+HIST	m=22	odd=4	lb=4	6417
+HIST	m=22	odd=4	lb=5	150
+HIST	m=22	odd=6	lb=3	46
+HIST	m=22	odd=6	lb=4	5850
+HIST	m=22	odd=6	lb=5	209
+HIST	m=22	odd=8	lb=4	1185
+HIST	m=22	odd=8	lb=5	86
+HIST	m=22	odd=10	lb=5	33
+HIST	m=23	odd=0	lb=3	1
+HIST	m=23	odd=0	lb=4	34
+HIST	m=23	odd=2	lb=3	11
+HIST	m=23	odd=2	lb=4	897
+HIST	m=23	odd=2	lb=5	45
+HIST	m=23	odd=4	lb=3	5
+HIST	m=23	odd=4	lb=4	3161
+HIST	m=23	odd=4	lb=5	212
+HIST	m=23	odd=6	lb=4	2530
+HIST	m=23	odd=6	lb=5	278
+HIST	m=23	odd=8	lb=4	380
+HIST	m=23	odd=8	lb=5	77
+HIST	m=23	odd=10	lb=5	10
+HIST	m=24	odd=0	lb=4	12
+HIST	m=24	odd=2	lb=4	405
+HIST	m=24	odd=2	lb=5	34
+HIST	m=24	odd=4	lb=4	1208
+HIST	m=24	odd=4	lb=5	182
+HIST	m=24	odd=6	lb=4	668
+HIST	m=24	odd=6	lb=5	245
+HIST	m=24	odd=8	lb=4	63
+HIST	m=24	odd=8	lb=5	53
+HIST	m=25	odd=0	lb=4	4
+HIST	m=25	odd=2	lb=4	145
+HIST	m=25	odd=2	lb=5	17
+HIST	m=25	odd=4	lb=4	329
+HIST	m=25	odd=4	lb=5	136
+HIST	m=25	odd=6	lb=4	89
+HIST	m=25	odd=6	lb=5	118
+HIST	m=25	odd=8	lb=5	21
+HIST	m=26	odd=0	lb=4	6
+HIST	m=26	odd=2	lb=3	26
+HIST	m=26	odd=2	lb=4	52
+HIST	m=26	odd=2	lb=5	8
+HIST	m=26	odd=4	lb=3	41
+HIST	m=26	odd=4	lb=4	37
+HIST	m=26	odd=4	lb=5	65
+HIST	m=26	odd=6	lb=5	42
+HIST	m=27	odd=0	lb=3	1
+HIST	m=27	odd=0	lb=4	1
+HIST	m=27	odd=2	lb=3	8
+HIST	m=27	odd=2	lb=4	18
+HIST	m=27	odd=2	lb=5	10
+HIST	m=27	odd=4	lb=3	2
+HIST	m=27	odd=4	lb=4	38
+HIST	m=27	odd=4	lb=5	16
+HIST	m=27	odd=6	lb=5	8
+HIST	m=28	odd=0	lb=4	2
+HIST	m=28	odd=2	lb=4	25
+HIST	m=28	odd=2	lb=5	2
+HIST	m=28	odd=4	lb=4	62
+HIST	m=28	odd=4	lb=5	4
+HIST	m=28	odd=6	lb=4	84
+HIST	m=28	odd=8	lb=4	14
+HIST	m=29	odd=0	lb=4	1
+HIST	m=29	odd=2	lb=4	18
+HIST	m=29	odd=2	lb=5	2
+HIST	m=29	odd=4	lb=4	69
+HIST	m=29	odd=4	lb=5	1
+HIST	m=29	odd=6	lb=4	67
+HIST	m=29	odd=8	lb=4	6
+HIST	m=30	odd=0	lb=4	1
+HIST	m=30	odd=2	lb=4	22
+HIST	m=30	odd=2	lb=5	1
+HIST	m=30	odd=4	lb=4	75
+HIST	m=30	odd=4	lb=5	4
+HIST	m=30	odd=6	lb=4	52
+HIST	m=30	odd=6	lb=5	4
+HIST	m=30	odd=8	lb=4	7
+HIST	m=31	odd=0	lb=4	2
+HIST	m=31	odd=2	lb=4	30
+HIST	m=31	odd=2	lb=5	1
+HIST	m=31	odd=4	lb=4	93
+HIST	m=31	odd=4	lb=5	8
+HIST	m=31	odd=6	lb=4	139
+HIST	m=31	odd=6	lb=5	5
+HIST	m=31	odd=8	lb=4	47
+HIST	m=31	odd=10	lb=5	3
+HIST	m=32	odd=0	lb=4	1
+HIST	m=32	odd=2	lb=4	13
+HIST	m=32	odd=2	lb=5	4
+HIST	m=32	odd=4	lb=4	92
+HIST	m=32	odd=4	lb=5	9
+HIST	m=32	odd=6	lb=4	118
+HIST	m=32	odd=6	lb=5	7
+HIST	m=32	odd=8	lb=4	19
+HIST	m=32	odd=8	lb=5	2
+HIST	m=33	odd=2	lb=4	10
+HIST	m=33	odd=2	lb=5	2
+HIST	m=33	odd=4	lb=4	82
+HIST	m=33	odd=4	lb=5	8
+HIST	m=33	odd=6	lb=4	54
+HIST	m=33	odd=6	lb=5	18
+HIST	m=33	odd=8	lb=4	4
+HIST	m=33	odd=8	lb=5	10
+HIST	m=34	odd=4	lb=4	5
+HIST	m=34	odd=4	lb=5	11
+HIST	m=34	odd=6	lb=4	3
+HIST	m=34	odd=6	lb=5	24
+HIST	m=34	odd=8	lb=5	4
+HIST	m=35	odd=6	lb=5	6
+HIST	m=35	odd=8	lb=5	2
+HIST	m=36	odd=8	lb=5	1
+SUMMARY	graphs=168650	ok=168650	semi=0	fail=0	nodes=0	maxnodes=0	maxg6=	greedy=168650	beats=677

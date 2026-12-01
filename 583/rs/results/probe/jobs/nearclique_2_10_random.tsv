@@ -1,0 +1,1 @@
+PROBE	nearclique n=21 k=10 F=random seed=2	21	200	10	10	10	search	10	1735	41	10	41

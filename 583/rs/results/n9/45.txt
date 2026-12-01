@@ -1,0 +1,18 @@
+STAT	HCR~vr{	23	4	0
+STAT	HCR~vru	23	4	0
+STAT	HCR~vr]	23	3	0
+STAT	HCR~vrf	23	3	0
+STAT	HCR~vrV	23	4	0
+STAT	HCR~vqv	23	4	0
+STAT	HCR~vr}	24	4	0
+STAT	HCR~vrv	24	4	0
+STAT	HCR~vr^	24	6	0
+STAT	HCR~vr~	25	4	0
+STAT	HCR~vzy	24	4	0
+STAT	HCR~vz}	25	4	0
+STAT	HCR~vz|	25	4	0
+STAT	HCR~vz~	26	8	0
+STAT	HCR~v~}	26	8	0
+STAT	HCR~v~~	27	5	0
+STAT	HCR~~~~	28	4	0
+SUMMARY	graphs=17	ok=17	semi=0	fail=0	nodes=77	maxnodes=8	maxg6=HCR~vz~

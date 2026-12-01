@@ -1,0 +1,15 @@
+FALLBACK	M~~~~~~~~~~~~~F~_	88	204
+STAT	M~~~~~~~~~~~~~F~_	88	204	0
+FALLBACK	M~~~~~~~~~~~^~N~_	88	420
+STAT	M~~~~~~~~~~~^~N~_	88	420	1
+FALLBACK	M~~~~~~~~~~~^~f~_	88	150
+STAT	M~~~~~~~~~~~^~f~_	88	150	0
+FALLBACK	M~~~~~~~~~~~^~^~?	88	136
+STAT	M~~~~~~~~~~~^~^~?	88	136	0
+FALLBACK	M~~~~~~~~~n~n~v~_	88	256
+STAT	M~~~~~~~~~n~n~v~_	88	256	0
+HIST	m=88	odd=8	lb=7	1
+HIST	m=88	odd=10	lb=7	2
+HIST	m=88	odd=12	lb=7	1
+HIST	m=88	odd=14	lb=7	1
+SUMMARY	graphs=5	ok=5	semi=0	fail=0	nodes=1166	maxnodes=420	maxg6=M~~~~~~~~~~~^~N~_	greedy=0	beats=0	undecided=0

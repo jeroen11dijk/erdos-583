@@ -1,0 +1,4 @@
+FALLBACK	O~~~~~~~~~~~~~~~~~x~~	118	729
+HIST	m=118	odd=12	lb=8	1
+HIST	m=118	odd=14	lb=8	1
+SUMMARY	graphs=2	ok=2	semi=0	fail=0	nodes=729	maxnodes=729	maxg6=O~~~~~~~~~~~~~~~~~x~~	greedy=1	beats=0	undecided=0

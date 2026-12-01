@@ -1,0 +1,14 @@
+STAT	HCf~vru	24	4	0
+STAT	HCf~vr]	24	4	0
+STAT	HCf~vq^	24	16	0
+STAT	HCf~vr}	25	5	0
+STAT	HCf~vrv	25	4	0
+STAT	HCf~vr^	25	4	0
+STAT	HCf~vr~	26	4	0
+STAT	HCf~vz}	26	5	0
+STAT	HCf~vz|	26	6	0
+STAT	HCf~vz~	27	6	0
+STAT	HCf~v~}	27	4	0
+STAT	HCf~v~~	28	6	0
+STAT	HCf~~~~	29	9	0
+SUMMARY	graphs=13	ok=13	semi=0	fail=0	nodes=77	maxnodes=16	maxg6=HCf~vq^

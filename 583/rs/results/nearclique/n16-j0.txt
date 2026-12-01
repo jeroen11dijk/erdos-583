@@ -1,0 +1,4 @@
+FALLBACK	O~~~~~~~~~~~~~~~~~~~~	120	199
+STAT	O~~~~~~~~~~~~~~~~~~~~	120	199	0
+HIST	m=120	odd=16	lb=8	1
+SUMMARY	graphs=1	ok=1	semi=0	fail=0	nodes=199	maxnodes=199	maxg6=O~~~~~~~~~~~~~~~~~~~~	greedy=0	beats=0	undecided=0

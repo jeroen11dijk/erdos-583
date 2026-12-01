@@ -1,0 +1,37 @@
+FALLBACK	J~~~~~~~wF_	49	266
+FALLBACK	J~~~~~~^wN_	49	5
+FALLBACK	J~~~~~~^w^?	49	17
+FALLBACK	J~~~~~~Nw^_	49	13
+FALLBACK	J~~~~~~NyN_	49	11
+FALLBACK	J~~~~~~FzN_	49	15
+FALLBACK	J~~~~|~nw^_	49	16
+FALLBACK	J~~~~|~nyN_	49	8
+FALLBACK	J~~~~|~ny]_	49	8
+FALLBACK	J~~~~|~Nw~_	49	14
+FALLBACK	J~~~~|~N{^_	49	8
+FALLBACK	J~~~~|~Nx}_	49	8
+FALLBACK	J~~~~|~Ny~?	49	9
+FALLBACK	J~~~~|~fx^_	49	9
+FALLBACK	J~~~~|~fx}_	49	7
+FALLBACK	J~~~~|~fz]_	49	9
+FALLBACK	J~~~~|~fx~?	49	6
+FALLBACK	J~~~~|~f{~?	49	27
+FALLBACK	J~~~~|~fz^?	49	16
+FALLBACK	J~~~~|~^s^_	49	8
+FALLBACK	J~~~~|~^r}?	49	12
+FALLBACK	J~~~z}~vw~_	49	9
+FALLBACK	J~~~z}~vx^_	49	6
+FALLBACK	J~~~z}~V}|_	49	18
+FALLBACK	J~~~z}~V|}_	49	11
+FALLBACK	J~~~z}~rx~_	49	11
+FALLBACK	J~~~z}~ry~_	49	10
+FALLBACK	J~~~z}~rz|_	49	5
+FALLBACK	J~~~z}~^l}_	49	19
+FALLBACK	J~~z|~^zx~_	49	5
+HIST	m=49	odd=0	lb=5	3
+HIST	m=49	odd=2	lb=5	12
+HIST	m=49	odd=4	lb=5	24
+HIST	m=49	odd=6	lb=5	18
+HIST	m=49	odd=8	lb=5	8
+HIST	m=49	odd=10	lb=5	2
+SUMMARY	graphs=67	ok=67	semi=0	fail=0	nodes=586	maxnodes=266	maxg6=J~~~~~~~wF_	greedy=37	beats=0	undecided=0

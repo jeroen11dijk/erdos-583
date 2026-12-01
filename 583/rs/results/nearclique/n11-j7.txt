@@ -1,0 +1,29 @@
+FALLBACK	J~~~~~~~wB_	48	8
+FALLBACK	J~~~~~~NyF_	48	7
+FALLBACK	J~~~~~~FxN_	48	7
+FALLBACK	J~~~~~~FzF_	48	6
+FALLBACK	J~~~~~~F~B_	48	12
+FALLBACK	J~~~~~~Fx^?	48	8
+FALLBACK	J~~~~~~FzN?	48	8
+FALLBACK	J~~~~|~nwN_	48	9
+FALLBACK	J~~~~|~NyN_	48	13
+FALLBACK	J~~~~|~Ny]_	48	7
+FALLBACK	J~~~~|~fw~?	48	10
+FALLBACK	J~~~~|~fzN?	48	8
+FALLBACK	J~~~~|~^p}?	48	8
+FALLBACK	J~~~~|~b|f_	48	6
+FALLBACK	J~~~~{~Nw~_	48	8
+FALLBACK	J~~~~{~V|}?	48	9
+FALLBACK	J~~~~{~V~]?	48	16
+FALLBACK	J~~~z}~vw|_	48	20
+FALLBACK	J~~~z}~Vw~_	48	5
+FALLBACK	J~~~z}~V~F_	48	16
+FALLBACK	J~~~z}~V{|_	48	8
+FALLBACK	J~~z|~^zxn_	48	5
+HIST	m=48	odd=0	lb=5	4
+HIST	m=48	odd=2	lb=5	27
+HIST	m=48	odd=4	lb=5	58
+HIST	m=48	odd=6	lb=5	51
+HIST	m=48	odd=8	lb=5	26
+HIST	m=48	odd=10	lb=5	6
+SUMMARY	graphs=172	ok=172	semi=0	fail=0	nodes=204	maxnodes=20	maxg6=J~~~z}~vw|_	greedy=150	beats=0	undecided=0

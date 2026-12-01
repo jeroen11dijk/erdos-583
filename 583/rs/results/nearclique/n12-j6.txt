@@ -1,0 +1,12 @@
+FALLBACK	K~~~~~~~w~b~	60	9
+FALLBACK	K~~~~~~^|~f{	60	11
+FALLBACK	K~~~~~~^z~N{	60	20
+FALLBACK	K~~~~~~Ny~r~	60	10
+HIST	m=60	odd=0	lb=6	1
+HIST	m=60	odd=2	lb=6	2
+HIST	m=60	odd=4	lb=6	8
+HIST	m=60	odd=6	lb=6	18
+HIST	m=60	odd=8	lb=6	24
+HIST	m=60	odd=10	lb=6	12
+HIST	m=60	odd=12	lb=6	3
+SUMMARY	graphs=68	ok=68	semi=0	fail=0	nodes=50	maxnodes=20	maxg6=K~~~~~~^z~N{	greedy=64	beats=0	undecided=0

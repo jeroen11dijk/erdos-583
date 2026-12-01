@@ -1,0 +1,9 @@
+FALLBACK	M~~~~~~~~~~~~~F~_	88	524
+FALLBACK	M~~~~~~~~~~~^~N~_	88	529
+FALLBACK	M~~~~~~~~~~~^~f~_	88	172
+FALLBACK	M~~~~~~~~~~~^~^~?	88	1126
+HIST	m=88	odd=8	lb=7	1
+HIST	m=88	odd=10	lb=7	2
+HIST	m=88	odd=12	lb=7	1
+HIST	m=88	odd=14	lb=7	1
+SUMMARY	graphs=5	ok=5	semi=0	fail=0	nodes=2351	maxnodes=1126	maxg6=M~~~~~~~~~~~^~^~?	greedy=1	beats=0	undecided=0

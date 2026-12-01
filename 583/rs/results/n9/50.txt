@@ -1,0 +1,4 @@
+STAT	H]y~~z}	30	8	0
+STAT	H]y~~z~	31	5	0
+STAT	H]y~~~~	32	50	0
+SUMMARY	graphs=3	ok=3	semi=0	fail=0	nodes=63	maxnodes=50	maxg6=H]y~~~~

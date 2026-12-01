@@ -1,0 +1,1 @@
+PROBE	hamcyc n=100 cycles=4 deg=8 seed=2	100	400	0	5	50	greedy	12	0	0	8	106

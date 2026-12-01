@@ -1,0 +1,6 @@
+COUNT	F~~ww	18	3	384	3529
+COUNT	F~|xw	18	3	744	4862
+COUNT	F~|{w	18	3	1376	9033
+COUNT	F~|zo	18	3	384	3331
+COUNT	F~]}w	18	3	2816	11636
+SUMMARY	graphs=5	ok=0	semi=0	fail=0	nodes=0	maxnodes=0	maxg6=	greedy=0	beats=0	undecided=0

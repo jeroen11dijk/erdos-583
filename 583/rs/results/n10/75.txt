@@ -1,0 +1,516 @@
+BEATS	I?b@dbKl_	17	3
+BEATS	I?b@dbKko	17	3
+BEATS	I?b@dbKrG	17	3
+BEATS	I?b@dbKLg	17	3
+BEATS	I?b@dbKKw	17	3
+BEATS	I?b@d`qKo	16	2
+BEATS	I?b@d_yKo	16	2
+BEATS	I?b@dbDpW	17	3
+BEATS	I?b@d`LqW	17	3
+BEATS	I?b@d`LRW	17	3
+BEATS	I?b@bbKrG	17	3
+BEATS	I?b@b`q[O	16	2
+BEATS	I?b@bbHbW	17	3
+BEATS	I?b@b`LqW	17	3
+BEATS	I?b@b`LbW	17	3
+BEATS	I?b@ePor?	15	2
+BEATS	I?b@ePoqO	15	2
+BEATS	I?b@ePopO	15	2
+BEATS	I?b@ePobG	15	2
+BEATS	I?b@ePoRG	15	2
+BEATS	I?b@ePoBW	15	2
+BEATS	I?b@ePorO	16	3
+BEATS	I?b@eOwpO	15	2
+BEATS	I?b@eOwpG	15	2
+BEATS	I?b@eOwRG	15	2
+BEATS	I?b@eOwrO	16	3
+BEATS	I?b@ePK{?	15	2
+BEATS	I?b@ePK{_	16	3
+BEATS	I?b@ePKm_	16	3
+BEATS	I?b@ePKl_	16	3
+BEATS	I?b@ePKr_	16	3
+BEATS	I?b@ePKqo	16	3
+BEATS	I?b@ePKpo	16	3
+BEATS	I?b@ePKro	17	3
+BEATS	I?b@ePKrw	18	4
+BEATS	I?b@eRKqo	17	3
+BEATS	I?b@eRKbo	17	3
+BEATS	I?b@eRKRo	17	3
+BEATS	I?b@eRKro	18	3
+BEATS	I?b@eRK{g	18	3
+BEATS	I?b@eRKmg	18	3
+BEATS	I?b@eRKrg	18	3
+BEATS	I?b@eRKqw	18	3
+BEATS	I?b@eRKrw	19	4
+BEATS	I?b@ePkr?	16	2
+BEATS	I?b@ePkqO	16	2
+BEATS	I?b@ePkpO	16	2
+BEATS	I?b@ePqr?	16	2
+BEATS	I?b@ePqb_	16	2
+BEATS	I?b@ePqBo	16	2
+BEATS	I?b@ePqrO	17	3
+BEATS	I?b@ePqrG	17	3
+BEATS	I?b@ePqbg	17	3
+BEATS	I?b@ePqRg	17	3
+BEATS	I?b@ePqqW	17	3
+BEATS	I?b@ePqpW	17	3
+BEATS	I?b@ePqbW	17	3
+BEATS	I?b@ePqRW	17	3
+BEATS	I?b@ePqBw	17	3
+BEATS	I?b@ePqrW	18	3
+BEATS	I?b@eRIrO	17	3
+BEATS	I?b@eRIqW	17	3
+BEATS	I?b@eRIRW	17	3
+BEATS	I?b@eRIlg	18	3
+BEATS	I?b@eRIrW	18	3
+BEATS	I?b@eOyp_	16	2
+BEATS	I?b@eOyR_	16	2
+BEATS	I?b@eOypO	16	2
+BEATS	I?b@eOyrO	17	3
+BEATS	I?b@eOyrG	17	3
+BEATS	I?b@eOypg	17	3
+BEATS	I?b@eOyRg	17	3
+BEATS	I?b@eOyqW	17	3
+BEATS	I?b@eOypW	17	3
+BEATS	I?b@eOyrW	18	3
+BEATS	I?b@eRErO	17	3
+BEATS	I?b@eREpW	17	3
+BEATS	I?b@eREmg	18	3
+BEATS	I?b@eRErW	18	3
+BEATS	I?b@ePMr?	16	2
+BEATS	I?b@ePMk_	16	2
+BEATS	I?b@ePM[_	16	2
+BEATS	I?b@ePMqO	16	2
+BEATS	I?b@ePMpO	16	2
+BEATS	I?b@ePMrO	17	3
+BEATS	I?b@ePMrW	18	3
+BEATS	I?b@eQprO	17	3
+BEATS	I?b@eQppW	17	3
+BEATS	I?b@eQprW	18	3
+BEATS	I?b@eRD{_	17	3
+BEATS	I?b@eRDm_	17	3
+BEATS	I?b@eRDl_	17	3
+BEATS	I?b@eRDr_	17	3
+BEATS	I?b@eRDmO	17	3
+BEATS	I?b@eRDko	17	3
+BEATS	I?b@eRDRg	17	3
+BEATS	I?b@eRDmo	18	3
+BEATS	I?b@eRDro	18	3
+BEATS	I?b@eRDmg	18	3
+BEATS	I?b@eRDrg	18	3
+BEATS	I?b@eRDmW	18	3
+BEATS	I?b@eRDkw	18	3
+BEATS	I?b@eRDpw	18	3
+BEATS	I?b@eRDmw	19	4
+BEATS	I?b@eRDrw	19	4
+BEATS	I?b@ePyrO	18	3
+BEATS	I?b@ePurO	18	3
+BEATS	I?b@eRL{o	19	3
+BEATS	I?b@eRLmo	19	3
+BEATS	I?b@eRLro	19	3
+BEATS	I?b@eRLrg	19	3
+BEATS	I?b@eRLpw	19	3
+BEATS	I?b@eRLrw	20	4
+BEATS	I?b@eQrro	19	3
+BEATS	I?b@eQrrW	19	3
+BEATS	I?b@eRJlo	19	3
+BEATS	I?b@eRJrW	19	3
+BEATS	I?b@eRFmo	19	3
+BEATS	I?b@bRKr?	16	2
+BEATS	I?b@bRKqO	16	2
+BEATS	I?b@bFKEo	16	2
+BEATS	I?b@bFKz?	17	3
+BEATS	I?b@bFKMo	17	3
+BEATS	I?b@bFKxG	17	3
+BEATS	I?b@bFKrG	17	3
+BEATS	I?b@bFKzG	18	3
+BEATS	I?b@bFKMw	18	3
+BEATS	I?b@bDeXO	16	2
+BEATS	I?b@bCZr_	17	3
+BEATS	I?b@bCZrO	17	3
+BEATS	I?b@bCzz?	18	3
+BEATS	I?b@`doKo	15	2
+BEATS	I?b@`doKg	15	2
+BEATS	I?b@`doGw	15	2
+BEATS	I?b@`fGk_	15	2
+BEATS	I?b@`fGq_	15	2
+BEATS	I?b@`fGp_	15	2
+BEATS	I?b@`fGb_	15	2
+BEATS	I?b@`fGR_	15	3
+BEATS	I?b@`fGgo	15	2
+BEATS	I?b@`fGWo	15	2
+BEATS	I?b@`fGQo	15	2
+BEATS	I?b@`fGIo	15	2
+BEATS	I?b@`fGPo	15	2
+BEATS	I?b@`fGwG	15	2
+BEATS	I?b@`fGog	15	2
+BEATS	I?b@`fGag	15	2
+BEATS	I?b@`fGr_	16	3
+BEATS	I?b@`fGko	16	3
+BEATS	I?b@`fG[o	16	3
+BEATS	I?b@`fGYo	16	3
+BEATS	I?b@`fGMo	16	3
+BEATS	I?b@`fGXo	16	3
+BEATS	I?b@`fGRo	16	3
+BEATS	I?b@`fG{G	16	3
+BEATS	I?b@`fGyG	16	3
+BEATS	I?b@`fGmG	16	3
+BEATS	I?b@`fGxG	16	3
+BEATS	I?b@`fGqg	16	3
+BEATS	I?b@`fGpg	16	3
+BEATS	I?b@`fG]o	17	3
+BEATS	I?b@`fG\o	17	3
+BEATS	I?b@`fGZo	17	3
+BEATS	I?b@`fG}G	17	3
+BEATS	I?b@`fG|G	17	3
+BEATS	I?b@`fGzG	17	3
+BEATS	I?b@`fGrg	17	3
+BEATS	I?b@`fG^o	18	4
+BEATS	I?b@`fG~G	18	4
+BEATS	I?b@`foKo	16	2
+BEATS	I?b@`ewKo	16	2
+BEATS	I?b@`dwKo	16	2
+BEATS	I?b@`fcv?	17	3
+BEATS	I?b@`fc[o	17	3
+BEATS	I?b@`fcfG	17	3
+BEATS	I?b@`fcvG	18	3
+BEATS	I?b@`fc[w	18	3
+BEATS	I?b@`esKo	16	2
+BEATS	I?b@`fKk_	16	2
+BEATS	I?b@`fKp_	16	2
+BEATS	I?b@`fKgo	16	2
+BEATS	I?b@`fKWo	16	2
+BEATS	I?b@`fKQo	16	2
+BEATS	I?b@`fK|?	17	3
+BEATS	I?b@`fKz?	17	3
+BEATS	I?b@`fKr_	17	3
+BEATS	I?b@`fKko	17	3
+BEATS	I?b@`fK[o	17	3
+BEATS	I?b@`fKYo	17	3
+BEATS	I?b@`fKxG	17	3
+BEATS	I?b@`fKlG	17	3
+BEATS	I?b@`fKkg	17	3
+BEATS	I?b@`fKpg	17	3
+BEATS	I?b@`fK~?	18	3
+BEATS	I?b@`fK]o	18	3
+BEATS	I?b@`fK|G	18	3
+BEATS	I?b@`fKzG	18	3
+BEATS	I?b@`fKrg	18	3
+BEATS	I?b@`fKkw	18	3
+BEATS	I?b@`fK[w	18	3
+BEATS	I?b@`fKYw	18	3
+BEATS	I?b@`fK~G	19	4
+BEATS	I?b@`fK]w	19	4
+BEATS	I?b@`eqLo	17	3
+BEATS	I?b@`eqqg	17	3
+BEATS	I?b@`eqLW	17	3
+BEATS	I?b@`eqrg	18	3
+BEATS	I?b@`eqLw	18	3
+BEATS	I?b@`fIr_	17	3
+BEATS	I?b@`fIRo	17	3
+BEATS	I?b@`fIrG	17	3
+BEATS	I?b@`fIqg	17	3
+BEATS	I?b@`fIpg	17	3
+BEATS	I?b@`fIbg	17	3
+BEATS	I?b@`fIRg	17	4
+BEATS	I?b@`fIRW	17	3
+BEATS	I?b@`fIPw	17	3
+BEATS	I?b@`fIBw	17	3
+BEATS	I?b@`fIrg	18	3
+BEATS	I?b@`fIRw	18	3
+BEATS	I?b@`fEpg	17	3
+BEATS	I?b@`fEbg	17	3
+BEATS	I?b@`fErg	18	3
+BEATS	I?b@`fBpg	17	3
+BEATS	I?b@`ebrG	17	3
+BEATS	I?b@`dbx_	17	3
+BEATS	I?b@`dbr_	17	3
+BEATS	I?b@`dbxG	17	3
+BEATS	I?b@`dbrG	17	3
+BEATS	I?b@`cr}?	17	3
+BEATS	I?b@`cr|?	17	3
+BEATS	I?b@`crz?	17	3
+BEATS	I?b@`cry_	17	3
+BEATS	I?b@`crx_	17	3
+BEATS	I?b@`crl_	17	3
+BEATS	I?b@`crr_	17	3
+BEATS	I?b@`crko	17	3
+BEATS	I?b@`crqo	17	3
+BEATS	I?b@`crQw	17	3
+BEATS	I?b@`cr~?	18	3
+BEATS	I?b@`crz_	18	3
+BEATS	I?b@`crlo	18	3
+BEATS	I?b@`crro	18	3
+BEATS	I?b@`crkw	18	3
+BEATS	I?b@`crqw	18	3
+BEATS	I?b@`crlw	19	4
+BEATS	I?b@`crrw	19	4
+BEATS	I?b@`eJbg	17	3
+BEATS	I?b@`dJr_	17	3
+BEATS	I?b@`dJrG	17	3
+BEATS	I?b@`dJqg	17	3
+BEATS	I?b@`dJpg	17	3
+BEATS	I?b@`dJrg	18	3
+BEATS	I?b@`fk]o	19	3
+BEATS	I?b@`fkvG	19	3
+BEATS	I?b@`fMrg	19	3
+BEATS	I?b@`erz?	18	3
+BEATS	I?b@`erro	19	3
+BEATS	I?b@`erLw	19	3
+BEATS	I?b@`dr|?	18	3
+BEATS	I?b@`drz?	18	3
+BEATS	I?b@`djz?	18	3
+BEATS	I?b@aVKr?	16	2
+BEATS	I?b@aVKrO	17	3
+BEATS	I?b@aVKrG	17	3
+BEATS	I?b@aVKrW	18	3
+BEATS	I?b@aUqr_	17	3
+BEATS	I?b@aUqRo	17	3
+BEATS	I?b@aTqr_	17	3
+BEATS	I?b@aTqbo	17	3
+BEATS	I?b@aVHrO	17	3
+BEATS	I?b@aVHrG	17	3
+BEATS	I?b@aVHqW	17	3
+BEATS	I?b@aVHrW	18	3
+BEATS	I?b@aVHLw	18	3
+BEATS	I?b@aVDrG	17	3
+BEATS	I?b@aVDpW	17	3
+BEATS	I?b@aVDrW	18	3
+BEATS	I?b@aVDMw	18	3
+BEATS	I?b@aVLrW	19	3
+BEATS	I?b@fPMr?	17	2
+BEATS	I?b@drKqW	18	3
+BEATS	I?b@drKpW	18	3
+BEATS	I?b@brKr?	17	2
+BEATS	I?b@bpq[_	17	2
+BEATS	I?b@eZoqW	18	3
+BEATS	I?b@eZobW	18	3
+BEATS	I?b@eYsKw	18	3
+BEATS	I?b@eYsrW	19	3
+BEATS	I?b@eZKm_	18	3
+BEATS	I?b@eZK]_	18	3
+BEATS	I?b@eZKkW	18	3
+BEATS	I?b@eZKKw	18	3
+BEATS	I?b@eZKQw	18	3
+BEATS	I?b@eZKlo	19	3
+BEATS	I?b@eZKro	19	3
+BEATS	I?b@eZKlW	19	3
+BEATS	I?b@eZKkw	19	3
+BEATS	I?b@eZKqw	19	3
+BEATS	I?b@eZKlw	20	4
+BEATS	I?b@eZKrw	20	4
+BEATS	I?b@eXyrO	19	3
+BEATS	I?b@eYuro	20	3
+BEATS	I?b@eYurW	20	3
+BEATS	I?b@eZMlo	20	3
+BEATS	I?b@eZL|_	20	3
+BEATS	I?b@eZLro	20	3
+BEATS	I?b@eZLpw	20	3
+BEATS	I?b@eZLrw	21	4
+BEATS	I?b@eZFn_	20	3
+BEATS	I?b@dfKlO	18	3
+BEATS	I?b@dfKrO	18	3
+BEATS	I?b@dfKko	18	3
+BEATS	I?b@dfKqo	18	3
+BEATS	I?b@dfKrG	18	3
+BEATS	I?b@dfKqW	18	4
+BEATS	I?b@dfKpW	18	3
+BEATS	I?b@dfKLW	18	3
+BEATS	I?b@dfKbW	18	3
+BEATS	I?b@dfKRW	18	3
+BEATS	I?b@dfKKw	18	3
+BEATS	I?b@dfKQw	18	3
+BEATS	I?b@dfKrW	19	3
+BEATS	I?b@dfKqw	19	3
+BEATS	I?b@dfIr_	18	3
+BEATS	I?b@dfIko	18	3
+BEATS	I?b@dfIrG	18	3
+BEATS	I?b@dfIqg	18	3
+BEATS	I?b@dfIpg	18	3
+BEATS	I?b@dfIbg	18	3
+BEATS	I?b@dfIrg	19	3
+BEATS	I?b@dfEpg	18	3
+BEATS	I?b@dfEqW	18	3
+BEATS	I?b@dfEpW	18	3
+BEATS	I?b@dcul?	17	2
+BEATS	I?b@deMbg	18	3
+BEATS	I?b@ddMqW	18	3
+BEATS	I?b@ddMRW	18	3
+BEATS	I?b@dfMr_	19	3
+BEATS	I?b@bds\?	17	2
+BEATS	I?b@bds[_	17	2
+BEATS	I?b@bfKrO	18	3
+BEATS	I?b@bfKrG	18	3
+BEATS	I?b@bfKqW	18	3
+BEATS	I?b@bfKpW	18	3
+BEATS	I?b@bfKbW	18	3
+BEATS	I?b@bfKRW	18	3
+BEATS	I?b@bfKaw	18	3
+BEATS	I?b@bfKQw	18	3
+BEATS	I?b@bfKBw	18	3
+BEATS	I?b@bfKrW	19	3
+BEATS	I?b@bfIbg	18	3
+BEATS	I?b@bfIbW	18	3
+BEATS	I?b@bfIRW	18	3
+BEATS	I?b@beMqW	18	3
+BEATS	I?b@beMRW	18	3
+BEATS	I?b@bdMqg	18	3
+BEATS	I?b@bdMbg	18	3
+BEATS	I?b@bdMqW	18	3
+BEATS	I?b@bdMbW	18	3
+BEATS	I?b@eVKrO	18	3
+BEATS	I?b@eVKkg	18	3
+BEATS	I?b@eVKRW	18	3
+BEATS	I?b@eVKKw	18	3
+BEATS	I?b@eVKrW	19	3
+BEATS	I?b@eVKkw	19	3
+BEATS	I?b@eVLrW	20	3
+BEATS	I?b@dUkJ_	17	2
+BEATS	I?b@bVKr?	17	2
+HIST	m=14	odd=8	lb=4	32
+HIST	m=15	odd=0	lb=2	16
+HIST	m=15	odd=2	lb=2	251
+HIST	m=15	odd=4	lb=2	713
+HIST	m=15	odd=6	lb=3	459
+HIST	m=15	odd=8	lb=4	86
+HIST	m=16	odd=0	lb=2	59
+HIST	m=16	odd=2	lb=2	838
+HIST	m=16	odd=2	lb=3	104
+HIST	m=16	odd=4	lb=2	1254
+HIST	m=16	odd=4	lb=3	679
+HIST	m=16	odd=6	lb=3	1331
+HIST	m=16	odd=8	lb=4	329
+HIST	m=16	odd=10	lb=5	16
+HIST	m=17	odd=0	lb=2	23
+HIST	m=17	odd=0	lb=3	10
+HIST	m=17	odd=2	lb=2	117
+HIST	m=17	odd=2	lb=3	1265
+HIST	m=17	odd=4	lb=2	58
+HIST	m=17	odd=4	lb=3	7769
+HIST	m=17	odd=6	lb=3	9092
+HIST	m=17	odd=8	lb=4	2288
+HIST	m=17	odd=10	lb=5	65
+HIST	m=18	odd=0	lb=3	80
+HIST	m=18	odd=2	lb=3	3304
+HIST	m=18	odd=2	lb=4	27
+HIST	m=18	odd=4	lb=3	14850
+HIST	m=18	odd=4	lb=4	241
+HIST	m=18	odd=6	lb=3	14595
+HIST	m=18	odd=6	lb=4	300
+HIST	m=18	odd=8	lb=4	3283
+HIST	m=18	odd=10	lb=5	83
+HIST	m=19	odd=0	lb=3	96
+HIST	m=19	odd=0	lb=4	1
+HIST	m=19	odd=2	lb=3	3786
+HIST	m=19	odd=2	lb=4	297
+HIST	m=19	odd=4	lb=3	14728
+HIST	m=19	odd=4	lb=4	2864
+HIST	m=19	odd=6	lb=3	11649
+HIST	m=19	odd=6	lb=4	4596
+HIST	m=19	odd=8	lb=4	3214
+HIST	m=19	odd=10	lb=5	66
+HIST	m=20	odd=0	lb=3	118
+HIST	m=20	odd=0	lb=4	6
+HIST	m=20	odd=2	lb=3	3175
+HIST	m=20	odd=2	lb=4	941
+HIST	m=20	odd=2	lb=5	1
+HIST	m=20	odd=4	lb=3	10253
+HIST	m=20	odd=4	lb=4	6616
+HIST	m=20	odd=4	lb=5	10
+HIST	m=20	odd=6	lb=3	6861
+HIST	m=20	odd=6	lb=4	8640
+HIST	m=20	odd=6	lb=5	16
+HIST	m=20	odd=8	lb=4	3195
+HIST	m=20	odd=10	lb=5	75
+HIST	m=21	odd=0	lb=3	58
+HIST	m=21	odd=0	lb=4	28
+HIST	m=21	odd=2	lb=3	1303
+HIST	m=21	odd=2	lb=4	1557
+HIST	m=21	odd=2	lb=5	6
+HIST	m=21	odd=4	lb=3	3210
+HIST	m=21	odd=4	lb=4	8580
+HIST	m=21	odd=4	lb=5	80
+HIST	m=21	odd=6	lb=3	1475
+HIST	m=21	odd=6	lb=4	9491
+HIST	m=21	odd=6	lb=5	153
+HIST	m=21	odd=8	lb=4	2190
+HIST	m=21	odd=8	lb=5	51
+HIST	m=21	odd=10	lb=5	53
+HIST	m=22	odd=0	lb=3	12
+HIST	m=22	odd=0	lb=4	30
+HIST	m=22	odd=2	lb=3	226
+HIST	m=22	odd=2	lb=4	1409
+HIST	m=22	odd=2	lb=5	28
+HIST	m=22	odd=4	lb=3	374
+HIST	m=22	odd=4	lb=4	6063
+HIST	m=22	odd=4	lb=5	166
+HIST	m=22	odd=6	lb=3	103
+HIST	m=22	odd=6	lb=4	5655
+HIST	m=22	odd=6	lb=5	241
+HIST	m=22	odd=8	lb=4	1201
+HIST	m=22	odd=8	lb=5	75
+HIST	m=22	odd=10	lb=5	34
+HIST	m=23	odd=0	lb=3	1
+HIST	m=23	odd=0	lb=4	19
+HIST	m=23	odd=2	lb=3	15
+HIST	m=23	odd=2	lb=4	702
+HIST	m=23	odd=2	lb=5	30
+HIST	m=23	odd=4	lb=3	18
+HIST	m=23	odd=4	lb=4	2668
+HIST	m=23	odd=4	lb=5	245
+HIST	m=23	odd=6	lb=3	2
+HIST	m=23	odd=6	lb=4	2339
+HIST	m=23	odd=6	lb=5	275
+HIST	m=23	odd=8	lb=4	517
+HIST	m=23	odd=8	lb=5	66
+HIST	m=23	odd=10	lb=5	15
+HIST	m=24	odd=0	lb=4	12
+HIST	m=24	odd=2	lb=4	268
+HIST	m=24	odd=2	lb=5	21
+HIST	m=24	odd=4	lb=4	881
+HIST	m=24	odd=4	lb=5	176
+HIST	m=24	odd=6	lb=4	708
+HIST	m=24	odd=6	lb=5	206
+HIST	m=24	odd=8	lb=4	131
+HIST	m=24	odd=8	lb=5	58
+HIST	m=24	odd=10	lb=5	5
+HIST	m=25	odd=0	lb=4	3
+HIST	m=25	odd=2	lb=4	70
+HIST	m=25	odd=2	lb=5	17
+HIST	m=25	odd=4	lb=4	231
+HIST	m=25	odd=4	lb=5	84
+HIST	m=25	odd=6	lb=4	146
+HIST	m=25	odd=6	lb=5	116
+HIST	m=25	odd=8	lb=4	14
+HIST	m=25	odd=8	lb=5	31
+HIST	m=25	odd=10	lb=5	2
+HIST	m=26	odd=0	lb=4	1
+HIST	m=26	odd=2	lb=4	22
+HIST	m=26	odd=2	lb=5	5
+HIST	m=26	odd=4	lb=4	41
+HIST	m=26	odd=4	lb=5	34
+HIST	m=26	odd=6	lb=4	12
+HIST	m=26	odd=6	lb=5	46
+HIST	m=26	odd=8	lb=5	9
+HIST	m=27	odd=2	lb=4	2
+HIST	m=27	odd=2	lb=5	2
+HIST	m=27	odd=4	lb=4	3
+HIST	m=27	odd=4	lb=5	13
+HIST	m=27	odd=6	lb=5	10
+HIST	m=27	odd=8	lb=5	3
+HIST	m=28	odd=4	lb=5	3
+HIST	m=28	odd=6	lb=5	2
+HIST	m=29	odd=6	lb=5	1
+HIST	m=30	odd=2	lb=4	1
+HIST	m=30	odd=4	lb=4	2
+HIST	m=30	odd=6	lb=4	3
+HIST	m=31	odd=2	lb=4	1
+HIST	m=31	odd=4	lb=4	3
+HIST	m=32	odd=0	lb=4	1
+HIST	m=32	odd=2	lb=4	1
+HIST	m=32	odd=4	lb=5	1
+HIST	m=33	odd=0	lb=4	1
+HIST	m=33	odd=2	lb=5	1
+HIST	m=34	odd=2	lb=5	1
+HIST	m=35	odd=4	lb=5	1
+SUMMARY	graphs=198991	ok=198991	semi=0	fail=0	nodes=0	maxnodes=0	maxg6=	greedy=198991	beats=369

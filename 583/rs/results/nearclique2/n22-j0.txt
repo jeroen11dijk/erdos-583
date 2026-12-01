@@ -1,0 +1,4 @@
+FALLBACK	U~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~w	231	5369
+STAT	U~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~w	231	5369	4
+HIST	m=231	odd=22	lb=11	1
+SUMMARY	graphs=1	ok=1	semi=0	fail=0	nodes=5369	maxnodes=5369	maxg6=U~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~w	greedy=0	beats=0	undecided=0

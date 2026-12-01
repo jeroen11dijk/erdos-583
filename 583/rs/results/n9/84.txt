@@ -1,0 +1,7 @@
+STAT	HCz~vz}	27	37	0
+STAT	HCz~vz|	27	34	0
+STAT	HCz~vzv	27	25	0
+STAT	HCz~vz~	28	6	0
+STAT	HCz~v~~	29	11	0
+STAT	HCz~~~~	30	5	0
+SUMMARY	graphs=6	ok=6	semi=0	fail=0	nodes=118	maxnodes=37	maxg6=HCz~vz}

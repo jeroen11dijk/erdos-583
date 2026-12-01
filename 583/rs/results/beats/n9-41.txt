@@ -1,0 +1,4 @@
+BEATS	HCRUTpY	m=16	lb=2	p=3	[[0, 6], [5, 3, 0, 7, 4, 1, 8, 6], [0, 5, 1, 6, 4, 8, 3, 7, 2]]
+BEATS	HCRUTpU	m=16	lb=2	p=3	[[5, 8], [4, 7, 3, 8, 1, 6, 0, 5], [2, 7, 0, 3, 5, 1, 4, 6, 8]]
+BEATS	HCRUTo]	m=16	lb=2	p=3	[[3, 8], [1, 4, 7, 0, 6, 8, 5, 3], [2, 7, 3, 0, 5, 1, 6, 4, 8]]
+SUMMARY	graphs=6145	ok=6142	semi=0	fail=3	nodes=0	maxnodes=0	maxg6=

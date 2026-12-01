@@ -1,0 +1,11 @@
+STAT	H?~~~~~	30	6	0
+STAT	HU~vvz|	29	6	0
+STAT	HU~vvz~	30	5	0
+STAT	HU~vvvz	29	6	0
+STAT	HU~vvv~	30	4	0
+STAT	HU~vv~~	31	5	0
+STAT	HU~v~z}	30	9	0
+STAT	HU~v~zn	30	6	0
+STAT	HU~v~z~	31	6	0
+STAT	HU~v~~~	32	6	0
+SUMMARY	graphs=10	ok=10	semi=0	fail=0	nodes=59	maxnodes=9	maxg6=HU~v~z}

@@ -1,0 +1,3 @@
+FALLBACK	S~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~{	190	590
+HIST	m=190	odd=20	lb=10	1
+SUMMARY	graphs=1	ok=1	semi=0	fail=0	nodes=590	maxnodes=590	maxg6=S~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~{	greedy=0	beats=0	undecided=0

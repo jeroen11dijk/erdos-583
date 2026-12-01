@@ -1,0 +1,6 @@
+HIST	m=62	odd=4	lb=6	1
+HIST	m=62	odd=6	lb=6	2
+HIST	m=62	odd=8	lb=6	4
+HIST	m=62	odd=10	lb=6	3
+HIST	m=62	odd=12	lb=6	1
+SUMMARY	graphs=11	ok=11	semi=0	fail=0	nodes=0	maxnodes=0	maxg6=	greedy=11	beats=0	undecided=0

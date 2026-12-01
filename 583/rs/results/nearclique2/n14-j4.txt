@@ -1,0 +1,13 @@
+FALLBACK	M~~~~~~~~~~~^~b~_	87	134
+FALLBACK	M~~~~~~~~~~~^~N~?	87	546
+FALLBACK	M~~~~~~~~~~~N~N~_	87	138
+FALLBACK	M~~~~~~~~~~~N~r~_	87	542
+FALLBACK	M~~~~~~~~~n~n~N~_	87	125
+FALLBACK	M~~~~~~~~~n~n~V~_	87	167
+FALLBACK	M~~~~~~~~~n~n~r~_	87	454
+HIST	m=87	odd=6	lb=7	1
+HIST	m=87	odd=8	lb=7	2
+HIST	m=87	odd=10	lb=7	4
+HIST	m=87	odd=12	lb=7	3
+HIST	m=87	odd=14	lb=7	1
+SUMMARY	graphs=11	ok=11	semi=0	fail=0	nodes=2106	maxnodes=546	maxg6=M~~~~~~~~~~~^~N~?	greedy=4	beats=0	undecided=0

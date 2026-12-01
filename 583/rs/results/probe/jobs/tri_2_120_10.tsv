@@ -1,0 +1,1 @@
+PROBE	tri n=120 target_deg=10 maxdeg=12 seed=2	120	600	0	6	60	greedy	21	0	0	13	194

@@ -1,0 +1,26 @@
+FALLBACK	J~~~~~~~wN_	50	7
+FALLBACK	J~~~~~~^{N_	50	7950
+STAT	J~~~~~~^{N_	50	7950	5
+FALLBACK	J~~~~~~^w~?	50	17
+FALLBACK	J~~~~~~Nw~_	50	12
+FALLBACK	J~~~~~~Ny^_	50	16
+FALLBACK	J~~~~~~N}N_	50	10
+FALLBACK	J~~~~~~Nx~?	50	16
+FALLBACK	J~~~~~~Ny~?	50	10
+FALLBACK	J~~~~|~nw~_	50	17
+FALLBACK	J~~~~|~ny^_	50	6
+FALLBACK	J~~~~|~nx}_	50	6
+FALLBACK	J~~~~|~ny}_	50	30
+FALLBACK	J~~~~|~N|}_	50	32
+FALLBACK	J~~~~|~fx~_	50	13
+FALLBACK	J~~~~|~f{~_	50	8
+FALLBACK	J~~~~|~fz^_	50	10
+FALLBACK	J~~~~|~fz}_	50	42
+FALLBACK	J~~~z}~vz^_	50	13
+HIST	m=50	odd=0	lb=5	1
+HIST	m=50	odd=2	lb=5	7
+HIST	m=50	odd=4	lb=5	8
+HIST	m=50	odd=6	lb=5	7
+HIST	m=50	odd=8	lb=5	2
+HIST	m=50	odd=10	lb=5	1
+SUMMARY	graphs=26	ok=26	semi=0	fail=0	nodes=8215	maxnodes=7950	maxg6=J~~~~~~^{N_	greedy=8	beats=0	undecided=0

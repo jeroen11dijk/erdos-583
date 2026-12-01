@@ -1,0 +1,350 @@
+FALLBACK	L~~~~~~~~~~~?^	71	151
+STAT	L~~~~~~~~~~~?^	71	151	0
+FALLBACK	L~~~~~~~~~n~?~	71	2344
+STAT	L~~~~~~~~~n~?~	71	2344	3
+FALLBACK	L~~~~~~~~~n~_^	71	570
+STAT	L~~~~~~~~~n~_^	71	570	1
+FALLBACK	L~~~~~~~~~n~@}	71	8226
+STAT	L~~~~~~~~~n~@}	71	8226	5
+STAT	L~~~~~~~~~f~@~	71	0	0
+FALLBACK	L~~~~~~~~~f~O~	71	105
+STAT	L~~~~~~~~~f~O~	71	105	0
+FALLBACK	L~~~~~~~~~f~o^	71	199
+STAT	L~~~~~~~~~f~o^	71	199	0
+FALLBACK	L~~~~~~~~~f~B}	71	215
+STAT	L~~~~~~~~~f~B}	71	215	0
+FALLBACK	L~~~~~~~~~f~P}	71	958
+STAT	L~~~~~~~~~f~P}	71	958	2
+FALLBACK	L~~~~~~~~~f~o}	71	228
+STAT	L~~~~~~~~~f~o}	71	228	0
+FALLBACK	L~~~~~~~~~b~B~	71	2036
+STAT	L~~~~~~~~~b~B~	71	2036	3
+FALLBACK	L~~~~~~~~~b~H~	71	214
+STAT	L~~~~~~~~~b~H~	71	214	0
+FALLBACK	L~~~~~~~~~b~W~	71	200
+STAT	L~~~~~~~~~b~W~	71	200	0
+FALLBACK	L~~~~~~~~~b~w^	71	344
+STAT	L~~~~~~~~~b~w^	71	344	1
+FALLBACK	L~~~~~~~~~b~F}	71	1096
+STAT	L~~~~~~~~~b~F}	71	1096	2
+FALLBACK	L~~~~~~~~~b~J}	71	1083
+STAT	L~~~~~~~~~b~J}	71	1083	2
+FALLBACK	L~~~~~~~~~b~X}	71	1498
+STAT	L~~~~~~~~~b~X}	71	1498	2
+FALLBACK	L~~~~~~~~~b~w}	71	978
+STAT	L~~~~~~~~~b~w}	71	978	2
+FALLBACK	L~~~~~~~z~v~@~	71	388
+STAT	L~~~~~~~z~v~@~	71	388	1
+FALLBACK	L~~~~~~~z~v~O~	71	121
+STAT	L~~~~~~~z~v~O~	71	121	0
+FALLBACK	L~~~~~~~z~v~o^	71	507
+STAT	L~~~~~~~z~v~o^	71	507	1
+FALLBACK	L~~~~~~~z~v~B|	71	1932
+STAT	L~~~~~~~z~v~B|	71	1932	3
+FALLBACK	L~~~~~~~z~v~P|	71	108
+STAT	L~~~~~~~z~v~P|	71	108	0
+FALLBACK	L~~~~~~~z~v~F{	71	530
+STAT	L~~~~~~~z~v~F{	71	530	1
+FALLBACK	L~~~~~~~z~f~B~	71	750
+STAT	L~~~~~~~z~f~B~	71	750	1
+FALLBACK	L~~~~~~~z~f~P~	71	172
+STAT	L~~~~~~~z~f~P~	71	172	0
+FALLBACK	L~~~~~~~z~f~`~	71	747
+STAT	L~~~~~~~z~f~`~	71	747	1
+FALLBACK	L~~~~~~~z~f~o~	71	2414
+STAT	L~~~~~~~z~f~o~	71	2414	3
+FALLBACK	L~~~~~~~z~f~F|	71	558
+STAT	L~~~~~~~z~f~F|	71	558	1
+FALLBACK	L~~~~~~~z~f~R|	71	137
+STAT	L~~~~~~~z~f~R|	71	137	0
+FALLBACK	L~~~~~~~z~f~b|	71	10013
+STAT	L~~~~~~~z~f~b|	71	10013	5
+FALLBACK	L~~~~~~~z~f~F}	71	216
+STAT	L~~~~~~~z~f~F}	71	216	0
+FALLBACK	L~~~~~~~z~f~R}	71	245
+STAT	L~~~~~~~z~f~R}	71	245	0
+FALLBACK	L~~~~~~~z~f~N{	71	1275
+STAT	L~~~~~~~z~f~N{	71	1275	2
+FALLBACK	L~~~~~~~z~r~B~	71	220
+STAT	L~~~~~~~z~r~B~	71	220	0
+FALLBACK	L~~~~~~~z~r~H~	71	207
+STAT	L~~~~~~~z~r~H~	71	207	0
+FALLBACK	L~~~~~~~z~r~`~	71	1902
+STAT	L~~~~~~~z~r~`~	71	1902	3
+FALLBACK	L~~~~~~~z~r~W~	71	123
+STAT	L~~~~~~~z~r~W~	71	123	0
+FALLBACK	L~~~~~~~z~r~g~	71	970
+STAT	L~~~~~~~z~r~g~	71	970	2
+FALLBACK	L~~~~~~~z~r~w^	71	154
+STAT	L~~~~~~~z~r~w^	71	154	0
+FALLBACK	L~~~~~~~z~r~F|	71	553
+STAT	L~~~~~~~z~r~F|	71	553	1
+FALLBACK	L~~~~~~~z~r~J|	71	234
+STAT	L~~~~~~~z~r~J|	71	234	0
+FALLBACK	L~~~~~~~z~r~X|	71	924
+STAT	L~~~~~~~z~r~X|	71	924	2
+FALLBACK	L~~~~~~~z~r~F}	71	400
+STAT	L~~~~~~~z~r~F}	71	400	1
+FALLBACK	L~~~~~~~z~r~J}	71	1144
+STAT	L~~~~~~~z~r~J}	71	1144	2
+FALLBACK	L~~~~~~~z~r~b}	71	1479
+STAT	L~~~~~~~z~r~b}	71	1479	2
+FALLBACK	L~~~~~~~z~r~X}	71	217
+STAT	L~~~~~~~z~r~X}	71	217	0
+FALLBACK	L~~~~~~~z~r~h}	71	415
+STAT	L~~~~~~~z~r~h}	71	415	1
+STAT	L~~~~~~~z~r~w}	71	0	0
+FALLBACK	L~~~~~~~z~r~N{	71	106
+STAT	L~~~~~~~z~r~N{	71	106	0
+FALLBACK	L~~~~~~~z~r~Z{	71	88
+STAT	L~~~~~~~z~r~Z{	71	88	0
+FALLBACK	L~~~~~~~z~n}B~	71	944
+STAT	L~~~~~~~z~n}B~	71	944	2
+FALLBACK	L~~~~~~~z~n}`~	71	977
+STAT	L~~~~~~~z~n}`~	71	977	2
+FALLBACK	L~~~~~~~z~n}F|	71	1280
+STAT	L~~~~~~~z~n}F|	71	1280	2
+FALLBACK	L~~~~~~~z~n}N{	71	693
+STAT	L~~~~~~~z~n}N{	71	693	1
+FALLBACK	L~~~~~~~z~b~f|	71	385
+STAT	L~~~~~~~z~b~f|	71	385	1
+FALLBACK	L~~~~~~~z~b~j|	71	432
+STAT	L~~~~~~~z~b~j|	71	432	1
+FALLBACK	L~~~~~~~z~b~x|	71	439
+STAT	L~~~~~~~z~b~x|	71	439	1
+STAT	L~~~~~~~z~p~F~	71	0	0
+FALLBACK	L~~~~~~~z~p~b~	71	139
+STAT	L~~~~~~~z~p~b~	71	139	0
+STAT	L~~~~~~~z~p~L~	71	0	0
+FALLBACK	L~~~~~~~z~p~d~	71	417
+STAT	L~~~~~~~z~p~d~	71	417	1
+FALLBACK	L~~~~~~~z~p~[~	71	143
+STAT	L~~~~~~~z~p~[~	71	143	0
+FALLBACK	L~~~~~~~z~p~k~	71	115
+STAT	L~~~~~~~z~p~k~	71	115	0
+FALLBACK	L~~~~~~~z~p~{^	71	172
+STAT	L~~~~~~~z~p~{^	71	172	0
+FALLBACK	L~~~~~~~z~p~N|	71	197
+STAT	L~~~~~~~z~p~N|	71	197	0
+FALLBACK	L~~~~~~~z~p~\|	71	217
+STAT	L~~~~~~~z~p~\|	71	217	0
+FALLBACK	L~~~~~~~x~f~F~	71	253
+STAT	L~~~~~~~x~f~F~	71	253	0
+FALLBACK	L~~~~~~~x~f~p~	71	112
+STAT	L~~~~~~~x~f~p~	71	112	0
+FALLBACK	L~~~~~~~x~f~N|	71	550
+STAT	L~~~~~~~x~f~N|	71	550	1
+FALLBACK	L~~~~~~~x~j~F~	71	388
+STAT	L~~~~~~~x~j~F~	71	388	1
+FALLBACK	L~~~~~~~x~j~b~	71	1130
+STAT	L~~~~~~~x~j~b~	71	1130	2
+FALLBACK	L~~~~~~~x~j~h~	71	510
+STAT	L~~~~~~~x~j~h~	71	510	1
+FALLBACK	L~~~~~~~x~j~w~	71	133
+STAT	L~~~~~~~x~j~w~	71	133	0
+FALLBACK	L~~~~~~~x~j~V|	71	213
+STAT	L~~~~~~~x~j~V|	71	213	0
+FALLBACK	L~~~~~~~x~j~f|	71	374
+STAT	L~~~~~~~x~j~f|	71	374	1
+FALLBACK	L~~~~~~~x~j~r|	71	532
+STAT	L~~~~~~~x~j~r|	71	532	1
+FALLBACK	L~~~~~~~x~j~^{	71	2027
+STAT	L~~~~~~~x~j~^{	71	2027	3
+FALLBACK	L~~~~~~~x~j~n{	71	580
+STAT	L~~~~~~~x~j~n{	71	580	1
+FALLBACK	L~~~~~~~x~j~z{	71	255
+STAT	L~~~~~~~x~j~z{	71	255	0
+FALLBACK	L~~~~~~~x~x~F~	71	234
+STAT	L~~~~~~~x~x~F~	71	234	0
+FALLBACK	L~~~~~~~x~x~L~	71	111
+STAT	L~~~~~~~x~x~L~	71	111	0
+FALLBACK	L~~~~~~~x~x~T~	71	185
+STAT	L~~~~~~~x~x~T~	71	185	0
+FALLBACK	L~~~~~~~x~x~[~	71	181
+STAT	L~~~~~~~x~x~[~	71	181	0
+FALLBACK	L~~~~~~~x~x~{^	71	399
+STAT	L~~~~~~~x~x~{^	71	399	1
+FALLBACK	L~~~~~~~x~x~N|	71	202
+STAT	L~~~~~~~x~x~N|	71	202	0
+FALLBACK	L~~~~~~~x~x~V|	71	244
+STAT	L~~~~~~~x~x~V|	71	244	0
+FALLBACK	L~~~~~~~x~x~r|	71	196
+STAT	L~~~~~~~x~x~r|	71	196	0
+STAT	L~~~~~~~x~x~\|	71	0	0
+FALLBACK	L~~~~~~~x~x~t|	71	1683
+STAT	L~~~~~~~x~x~t|	71	1683	2
+FALLBACK	L~~~~~~~x~x~{|	71	232
+STAT	L~~~~~~~x~x~{|	71	232	0
+STAT	L~~~~~~~x~x~^{	71	0	0
+FALLBACK	L~~~~~~~x~x~|{	71	639
+STAT	L~~~~~~~x~x~|{	71	639	1
+FALLBACK	L~~~~~~^|~z~B~	71	359
+STAT	L~~~~~~^|~z~B~	71	359	1
+FALLBACK	L~~~~~~^|~z~H~	71	745
+STAT	L~~~~~~^|~z~H~	71	745	1
+FALLBACK	L~~~~~~^|~z~W~	71	238
+STAT	L~~~~~~^|~z~W~	71	238	0
+FALLBACK	L~~~~~~^|~z~w^	71	177
+STAT	L~~~~~~^|~z~w^	71	177	0
+FALLBACK	L~~~~~~^|~z~Fz	71	1390
+STAT	L~~~~~~^|~z~Fz	71	1390	2
+FALLBACK	L~~~~~~^|~z~Jz	71	402
+STAT	L~~~~~~^|~z~Jz	71	402	1
+FALLBACK	L~~~~~~^|~z~Xz	71	134
+STAT	L~~~~~~^|~z~Xz	71	134	0
+FALLBACK	L~~~~~~^|~z~Nx	71	486
+STAT	L~~~~~~^|~z~Nx	71	486	1
+FALLBACK	L~~~~~~^|~j~F~	71	666
+STAT	L~~~~~~^|~j~F~	71	666	1
+FALLBACK	L~~~~~~^|~j~J~	71	505
+STAT	L~~~~~~^|~j~J~	71	505	1
+FALLBACK	L~~~~~~^|~j~R~	71	134
+STAT	L~~~~~~^|~j~R~	71	134	0
+FALLBACK	L~~~~~~^|~j~b~	71	398
+STAT	L~~~~~~^|~j~b~	71	398	1
+FALLBACK	L~~~~~~^|~j~h~	71	399
+STAT	L~~~~~~^|~j~h~	71	399	1
+FALLBACK	L~~~~~~^|~j~p~	71	457
+STAT	L~~~~~~^|~j~p~	71	457	1
+FALLBACK	L~~~~~~^|~j~w~	71	117
+STAT	L~~~~~~^|~j~w~	71	117	0
+FALLBACK	L~~~~~~^|~j~Nz	71	103
+STAT	L~~~~~~^|~j~Nz	71	103	0
+FALLBACK	L~~~~~~^|~j~Vz	71	190
+STAT	L~~~~~~^|~j~Vz	71	190	0
+FALLBACK	L~~~~~~^|~j~fz	71	209
+STAT	L~~~~~~^|~j~fz	71	209	0
+STAT	L~~~~~~^|~j~rz	71	0	0
+FALLBACK	L~~~~~~^|~j~N|	71	390
+STAT	L~~~~~~^|~j~N|	71	390	1
+FALLBACK	L~~~~~~^|~j~f|	71	466
+STAT	L~~~~~~^|~j~f|	71	466	1
+FALLBACK	L~~~~~~^|~j~j|	71	609
+STAT	L~~~~~~^|~j~j|	71	609	1
+FALLBACK	L~~~~~~^|~j~N}	71	256
+STAT	L~~~~~~^|~j~N}	71	256	0
+FALLBACK	L~~~~~~^|~j~V}	71	470
+STAT	L~~~~~~^|~j~V}	71	470	1
+FALLBACK	L~~~~~~^|~j~Z}	71	434
+STAT	L~~~~~~^|~j~Z}	71	434	1
+FALLBACK	L~~~~~~^|~x~F~	71	666
+STAT	L~~~~~~^|~x~F~	71	666	1
+FALLBACK	L~~~~~~^|~x~R~	71	516
+STAT	L~~~~~~^|~x~R~	71	516	1
+FALLBACK	L~~~~~~^|~x~L~	71	95
+STAT	L~~~~~~^|~x~L~	71	95	0
+FALLBACK	L~~~~~~^|~x~T~	71	347
+STAT	L~~~~~~^|~x~T~	71	347	1
+FALLBACK	L~~~~~~^|~x~p~	71	92
+STAT	L~~~~~~^|~x~p~	71	92	0
+FALLBACK	L~~~~~~^|~x~[~	71	130
+STAT	L~~~~~~^|~x~[~	71	130	0
+FALLBACK	L~~~~~~^|~x~s~	71	92
+STAT	L~~~~~~^|~x~s~	71	92	0
+FALLBACK	L~~~~~~^|~x~{^	71	905
+STAT	L~~~~~~^|~x~{^	71	905	2
+FALLBACK	L~~~~~~^|~x~Nz	71	93
+STAT	L~~~~~~^|~x~Nz	71	93	0
+STAT	L~~~~~~^|~x~Vz	71	0	0
+FALLBACK	L~~~~~~^|~x~\z	71	155
+STAT	L~~~~~~^|~x~\z	71	155	0
+FALLBACK	L~~~~~~^|~x~N}	71	1022
+STAT	L~~~~~~^|~x~N}	71	1022	2
+FALLBACK	L~~~~~~^|~x~V}	71	1184
+STAT	L~~~~~~^|~x~V}	71	1184	2
+FALLBACK	L~~~~~~^|~x~r}	71	1227
+STAT	L~~~~~~^|~x~r}	71	1227	2
+FALLBACK	L~~~~~~^|~x~\}	71	162
+STAT	L~~~~~~^|~x~\}	71	162	0
+FALLBACK	L~~~~~~^|~x~t}	71	210
+STAT	L~~~~~~^|~x~t}	71	210	0
+FALLBACK	L~~~~~~^|~x~{}	71	188
+STAT	L~~~~~~^|~x~{}	71	188	0
+FALLBACK	L~~~~~~^|~x~^y	71	358
+STAT	L~~~~~~^|~x~^y	71	358	1
+FALLBACK	L~~~~~~^|~n|b~	71	104
+STAT	L~~~~~~^|~n|b~	71	104	0
+FALLBACK	L~~~~~~^|~n|p~	71	124
+STAT	L~~~~~~^|~n|p~	71	124	0
+FALLBACK	L~~~~~~^|~n|Nz	71	663
+STAT	L~~~~~~^|~n|Nz	71	663	1
+FALLBACK	L~~~~~~^|~n|N|	71	249
+STAT	L~~~~~~^|~n|N|	71	249	0
+FALLBACK	L~~~~~~^|~n|f|	71	678
+STAT	L~~~~~~^|~n|f|	71	678	1
+FALLBACK	L~~~~~~^|~n|^y	71	439
+STAT	L~~~~~~^|~n|^y	71	439	1
+FALLBACK	L~~~~~~^x~r~vz	71	760
+STAT	L~~~~~~^x~r~vz	71	760	1
+FALLBACK	L~~~~~~^x~x~r~	71	143
+STAT	L~~~~~~^x~x~r~	71	143	0
+FALLBACK	L~~~~~~^x~x~nz	71	206
+STAT	L~~~~~~^x~x~nz	71	206	0
+FALLBACK	L~~~~~~^{~t~V~	71	166
+STAT	L~~~~~~^{~t~V~	71	166	0
+FALLBACK	L~~~~~~^{~t~r~	71	408
+STAT	L~~~~~~^{~t~r~	71	408	1
+FALLBACK	L~~~~~~^{~{~N~	71	245
+STAT	L~~~~~~^{~{~N~	71	245	0
+FALLBACK	L~~~~~~^{~{~f~	71	89
+STAT	L~~~~~~^{~{~f~	71	89	0
+FALLBACK	L~~~~~~^{~{~]~	71	938
+STAT	L~~~~~~^{~{~]~	71	938	2
+STAT	L~~~~~~^{~{~}^	71	0	0
+FALLBACK	L~~~~~~^{~{~^z	71	140
+STAT	L~~~~~~^{~{~^z	71	140	0
+FALLBACK	L~~~~~~^z~R~f~	71	119
+STAT	L~~~~~~^z~R~f~	71	119	0
+FALLBACK	L~~~~|~n}~|~F~	71	248
+STAT	L~~~~|~n}~|~F~	71	248	0
+FALLBACK	L~~~~|~n}~|~L~	71	177
+STAT	L~~~~|~n}~|~L~	71	177	0
+FALLBACK	L~~~~|~n}~|~[~	71	169
+STAT	L~~~~|~n}~|~[~	71	169	0
+FALLBACK	L~~~~|~n}~|~{^	71	145
+STAT	L~~~~|~n}~|~{^	71	145	0
+FALLBACK	L~~~~|~n}~|~Nv	71	487
+STAT	L~~~~|~n}~|~Nv	71	487	1
+FALLBACK	L~~~~|~n}~|~\v	71	207
+STAT	L~~~~|~n}~|~\v	71	207	0
+FALLBACK	L~~~~|~n}~l~f~	71	583
+STAT	L~~~~|~n}~l~f~	71	583	1
+FALLBACK	L~~~~|~n}~l~j~	71	223
+STAT	L~~~~|~n}~l~j~	71	223	0
+FALLBACK	L~~~~|~n}~l~l~	71	394
+STAT	L~~~~|~n}~l~l~	71	394	1
+FALLBACK	L~~~~|~n}~l~zv	71	1036
+STAT	L~~~~|~n}~l~zv	71	1036	2
+FALLBACK	L~~~~|~n}~l~nz	71	443
+STAT	L~~~~|~n}~l~nz	71	443	1
+FALLBACK	L~~~~|~n}~{~N~	71	609
+STAT	L~~~~|~n}~{~N~	71	609	1
+FALLBACK	L~~~~|~n}~{~Z~	71	170
+STAT	L~~~~|~n}~{~Z~	71	170	0
+FALLBACK	L~~~~|~n}~{~x~	71	520
+STAT	L~~~~|~n}~{~x~	71	520	1
+FALLBACK	L~~~~|~n}~{~]~	71	142
+STAT	L~~~~|~n}~{~]~	71	142	0
+FALLBACK	L~~~~|~n}~{~}^	71	141
+STAT	L~~~~|~n}~{~}^	71	141	0
+STAT	L~~~~|~n}~{~^v	71	0	0
+FALLBACK	L~~~~|~n}~nzf~	71	408
+STAT	L~~~~|~n}~nzf~	71	408	1
+FALLBACK	L~~~~|~n}~nznz	71	254
+STAT	L~~~~|~n}~nznz	71	254	0
+FALLBACK	L~~~z}~v~^}~N~	71	94
+STAT	L~~~z}~v~^}~N~	71	94	0
+FALLBACK	L~~~z}~v~^}~]~	71	219
+STAT	L~~~z}~v~^}~]~	71	219	0
+FALLBACK	L~~~z}~v~^}~}^	71	212
+STAT	L~~~z}~v~^}~}^	71	212	0
+FALLBACK	L~~~z}~v~^}~^n	71	400
+STAT	L~~~z}~v~^}~^n	71	400	1
+HIST	m=71	odd=0	lb=6	4
+HIST	m=71	odd=2	lb=6	27
+HIST	m=71	odd=4	lb=6	58
+HIST	m=71	odd=6	lb=6	51
+HIST	m=71	odd=8	lb=6	26
+HIST	m=71	odd=10	lb=6	8
+HIST	m=71	odd=12	lb=6	2
+SUMMARY	graphs=176	ok=176	semi=0	fail=0	nodes=97535	maxnodes=10013	maxg6=L~~~~~~~z~f~b|	greedy=10	beats=0	undecided=0

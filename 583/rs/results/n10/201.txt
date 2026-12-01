@@ -1,0 +1,81 @@
+BEATS	IQhVVry}O	27	3
+BEATS	IQhVVry{o	27	3
+BEATS	IQhVVU{iw	26	3
+BEATS	IQhVVV{yo	27	3
+BEATS	IQhVTvwiw	26	3
+BEATS	IQhVTvkiw	26	3
+HIST	m=23	odd=6	lb=3	22
+HIST	m=24	odd=6	lb=3	16
+HIST	m=24	odd=8	lb=4	20
+HIST	m=24	odd=10	lb=5	3
+HIST	m=25	odd=2	lb=3	32
+HIST	m=25	odd=4	lb=3	113
+HIST	m=25	odd=6	lb=3	98
+HIST	m=25	odd=8	lb=4	37
+HIST	m=26	odd=0	lb=3	10
+HIST	m=26	odd=2	lb=3	150
+HIST	m=26	odd=2	lb=4	17
+HIST	m=26	odd=4	lb=3	272
+HIST	m=26	odd=4	lb=4	99
+HIST	m=26	odd=6	lb=3	103
+HIST	m=26	odd=6	lb=4	140
+HIST	m=26	odd=8	lb=4	67
+HIST	m=26	odd=10	lb=5	3
+HIST	m=27	odd=0	lb=3	4
+HIST	m=27	odd=0	lb=4	1
+HIST	m=27	odd=2	lb=3	28
+HIST	m=27	odd=2	lb=4	89
+HIST	m=27	odd=4	lb=3	8
+HIST	m=27	odd=4	lb=4	408
+HIST	m=27	odd=6	lb=3	4
+HIST	m=27	odd=6	lb=4	418
+HIST	m=27	odd=8	lb=4	92
+HIST	m=27	odd=10	lb=5	6
+HIST	m=28	odd=0	lb=4	5
+HIST	m=28	odd=2	lb=4	132
+HIST	m=28	odd=2	lb=5	1
+HIST	m=28	odd=4	lb=4	508
+HIST	m=28	odd=4	lb=5	5
+HIST	m=28	odd=6	lb=4	497
+HIST	m=28	odd=6	lb=5	6
+HIST	m=28	odd=8	lb=4	132
+HIST	m=28	odd=8	lb=5	3
+HIST	m=28	odd=10	lb=5	5
+HIST	m=29	odd=0	lb=4	3
+HIST	m=29	odd=2	lb=4	89
+HIST	m=29	odd=2	lb=5	5
+HIST	m=29	odd=4	lb=4	349
+HIST	m=29	odd=4	lb=5	20
+HIST	m=29	odd=6	lb=4	271
+HIST	m=29	odd=6	lb=5	19
+HIST	m=29	odd=8	lb=4	50
+HIST	m=29	odd=8	lb=5	7
+HIST	m=29	odd=10	lb=5	2
+HIST	m=30	odd=0	lb=4	2
+HIST	m=30	odd=2	lb=4	48
+HIST	m=30	odd=2	lb=5	3
+HIST	m=30	odd=4	lb=4	142
+HIST	m=30	odd=4	lb=5	29
+HIST	m=30	odd=6	lb=4	79
+HIST	m=30	odd=6	lb=5	42
+HIST	m=30	odd=8	lb=4	7
+HIST	m=30	odd=8	lb=5	11
+HIST	m=30	odd=10	lb=5	1
+HIST	m=31	odd=0	lb=4	1
+HIST	m=31	odd=2	lb=4	20
+HIST	m=31	odd=2	lb=5	3
+HIST	m=31	odd=4	lb=4	33
+HIST	m=31	odd=4	lb=5	22
+HIST	m=31	odd=6	lb=4	9
+HIST	m=31	odd=6	lb=5	27
+HIST	m=31	odd=8	lb=5	4
+HIST	m=32	odd=2	lb=4	2
+HIST	m=32	odd=2	lb=5	2
+HIST	m=32	odd=4	lb=4	3
+HIST	m=32	odd=4	lb=5	12
+HIST	m=32	odd=6	lb=5	8
+HIST	m=32	odd=8	lb=5	2
+HIST	m=33	odd=4	lb=5	3
+HIST	m=33	odd=6	lb=5	2
+HIST	m=34	odd=6	lb=5	1
+SUMMARY	graphs=4887	ok=4887	semi=0	fail=0	nodes=0	maxnodes=0	maxg6=	greedy=4887	beats=6

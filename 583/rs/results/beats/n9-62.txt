@@ -1,0 +1,2 @@
+BEATS	HCZUmnV	m=21	lb=3	p=4	[[0, 8], [3, 0, 5, 7, 6, 1, 8], [0, 7, 3, 6, 8, 5, 1], [0, 6, 5, 3, 8, 7, 1, 4, 2]]
+SUMMARY	graphs=3161	ok=3160	semi=0	fail=1	nodes=0	maxnodes=0	maxg6=

@@ -1,0 +1,3 @@
+FALLBACK	K~~~~~~~~~n~	65	10
+HIST	m=65	odd=10	lb=6	1
+SUMMARY	graphs=1	ok=1	semi=0	fail=0	nodes=10	maxnodes=10	maxg6=K~~~~~~~~~n~	greedy=0	beats=0	undecided=0

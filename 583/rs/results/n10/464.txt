@@ -1,0 +1,173 @@
+BEATS	ICQSjRWR_	18	2
+BEATS	ICQSjRSyO	19	3
+BEATS	ICQSjRSYo	19	3
+BEATS	ICQSjRSYW	19	3
+BEATS	ICQSjQUyO	19	3
+BEATS	ICQSjQU}O	20	3
+BEATS	ICQSjQUlg	20	3
+BEATS	ICQSjQUdw	20	3
+BEATS	ICQSjPht?	18	2
+BEATS	ICQSjPht_	19	3
+BEATS	ICQSjPhl_	19	3
+BEATS	ICQSjPhyO	19	3
+BEATS	ICQSjPhqW	19	3
+BEATS	ICQSjPhto	20	3
+BEATS	ICQSjPhlo	20	3
+BEATS	ICQSjPhyW	20	3
+BEATS	ICQSjPhlW	20	3
+BEATS	ICQSjPhdw	20	3
+BEATS	ICQSjPhlw	21	4
+BEATS	ICQSjQulo	21	3
+BEATS	ICQSjQulg	21	3
+BEATS	ICQSjRhlo	21	3
+BEATS	ICQSjRhyW	21	3
+BEATS	ICQSjQtlo	21	3
+BEATS	ICQSjQtlW	21	3
+BEATS	ICQSjQVyO	20	3
+BEATS	ICQSjQVlo	21	3
+BEATS	ICQSjQVdw	21	3
+BEATS	ICQSjQvlo	22	3
+BEATS	ICQSjQvlw	23	4
+BEATS	ICQSnQulo	22	3
+BEATS	ICQSnQuLw	22	3
+BEATS	ICQSlhil_	20	3
+BEATS	ICQSlhilO	20	3
+BEATS	ICQSlhido	20	3
+BEATS	ICQSlhiyG	20	3
+BEATS	ICQSlhilG	20	3
+BEATS	ICQSlhikg	20	3
+BEATS	ICQSlhidg	20	3
+BEATS	ICQSlhikW	20	3
+BEATS	ICQSlhiYW	20	3
+BEATS	ICQSlhidW	20	3
+BEATS	ICQSlhigw	20	3
+BEATS	ICQSlhicw	20	3
+BEATS	ICQSlhilo	21	3
+BEATS	ICQSlhilg	21	3
+BEATS	ICQSlhilW	21	3
+BEATS	ICQSlhikw	21	3
+BEATS	ICQSlhidw	21	3
+BEATS	ICQSlhilw	22	4
+BEATS	ICQSlhjlg	22	3
+BEATS	ICQSkmutg	22	3
+BEATS	ICQSkmutW	22	3
+BEATS	ICQSmnsdw	23	3
+BEATS	ICQSmm{dw	23	3
+BEATS	ICQSmnUlW	23	3
+BEATS	ICQSmm]lW	23	3
+BEATS	ICQSlnsdw	23	3
+BEATS	ICQSln[dw	23	3
+BEATS	ICQSlnUfo	23	3
+BEATS	ICQSlnUlg	23	3
+BEATS	ICQSlnUfg	23	3
+BEATS	ICQSlnUtW	23	3
+BEATS	ICQSlnUfW	23	3
+BEATS	ICQSlnUdw	23	3
+BEATS	ICQSlmutW	23	3
+HIST	m=18	odd=2	lb=2	2
+HIST	m=19	odd=2	lb=3	10
+HIST	m=19	odd=4	lb=3	25
+HIST	m=19	odd=6	lb=3	27
+HIST	m=19	odd=8	lb=4	12
+HIST	m=19	odd=10	lb=5	2
+HIST	m=20	odd=0	lb=3	2
+HIST	m=20	odd=2	lb=3	28
+HIST	m=20	odd=4	lb=3	82
+HIST	m=20	odd=6	lb=3	128
+HIST	m=20	odd=8	lb=4	28
+HIST	m=20	odd=10	lb=5	2
+HIST	m=21	odd=0	lb=3	2
+HIST	m=21	odd=2	lb=3	35
+HIST	m=21	odd=2	lb=4	4
+HIST	m=21	odd=4	lb=3	127
+HIST	m=21	odd=4	lb=4	23
+HIST	m=21	odd=6	lb=3	185
+HIST	m=21	odd=6	lb=4	38
+HIST	m=21	odd=8	lb=4	57
+HIST	m=21	odd=10	lb=5	2
+HIST	m=22	odd=0	lb=3	2
+HIST	m=22	odd=2	lb=3	94
+HIST	m=22	odd=2	lb=4	12
+HIST	m=22	odd=4	lb=3	266
+HIST	m=22	odd=4	lb=4	66
+HIST	m=22	odd=6	lb=3	250
+HIST	m=22	odd=6	lb=4	120
+HIST	m=22	odd=8	lb=4	122
+HIST	m=22	odd=10	lb=5	4
+HIST	m=23	odd=0	lb=3	6
+HIST	m=23	odd=2	lb=3	125
+HIST	m=23	odd=2	lb=4	62
+HIST	m=23	odd=4	lb=3	276
+HIST	m=23	odd=4	lb=4	326
+HIST	m=23	odd=4	lb=5	2
+HIST	m=23	odd=6	lb=3	125
+HIST	m=23	odd=6	lb=4	366
+HIST	m=23	odd=6	lb=5	2
+HIST	m=23	odd=8	lb=4	144
+HIST	m=23	odd=8	lb=5	1
+HIST	m=23	odd=10	lb=5	6
+HIST	m=24	odd=0	lb=4	5
+HIST	m=24	odd=2	lb=4	168
+HIST	m=24	odd=4	lb=3	4
+HIST	m=24	odd=4	lb=4	604
+HIST	m=24	odd=4	lb=5	4
+HIST	m=24	odd=6	lb=3	3
+HIST	m=24	odd=6	lb=4	484
+HIST	m=24	odd=6	lb=5	5
+HIST	m=24	odd=8	lb=4	111
+HIST	m=24	odd=8	lb=5	4
+HIST	m=24	odd=10	lb=5	5
+HIST	m=25	odd=0	lb=4	9
+HIST	m=25	odd=2	lb=4	177
+HIST	m=25	odd=2	lb=5	7
+HIST	m=25	odd=4	lb=4	454
+HIST	m=25	odd=4	lb=5	14
+HIST	m=25	odd=6	lb=4	321
+HIST	m=25	odd=6	lb=5	16
+HIST	m=25	odd=8	lb=4	56
+HIST	m=25	odd=8	lb=5	6
+HIST	m=25	odd=10	lb=5	3
+HIST	m=26	odd=0	lb=4	4
+HIST	m=26	odd=2	lb=4	102
+HIST	m=26	odd=2	lb=5	11
+HIST	m=26	odd=4	lb=4	248
+HIST	m=26	odd=4	lb=5	29
+HIST	m=26	odd=6	lb=4	120
+HIST	m=26	odd=6	lb=5	28
+HIST	m=26	odd=8	lb=4	11
+HIST	m=26	odd=8	lb=5	7
+HIST	m=27	odd=0	lb=4	2
+HIST	m=27	odd=2	lb=4	52
+HIST	m=27	odd=2	lb=5	5
+HIST	m=27	odd=4	lb=4	91
+HIST	m=27	odd=4	lb=5	33
+HIST	m=27	odd=6	lb=4	19
+HIST	m=27	odd=6	lb=5	23
+HIST	m=27	odd=8	lb=5	5
+HIST	m=28	odd=0	lb=4	3
+HIST	m=28	odd=2	lb=4	23
+HIST	m=28	odd=2	lb=5	4
+HIST	m=28	odd=4	lb=4	13
+HIST	m=28	odd=4	lb=5	23
+HIST	m=28	odd=6	lb=5	10
+HIST	m=29	odd=0	lb=4	1
+HIST	m=29	odd=2	lb=4	3
+HIST	m=29	odd=2	lb=5	6
+HIST	m=29	odd=4	lb=5	7
+HIST	m=29	odd=6	lb=5	3
+HIST	m=30	odd=2	lb=5	2
+HIST	m=30	odd=4	lb=5	2
+HIST	m=31	odd=4	lb=5	1
+HIST	m=32	odd=6	lb=4	3
+HIST	m=32	odd=8	lb=4	4
+HIST	m=32	odd=10	lb=5	1
+HIST	m=33	odd=6	lb=4	3
+HIST	m=33	odd=8	lb=4	2
+HIST	m=34	odd=4	lb=4	1
+HIST	m=34	odd=6	lb=4	2
+HIST	m=34	odd=8	lb=5	1
+HIST	m=35	odd=4	lb=4	1
+HIST	m=35	odd=6	lb=5	1
+HIST	m=36	odd=6	lb=5	1
+HIST	m=37	odd=8	lb=5	1
+SUMMARY	graphs=6570	ok=6570	semi=0	fail=0	nodes=0	maxnodes=0	maxg6=	greedy=6570	beats=66

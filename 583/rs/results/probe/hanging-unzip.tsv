@@ -1,0 +1,138 @@
+UNZIP	hanging hubs=5 cyc/hub=1 lens=[3] cycles=5 forced=7 seed=1	15	19	4	5	7	7	ok
+UNZIP	hanging hubs=5 cyc/hub=1 lens=[3] cycles=5 forced=6 seed=2	15	19	2	5	6	6	ok
+UNZIP	hanging hubs=5 cyc/hub=1 lens=[3] cycles=5 forced=7 seed=3	15	19	4	5	7	7	ok
+UNZIP	hanging hubs=5 cyc/hub=1 lens=[4] cycles=5 forced=7 seed=1	20	24	4	5	7	7	ok
+UNZIP	hanging hubs=5 cyc/hub=1 lens=[4] cycles=5 forced=7 seed=2	20	24	4	5	7	7	ok
+UNZIP	hanging hubs=5 cyc/hub=1 lens=[4] cycles=5 forced=7 seed=3	20	24	4	5	7	7	ok
+UNZIP	hanging hubs=5 cyc/hub=1 lens=[3, 4, 5] cycles=5 forced=7 seed=1	21	25	4	5	7	7	ok
+UNZIP	hanging hubs=5 cyc/hub=1 lens=[3, 4, 5] cycles=5 forced=6 seed=2	20	24	2	5	6	6	ok
+UNZIP	hanging hubs=5 cyc/hub=1 lens=[3, 4, 5] cycles=5 forced=7 seed=3	20	24	4	5	7	7	ok
+UNZIP	hanging hubs=5 cyc/hub=1 lens=[3, 6] cycles=5 forced=6 seed=1	24	28	2	5	6	6	ok
+UNZIP	hanging hubs=5 cyc/hub=1 lens=[3, 6] cycles=5 forced=7 seed=2	21	25	4	5	7	7	ok
+UNZIP	hanging hubs=5 cyc/hub=1 lens=[3, 6] cycles=5 forced=6 seed=3	24	28	2	5	6	6	ok
+UNZIP	hanging hubs=5 cyc/hub=2 lens=[3] cycles=10 forced=11 seed=1	25	34	2	10	11	11	ok
+UNZIP	hanging hubs=5 cyc/hub=2 lens=[3] cycles=10 forced=12 seed=2	25	34	4	10	12	12	ok
+UNZIP	hanging hubs=5 cyc/hub=2 lens=[3] cycles=10 forced=12 seed=3	25	34	4	10	12	12	ok
+UNZIP	hanging hubs=5 cyc/hub=2 lens=[4] cycles=10 forced=12 seed=1	35	44	4	10	12	12	ok
+UNZIP	hanging hubs=5 cyc/hub=2 lens=[4] cycles=10 forced=11 seed=2	35	44	2	10	11	11	ok
+UNZIP	hanging hubs=5 cyc/hub=2 lens=[4] cycles=10 forced=12 seed=3	35	44	4	10	12	12	ok
+UNZIP	hanging hubs=5 cyc/hub=2 lens=[3, 4, 5] cycles=10 forced=12 seed=1	29	38	4	10	12	12	ok
+UNZIP	hanging hubs=5 cyc/hub=2 lens=[3, 4, 5] cycles=10 forced=12 seed=2	32	41	4	10	12	12	ok
+UNZIP	hanging hubs=5 cyc/hub=2 lens=[3, 4, 5] cycles=10 forced=12 seed=3	33	42	4	10	12	12	ok
+UNZIP	hanging hubs=5 cyc/hub=2 lens=[3, 6] cycles=10 forced=11 seed=1	37	46	2	10	11	11	ok
+UNZIP	hanging hubs=5 cyc/hub=2 lens=[3, 6] cycles=10 forced=12 seed=2	37	46	4	10	12	12	ok
+UNZIP	hanging hubs=5 cyc/hub=2 lens=[3, 6] cycles=10 forced=11 seed=3	43	52	2	10	11	11	ok
+UNZIP	hanging hubs=5 cyc/hub=3 lens=[3] cycles=15 forced=17 seed=1	35	49	4	15	17	17	ok
+UNZIP	hanging hubs=5 cyc/hub=3 lens=[3] cycles=15 forced=17 seed=2	35	49	4	15	17	17	ok
+UNZIP	hanging hubs=5 cyc/hub=3 lens=[3] cycles=15 forced=17 seed=3	35	49	4	15	17	17	ok
+UNZIP	hanging hubs=5 cyc/hub=3 lens=[4] cycles=15 forced=17 seed=1	50	64	4	15	17	17	ok
+UNZIP	hanging hubs=5 cyc/hub=3 lens=[4] cycles=15 forced=17 seed=2	50	64	4	15	17	17	ok
+UNZIP	hanging hubs=5 cyc/hub=3 lens=[4] cycles=15 forced=17 seed=3	50	64	4	15	17	17	ok
+UNZIP	hanging hubs=5 cyc/hub=3 lens=[3, 4, 5] cycles=15 forced=17 seed=1	51	65	4	15	17	17	ok
+UNZIP	hanging hubs=5 cyc/hub=3 lens=[3, 4, 5] cycles=15 forced=17 seed=2	45	59	4	15	17	17	ok
+UNZIP	hanging hubs=5 cyc/hub=3 lens=[3, 4, 5] cycles=15 forced=17 seed=3	49	63	4	15	17	17	ok
+UNZIP	hanging hubs=5 cyc/hub=3 lens=[3, 6] cycles=15 forced=17 seed=1	47	61	4	15	17	17	ok
+UNZIP	hanging hubs=5 cyc/hub=3 lens=[3, 6] cycles=15 forced=16 seed=2	59	73	2	15	16	16	ok
+UNZIP	hanging hubs=5 cyc/hub=3 lens=[3, 6] cycles=15 forced=17 seed=3	59	73	4	15	17	17	ok
+UNZIP	hanging hubs=5 cyc/hub=4 lens=[3] cycles=20 forced=22 seed=1	45	64	4	20	22	22	ok
+UNZIP	hanging hubs=5 cyc/hub=4 lens=[3] cycles=20 forced=22 seed=2	45	64	4	20	22	22	ok
+UNZIP	hanging hubs=5 cyc/hub=4 lens=[3] cycles=20 forced=21 seed=3	45	64	2	20	21	21	ok
+UNZIP	hanging hubs=5 cyc/hub=4 lens=[4] cycles=20 forced=22 seed=1	65	84	4	20	22	22	ok
+UNZIP	hanging hubs=5 cyc/hub=4 lens=[4] cycles=20 forced=22 seed=2	65	84	4	20	22	22	ok
+UNZIP	hanging hubs=5 cyc/hub=4 lens=[4] cycles=20 forced=22 seed=3	65	84	4	20	22	22	ok
+UNZIP	hanging hubs=5 cyc/hub=4 lens=[3, 4, 5] cycles=20 forced=22 seed=1	60	79	4	20	22	22	ok
+UNZIP	hanging hubs=5 cyc/hub=4 lens=[3, 4, 5] cycles=20 forced=21 seed=2	63	82	2	20	21	21	ok
+UNZIP	hanging hubs=5 cyc/hub=4 lens=[3, 4, 5] cycles=20 forced=22 seed=3	65	84	4	20	22	22	ok
+UNZIP	hanging hubs=5 cyc/hub=4 lens=[3, 6] cycles=20 forced=22 seed=1	75	94	4	20	22	22	ok
+UNZIP	hanging hubs=5 cyc/hub=4 lens=[3, 6] cycles=20 forced=21 seed=2	69	88	2	20	21	21	ok
+UNZIP	hanging hubs=5 cyc/hub=4 lens=[3, 6] cycles=20 forced=22 seed=3	81	100	4	20	22	22	ok
+UNZIP	hanging hubs=10 cyc/hub=1 lens=[3] cycles=10 forced=13 seed=1	30	39	6	10	13	13	ok
+UNZIP	hanging hubs=10 cyc/hub=1 lens=[3] cycles=10 forced=13 seed=2	30	39	6	10	13	13	ok
+UNZIP	hanging hubs=10 cyc/hub=1 lens=[3] cycles=10 forced=13 seed=3	30	39	6	10	13	13	ok
+UNZIP	hanging hubs=10 cyc/hub=1 lens=[4] cycles=10 forced=14 seed=1	40	49	8	10	14	14	ok
+UNZIP	hanging hubs=10 cyc/hub=1 lens=[4] cycles=10 forced=13 seed=2	40	49	6	10	13	13	ok
+UNZIP	hanging hubs=10 cyc/hub=1 lens=[4] cycles=10 forced=15 seed=3	40	49	10	10	15	15	ok
+UNZIP	hanging hubs=10 cyc/hub=1 lens=[3, 4, 5] cycles=10 forced=14 seed=1	41	50	8	10	14	14	ok
+UNZIP	hanging hubs=10 cyc/hub=1 lens=[3, 4, 5] cycles=10 forced=14 seed=2	41	50	8	10	14	14	ok
+UNZIP	hanging hubs=10 cyc/hub=1 lens=[3, 4, 5] cycles=10 forced=13 seed=3	39	48	6	10	13	13	ok
+UNZIP	hanging hubs=10 cyc/hub=1 lens=[3, 6] cycles=10 forced=13 seed=1	42	51	6	10	13	13	ok
+UNZIP	hanging hubs=10 cyc/hub=1 lens=[3, 6] cycles=10 forced=13 seed=2	45	54	6	10	13	13	ok
+UNZIP	hanging hubs=10 cyc/hub=1 lens=[3, 6] cycles=10 forced=13 seed=3	42	51	6	10	13	13	ok
+UNZIP	hanging hubs=10 cyc/hub=2 lens=[3] cycles=20 forced=23 seed=1	50	69	6	20	23	23	ok
+UNZIP	hanging hubs=10 cyc/hub=2 lens=[3] cycles=20 forced=24 seed=2	50	69	8	20	24	24	ok
+UNZIP	hanging hubs=10 cyc/hub=2 lens=[3] cycles=20 forced=24 seed=3	50	69	8	20	24	24	ok
+UNZIP	hanging hubs=10 cyc/hub=2 lens=[4] cycles=20 forced=23 seed=1	70	89	6	20	23	23	ok
+UNZIP	hanging hubs=10 cyc/hub=2 lens=[4] cycles=20 forced=24 seed=2	70	89	8	20	24	24	ok
+UNZIP	hanging hubs=10 cyc/hub=2 lens=[4] cycles=20 forced=23 seed=3	70	89	6	20	23	23	ok
+UNZIP	hanging hubs=10 cyc/hub=2 lens=[3, 4, 5] cycles=20 forced=22 seed=1	70	89	4	20	22	22	ok
+UNZIP	hanging hubs=10 cyc/hub=2 lens=[3, 4, 5] cycles=20 forced=23 seed=2	66	85	6	20	23	23	ok
+UNZIP	hanging hubs=10 cyc/hub=2 lens=[3, 4, 5] cycles=20 forced=24 seed=3	73	92	8	20	24	24	ok
+UNZIP	hanging hubs=10 cyc/hub=2 lens=[3, 6] cycles=20 forced=24 seed=1	77	96	8	20	24	24	ok
+UNZIP	hanging hubs=10 cyc/hub=2 lens=[3, 6] cycles=20 forced=22 seed=2	77	96	4	20	22	22	ok
+UNZIP	hanging hubs=10 cyc/hub=2 lens=[3, 6] cycles=20 forced=23 seed=3	77	96	6	20	23	23	ok
+UNZIP	hanging hubs=10 cyc/hub=3 lens=[3] cycles=30 forced=32 seed=1	70	99	4	30	32	32	ok
+UNZIP	hanging hubs=10 cyc/hub=3 lens=[3] cycles=30 forced=34 seed=2	70	99	8	30	34	34	ok
+UNZIP	hanging hubs=10 cyc/hub=3 lens=[3] cycles=30 forced=33 seed=3	70	99	6	30	33	33	ok
+UNZIP	hanging hubs=10 cyc/hub=3 lens=[4] cycles=30 forced=33 seed=1	100	129	6	30	33	33	ok
+UNZIP	hanging hubs=10 cyc/hub=3 lens=[4] cycles=30 forced=33 seed=2	100	129	6	30	33	33	ok
+UNZIP	hanging hubs=10 cyc/hub=3 lens=[4] cycles=30 forced=33 seed=3	100	129	6	30	33	33	ok
+UNZIP	hanging hubs=10 cyc/hub=3 lens=[3, 4, 5] cycles=30 forced=34 seed=1	103	132	8	30	34	34	ok
+UNZIP	hanging hubs=10 cyc/hub=3 lens=[3, 4, 5] cycles=30 forced=34 seed=2	103	132	8	30	34	34	ok
+UNZIP	hanging hubs=10 cyc/hub=3 lens=[3, 4, 5] cycles=30 forced=34 seed=3	110	139	8	30	34	34	ok
+UNZIP	hanging hubs=10 cyc/hub=3 lens=[3, 6] cycles=30 forced=33 seed=2	121	150	6	30	33	33	ok
+UNZIP	hanging hubs=10 cyc/hub=3 lens=[3, 6] cycles=30 forced=34 seed=3	100	129	8	30	34	34	ok
+UNZIP	hanging hubs=10 cyc/hub=4 lens=[3] cycles=40 forced=43 seed=1	90	129	6	40	43	43	ok
+UNZIP	hanging hubs=10 cyc/hub=4 lens=[3] cycles=40 forced=43 seed=2	90	129	6	40	43	43	ok
+UNZIP	hanging hubs=10 cyc/hub=4 lens=[3] cycles=40 forced=44 seed=3	90	129	8	40	44	44	ok
+UNZIP	hanging hubs=10 cyc/hub=4 lens=[3, 4, 5] cycles=40 forced=42 seed=2	123	162	4	40	42	42	ok
+UNZIP	hanging hubs=15 cyc/hub=1 lens=[3] cycles=15 forced=21 seed=1	45	59	12	15	21	21	ok
+UNZIP	hanging hubs=15 cyc/hub=1 lens=[3] cycles=15 forced=20 seed=2	45	59	10	15	20	20	ok
+UNZIP	hanging hubs=15 cyc/hub=1 lens=[3] cycles=15 forced=21 seed=3	45	59	12	15	21	21	ok
+UNZIP	hanging hubs=15 cyc/hub=1 lens=[4] cycles=15 forced=21 seed=1	60	74	12	15	21	21	ok
+UNZIP	hanging hubs=15 cyc/hub=1 lens=[4] cycles=15 forced=20 seed=2	60	74	10	15	20	20	ok
+UNZIP	hanging hubs=15 cyc/hub=1 lens=[4] cycles=15 forced=19 seed=3	60	74	8	15	19	19	ok
+UNZIP	hanging hubs=15 cyc/hub=1 lens=[3, 4, 5] cycles=15 forced=22 seed=1	55	69	14	15	22	22	ok
+UNZIP	hanging hubs=15 cyc/hub=1 lens=[3, 4, 5] cycles=15 forced=19 seed=2	58	72	8	15	19	19	ok
+UNZIP	hanging hubs=15 cyc/hub=1 lens=[3, 4, 5] cycles=15 forced=20 seed=3	61	75	10	15	20	20	ok
+UNZIP	hanging hubs=15 cyc/hub=1 lens=[3, 6] cycles=15 forced=20 seed=1	72	86	10	15	20	20	ok
+UNZIP	hanging hubs=15 cyc/hub=1 lens=[3, 6] cycles=15 forced=21 seed=2	63	77	12	15	21	21	ok
+UNZIP	hanging hubs=15 cyc/hub=1 lens=[3, 6] cycles=15 forced=20 seed=3	69	83	10	15	20	20	ok
+UNZIP	hanging hubs=15 cyc/hub=2 lens=[3] cycles=30 forced=35 seed=1	75	104	10	30	35	35	ok
+UNZIP	hanging hubs=15 cyc/hub=2 lens=[3] cycles=30 forced=35 seed=2	75	104	10	30	35	35	ok
+UNZIP	hanging hubs=15 cyc/hub=2 lens=[3] cycles=30 forced=36 seed=3	75	104	12	30	36	36	ok
+UNZIP	hanging hubs=15 cyc/hub=2 lens=[4] cycles=30 forced=34 seed=1	105	134	8	30	34	34	ok
+UNZIP	hanging hubs=15 cyc/hub=2 lens=[4] cycles=30 forced=35 seed=2	105	134	10	30	35	35	ok
+UNZIP	hanging hubs=15 cyc/hub=2 lens=[4] cycles=30 forced=36 seed=3	105	134	12	30	36	36	ok
+UNZIP	hanging hubs=15 cyc/hub=2 lens=[3, 4, 5] cycles=30 forced=35 seed=1	100	129	10	30	35	35	ok
+UNZIP	hanging hubs=15 cyc/hub=2 lens=[3, 4, 5] cycles=30 forced=34 seed=2	111	140	8	30	34	34	ok
+UNZIP	hanging hubs=15 cyc/hub=2 lens=[3, 4, 5] cycles=30 forced=33 seed=3	115	144	6	30	33	33	ok
+UNZIP	hanging hubs=15 cyc/hub=2 lens=[3, 6] cycles=30 forced=36 seed=1	114	143	12	30	36	36	ok
+UNZIP	hanging hubs=15 cyc/hub=2 lens=[3, 6] cycles=30 forced=36 seed=2	120	149	12	30	36	36	ok
+UNZIP	hanging hubs=15 cyc/hub=2 lens=[3, 6] cycles=30 forced=36 seed=3	126	155	12	30	36	36	ok
+UNZIP	hanging hubs=15 cyc/hub=3 lens=[3] cycles=45 forced=50 seed=1	105	149	10	45	50	50	ok
+UNZIP	hanging hubs=15 cyc/hub=3 lens=[3] cycles=45 forced=49 seed=2	105	149	8	45	49	49	ok
+UNZIP	hanging hubs=15 cyc/hub=3 lens=[3] cycles=45 forced=50 seed=3	105	149	10	45	50	50	ok
+UNZIP	hanging hubs=20 cyc/hub=1 lens=[3] cycles=20 forced=27 seed=1	60	79	14	20	27	27	ok
+UNZIP	hanging hubs=20 cyc/hub=1 lens=[3] cycles=20 forced=26 seed=2	60	79	12	20	26	26	ok
+UNZIP	hanging hubs=20 cyc/hub=1 lens=[3] cycles=20 forced=26 seed=3	60	79	12	20	26	26	ok
+UNZIP	hanging hubs=20 cyc/hub=1 lens=[4] cycles=20 forced=26 seed=1	80	99	12	20	26	26	ok
+UNZIP	hanging hubs=20 cyc/hub=1 lens=[4] cycles=20 forced=25 seed=2	80	99	10	20	25	25	ok
+UNZIP	hanging hubs=20 cyc/hub=1 lens=[4] cycles=20 forced=27 seed=3	80	99	14	20	27	27	ok
+UNZIP	hanging hubs=20 cyc/hub=1 lens=[3, 4, 5] cycles=20 forced=27 seed=1	80	99	14	20	27	27	ok
+UNZIP	hanging hubs=20 cyc/hub=1 lens=[3, 4, 5] cycles=20 forced=28 seed=2	83	102	16	20	28	28	ok
+UNZIP	hanging hubs=20 cyc/hub=1 lens=[3, 4, 5] cycles=20 forced=28 seed=3	78	97	16	20	28	28	ok
+UNZIP	hanging hubs=20 cyc/hub=1 lens=[3, 6] cycles=20 forced=25 seed=1	81	100	10	20	25	25	ok
+UNZIP	hanging hubs=20 cyc/hub=1 lens=[3, 6] cycles=20 forced=26 seed=2	75	94	12	20	26	26	ok
+UNZIP	hanging hubs=20 cyc/hub=1 lens=[3, 6] cycles=20 forced=26 seed=3	90	109	12	20	26	26	ok
+UNZIP	hanging hubs=20 cyc/hub=2 lens=[3] cycles=40 forced=45 seed=1	100	139	10	40	45	45	ok
+UNZIP	hanging hubs=20 cyc/hub=2 lens=[3] cycles=40 forced=45 seed=2	100	139	10	40	45	45	ok
+UNZIP	hanging hubs=20 cyc/hub=2 lens=[3] cycles=40 forced=47 seed=3	100	139	14	40	47	47	ok
+UNZIP	hanging hubs=30 cyc/hub=1 lens=[3] cycles=30 forced=41 seed=1	90	119	22	30	41	41	ok
+UNZIP	hanging hubs=30 cyc/hub=1 lens=[3] cycles=30 forced=42 seed=2	90	119	24	30	42	42	ok
+UNZIP	hanging hubs=30 cyc/hub=1 lens=[3] cycles=30 forced=41 seed=3	90	119	22	30	41	41	ok
+UNZIP	hanging hubs=30 cyc/hub=1 lens=[4] cycles=30 forced=40 seed=1	120	149	20	30	40	40	ok
+UNZIP	hanging hubs=30 cyc/hub=1 lens=[4] cycles=30 forced=40 seed=2	120	149	20	30	40	40	ok
+UNZIP	hanging hubs=30 cyc/hub=1 lens=[4] cycles=30 forced=40 seed=3	120	149	20	30	40	40	ok
+UNZIP	hanging hubs=30 cyc/hub=1 lens=[3, 4, 5] cycles=30 forced=39 seed=1	117	146	18	30	39	39	ok
+UNZIP	hanging hubs=30 cyc/hub=1 lens=[3, 4, 5] cycles=30 forced=40 seed=2	125	154	20	30	40	40	ok
+UNZIP	hanging hubs=30 cyc/hub=1 lens=[3, 4, 5] cycles=30 forced=40 seed=3	115	144	20	30	40	40	ok

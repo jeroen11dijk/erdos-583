@@ -1,0 +1,17 @@
+FALLBACK	O~~~~~~~~~~~~~~~~~w^~	116	392
+FALLBACK	O~~~~~~~~~~~~~~~n~w~~	116	533
+FALLBACK	O~~~~~~~~~~~~~~~n~{^~	116	171
+FALLBACK	O~~~~~~~~~~~~~~~n~x~}	116	592
+FALLBACK	O~~~~~~~~~~~~~~~f~x~~	116	573
+FALLBACK	O~~~~~~~~~~~~~~~f~}^~	116	141
+FALLBACK	O~~~~~~~~~~~~~^~v~x~~	116	206
+FALLBACK	O~~~~~~~~~~~~~^~v~y~~	116	201
+FALLBACK	O~~~~~~~~~~~~~^~v~}^~	116	707
+FALLBACK	O~~~~~~~~~~~~~^~v~z~|	116	523
+FALLBACK	O~~~~~~~~~~~^~n~z~~^~	116	216
+HIST	m=116	odd=8	lb=8	1
+HIST	m=116	odd=10	lb=8	2
+HIST	m=116	odd=12	lb=8	4
+HIST	m=116	odd=14	lb=8	3
+HIST	m=116	odd=16	lb=8	1
+SUMMARY	graphs=11	ok=11	semi=0	fail=0	nodes=4255	maxnodes=707	maxg6=O~~~~~~~~~~~~~^~v~}^~	greedy=0	beats=0	undecided=0

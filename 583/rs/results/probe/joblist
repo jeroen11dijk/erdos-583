@@ -1,0 +1,528 @@
+nearclique 1 10 random|--cap 300000000
+nearclique 2 10 random|--cap 300000000
+nearclique 3 10 random|--cap 300000000
+nearclique 1 10 star|--cap 300000000
+nearclique 2 10 star|--cap 300000000
+nearclique 3 10 star|--cap 300000000
+nearclique 1 10 triangle|--cap 300000000
+nearclique 2 10 triangle|--cap 300000000
+nearclique 3 10 triangle|--cap 300000000
+nearclique 1 12 random|--cap 300000000
+nearclique 2 12 random|--cap 300000000
+nearclique 3 12 random|--cap 300000000
+nearclique 1 12 star|--cap 300000000
+nearclique 2 12 star|--cap 300000000
+nearclique 3 12 star|--cap 300000000
+nearclique 1 12 triangle|--cap 300000000
+nearclique 2 12 triangle|--cap 300000000
+nearclique 3 12 triangle|--cap 300000000
+nearclique 1 14 random|--cap 300000000
+nearclique 2 14 random|--cap 300000000
+nearclique 3 14 random|--cap 300000000
+nearclique 1 14 star|--cap 300000000
+nearclique 2 14 star|--cap 300000000
+nearclique 3 14 star|--cap 300000000
+nearclique 1 14 triangle|--cap 300000000
+nearclique 2 14 triangle|--cap 300000000
+nearclique 3 14 triangle|--cap 300000000
+nearclique 1 16 random|--cap 300000000
+nearclique 2 16 random|--cap 300000000
+nearclique 3 16 random|--cap 300000000
+nearclique 1 16 star|--cap 300000000
+nearclique 2 16 star|--cap 300000000
+nearclique 3 16 star|--cap 300000000
+nearclique 1 16 triangle|--cap 300000000
+nearclique 2 16 triangle|--cap 300000000
+nearclique 3 16 triangle|--cap 300000000
+nearclique 1 18 random|--cap 300000000
+nearclique 2 18 random|--cap 300000000
+nearclique 3 18 random|--cap 300000000
+nearclique 1 18 star|--cap 300000000
+nearclique 2 18 star|--cap 300000000
+nearclique 3 18 star|--cap 300000000
+nearclique 1 18 triangle|--cap 300000000
+nearclique 2 18 triangle|--cap 300000000
+nearclique 3 18 triangle|--cap 300000000
+nearclique 1 20 random|--cap 300000000
+nearclique 2 20 random|--cap 300000000
+nearclique 3 20 random|--cap 300000000
+nearclique 1 20 star|--cap 300000000
+nearclique 2 20 star|--cap 300000000
+nearclique 3 20 star|--cap 300000000
+nearclique 1 20 triangle|--cap 300000000
+nearclique 2 20 triangle|--cap 300000000
+nearclique 3 20 triangle|--cap 300000000
+nearclique 1 22 random|--cap 300000000
+nearclique 2 22 random|--cap 300000000
+nearclique 3 22 random|--cap 300000000
+nearclique 1 22 star|--cap 300000000
+nearclique 2 22 star|--cap 300000000
+nearclique 3 22 star|--cap 300000000
+nearclique 1 22 triangle|--cap 300000000
+nearclique 2 22 triangle|--cap 300000000
+nearclique 3 22 triangle|--cap 300000000
+nearclique 1 24 random|--cap 300000000
+nearclique 2 24 random|--cap 300000000
+nearclique 3 24 random|--cap 300000000
+nearclique 1 24 star|--cap 300000000
+nearclique 2 24 star|--cap 300000000
+nearclique 3 24 star|--cap 300000000
+nearclique 1 24 triangle|--cap 300000000
+nearclique 2 24 triangle|--cap 300000000
+nearclique 3 24 triangle|--cap 300000000
+nearclique 1 26 random|--cap 300000000
+nearclique 2 26 random|--cap 300000000
+nearclique 3 26 random|--cap 300000000
+nearclique 1 26 star|--cap 300000000
+nearclique 2 26 star|--cap 300000000
+nearclique 3 26 star|--cap 300000000
+nearclique 1 26 triangle|--cap 300000000
+nearclique 2 26 triangle|--cap 300000000
+nearclique 3 26 triangle|--cap 300000000
+nearclique 1 28 random|--cap 300000000
+nearclique 2 28 random|--cap 300000000
+nearclique 3 28 random|--cap 300000000
+nearclique 1 28 star|--cap 300000000
+nearclique 2 28 star|--cap 300000000
+nearclique 3 28 star|--cap 300000000
+nearclique 1 28 triangle|--cap 300000000
+nearclique 2 28 triangle|--cap 300000000
+nearclique 3 28 triangle|--cap 300000000
+nearclique 1 30 random|--cap 300000000
+nearclique 2 30 random|--cap 300000000
+nearclique 3 30 random|--cap 300000000
+nearclique 1 30 star|--cap 300000000
+nearclique 2 30 star|--cap 300000000
+nearclique 3 30 star|--cap 300000000
+nearclique 1 30 triangle|--cap 300000000
+nearclique 2 30 triangle|--cap 300000000
+nearclique 3 30 triangle|--cap 300000000
+nearclique 1 32 random|--cap 300000000
+nearclique 2 32 random|--cap 300000000
+nearclique 3 32 random|--cap 300000000
+nearclique 1 32 star|--cap 300000000
+nearclique 2 32 star|--cap 300000000
+nearclique 3 32 star|--cap 300000000
+nearclique 1 32 triangle|--cap 300000000
+nearclique 2 32 triangle|--cap 300000000
+nearclique 3 32 triangle|--cap 300000000
+nearclique 1 34 random|--cap 300000000
+nearclique 2 34 random|--cap 300000000
+nearclique 3 34 random|--cap 300000000
+nearclique 1 34 star|--cap 300000000
+nearclique 2 34 star|--cap 300000000
+nearclique 3 34 star|--cap 300000000
+nearclique 1 34 triangle|--cap 300000000
+nearclique 2 34 triangle|--cap 300000000
+nearclique 3 34 triangle|--cap 300000000
+nearclique 1 36 random|--cap 300000000
+nearclique 2 36 random|--cap 300000000
+nearclique 3 36 random|--cap 300000000
+nearclique 1 36 star|--cap 300000000
+nearclique 2 36 star|--cap 300000000
+nearclique 3 36 star|--cap 300000000
+nearclique 1 36 triangle|--cap 300000000
+nearclique 2 36 triangle|--cap 300000000
+nearclique 3 36 triangle|--cap 300000000
+nearclique 1 38 random|--cap 300000000
+nearclique 2 38 random|--cap 300000000
+nearclique 3 38 random|--cap 300000000
+nearclique 1 38 star|--cap 300000000
+nearclique 2 38 star|--cap 300000000
+nearclique 3 38 star|--cap 300000000
+nearclique 1 38 triangle|--cap 300000000
+nearclique 2 38 triangle|--cap 300000000
+nearclique 3 38 triangle|--cap 300000000
+nearclique 1 40 random|--cap 300000000
+nearclique 2 40 random|--cap 300000000
+nearclique 3 40 random|--cap 300000000
+nearclique 1 40 star|--cap 300000000
+nearclique 2 40 star|--cap 300000000
+nearclique 3 40 star|--cap 300000000
+nearclique 1 40 triangle|--cap 300000000
+nearclique 2 40 triangle|--cap 300000000
+nearclique 3 40 triangle|--cap 300000000
+hanging 1 5 1 3|--cap 20000000
+hanging 2 5 1 3|--cap 20000000
+hanging 3 5 1 3|--cap 20000000
+hanging 1 5 1 4|--cap 20000000
+hanging 2 5 1 4|--cap 20000000
+hanging 3 5 1 4|--cap 20000000
+hanging 1 5 1 3,4,5|--cap 20000000
+hanging 2 5 1 3,4,5|--cap 20000000
+hanging 3 5 1 3,4,5|--cap 20000000
+hanging 1 5 1 3,6|--cap 20000000
+hanging 2 5 1 3,6|--cap 20000000
+hanging 3 5 1 3,6|--cap 20000000
+hanging 1 5 2 3|--cap 20000000
+hanging 2 5 2 3|--cap 20000000
+hanging 3 5 2 3|--cap 20000000
+hanging 1 5 2 4|--cap 20000000
+hanging 2 5 2 4|--cap 20000000
+hanging 3 5 2 4|--cap 20000000
+hanging 1 5 2 3,4,5|--cap 20000000
+hanging 2 5 2 3,4,5|--cap 20000000
+hanging 3 5 2 3,4,5|--cap 20000000
+hanging 1 5 2 3,6|--cap 20000000
+hanging 2 5 2 3,6|--cap 20000000
+hanging 3 5 2 3,6|--cap 20000000
+hanging 1 5 3 3|--cap 20000000
+hanging 2 5 3 3|--cap 20000000
+hanging 3 5 3 3|--cap 20000000
+hanging 1 5 3 4|--cap 20000000
+hanging 2 5 3 4|--cap 20000000
+hanging 3 5 3 4|--cap 20000000
+hanging 1 5 3 3,4,5|--cap 20000000
+hanging 2 5 3 3,4,5|--cap 20000000
+hanging 3 5 3 3,4,5|--cap 20000000
+hanging 1 5 3 3,6|--cap 20000000
+hanging 2 5 3 3,6|--cap 20000000
+hanging 3 5 3 3,6|--cap 20000000
+hanging 1 5 4 3|--cap 20000000
+hanging 2 5 4 3|--cap 20000000
+hanging 3 5 4 3|--cap 20000000
+hanging 1 5 4 4|--cap 20000000
+hanging 2 5 4 4|--cap 20000000
+hanging 3 5 4 4|--cap 20000000
+hanging 1 5 4 3,4,5|--cap 20000000
+hanging 2 5 4 3,4,5|--cap 20000000
+hanging 3 5 4 3,4,5|--cap 20000000
+hanging 1 5 4 3,6|--cap 20000000
+hanging 2 5 4 3,6|--cap 20000000
+hanging 3 5 4 3,6|--cap 20000000
+hanging 1 10 1 3|--cap 20000000
+hanging 2 10 1 3|--cap 20000000
+hanging 3 10 1 3|--cap 20000000
+hanging 1 10 1 4|--cap 20000000
+hanging 2 10 1 4|--cap 20000000
+hanging 3 10 1 4|--cap 20000000
+hanging 1 10 1 3,4,5|--cap 20000000
+hanging 2 10 1 3,4,5|--cap 20000000
+hanging 3 10 1 3,4,5|--cap 20000000
+hanging 1 10 1 3,6|--cap 20000000
+hanging 2 10 1 3,6|--cap 20000000
+hanging 3 10 1 3,6|--cap 20000000
+hanging 1 10 2 3|--cap 20000000
+hanging 2 10 2 3|--cap 20000000
+hanging 3 10 2 3|--cap 20000000
+hanging 1 10 2 4|--cap 20000000
+hanging 2 10 2 4|--cap 20000000
+hanging 3 10 2 4|--cap 20000000
+hanging 1 10 2 3,4,5|--cap 20000000
+hanging 2 10 2 3,4,5|--cap 20000000
+hanging 3 10 2 3,4,5|--cap 20000000
+hanging 1 10 2 3,6|--cap 20000000
+hanging 2 10 2 3,6|--cap 20000000
+hanging 3 10 2 3,6|--cap 20000000
+hanging 1 10 3 3|--cap 20000000
+hanging 2 10 3 3|--cap 20000000
+hanging 3 10 3 3|--cap 20000000
+hanging 1 10 3 4|--cap 20000000
+hanging 2 10 3 4|--cap 20000000
+hanging 3 10 3 4|--cap 20000000
+hanging 1 10 3 3,4,5|--cap 20000000
+hanging 2 10 3 3,4,5|--cap 20000000
+hanging 3 10 3 3,4,5|--cap 20000000
+hanging 1 10 3 3,6|--cap 20000000
+hanging 2 10 3 3,6|--cap 20000000
+hanging 3 10 3 3,6|--cap 20000000
+hanging 1 10 4 3|--cap 20000000
+hanging 2 10 4 3|--cap 20000000
+hanging 3 10 4 3|--cap 20000000
+hanging 1 10 4 4|--cap 20000000
+hanging 2 10 4 4|--cap 20000000
+hanging 3 10 4 4|--cap 20000000
+hanging 1 10 4 3,4,5|--cap 20000000
+hanging 2 10 4 3,4,5|--cap 20000000
+hanging 3 10 4 3,4,5|--cap 20000000
+hanging 1 10 4 3,6|--cap 20000000
+hanging 2 10 4 3,6|--cap 20000000
+hanging 3 10 4 3,6|--cap 20000000
+hanging 1 15 1 3|--cap 20000000
+hanging 2 15 1 3|--cap 20000000
+hanging 3 15 1 3|--cap 20000000
+hanging 1 15 1 4|--cap 20000000
+hanging 2 15 1 4|--cap 20000000
+hanging 3 15 1 4|--cap 20000000
+hanging 1 15 1 3,4,5|--cap 20000000
+hanging 2 15 1 3,4,5|--cap 20000000
+hanging 3 15 1 3,4,5|--cap 20000000
+hanging 1 15 1 3,6|--cap 20000000
+hanging 2 15 1 3,6|--cap 20000000
+hanging 3 15 1 3,6|--cap 20000000
+hanging 1 15 2 3|--cap 20000000
+hanging 2 15 2 3|--cap 20000000
+hanging 3 15 2 3|--cap 20000000
+hanging 1 15 2 4|--cap 20000000
+hanging 2 15 2 4|--cap 20000000
+hanging 3 15 2 4|--cap 20000000
+hanging 1 15 2 3,4,5|--cap 20000000
+hanging 2 15 2 3,4,5|--cap 20000000
+hanging 3 15 2 3,4,5|--cap 20000000
+hanging 1 15 2 3,6|--cap 20000000
+hanging 2 15 2 3,6|--cap 20000000
+hanging 3 15 2 3,6|--cap 20000000
+hanging 1 15 3 3|--cap 20000000
+hanging 2 15 3 3|--cap 20000000
+hanging 3 15 3 3|--cap 20000000
+hanging 1 15 3 4|--cap 20000000
+hanging 2 15 3 4|--cap 20000000
+hanging 3 15 3 4|--cap 20000000
+hanging 1 15 3 3,4,5|--cap 20000000
+hanging 2 15 3 3,4,5|--cap 20000000
+hanging 3 15 3 3,4,5|--cap 20000000
+hanging 1 15 3 3,6|--cap 20000000
+hanging 2 15 3 3,6|--cap 20000000
+hanging 3 15 3 3,6|--cap 20000000
+hanging 1 15 4 3|--cap 20000000
+hanging 2 15 4 3|--cap 20000000
+hanging 3 15 4 3|--cap 20000000
+hanging 1 15 4 4|--cap 20000000
+hanging 2 15 4 4|--cap 20000000
+hanging 3 15 4 4|--cap 20000000
+hanging 1 15 4 3,4,5|--cap 20000000
+hanging 2 15 4 3,4,5|--cap 20000000
+hanging 3 15 4 3,4,5|--cap 20000000
+hanging 1 15 4 3,6|--cap 20000000
+hanging 2 15 4 3,6|--cap 20000000
+hanging 3 15 4 3,6|--cap 20000000
+hanging 1 20 1 3|--cap 20000000
+hanging 2 20 1 3|--cap 20000000
+hanging 3 20 1 3|--cap 20000000
+hanging 1 20 1 4|--cap 20000000
+hanging 2 20 1 4|--cap 20000000
+hanging 3 20 1 4|--cap 20000000
+hanging 1 20 1 3,4,5|--cap 20000000
+hanging 2 20 1 3,4,5|--cap 20000000
+hanging 3 20 1 3,4,5|--cap 20000000
+hanging 1 20 1 3,6|--cap 20000000
+hanging 2 20 1 3,6|--cap 20000000
+hanging 3 20 1 3,6|--cap 20000000
+hanging 1 20 2 3|--cap 20000000
+hanging 2 20 2 3|--cap 20000000
+hanging 3 20 2 3|--cap 20000000
+hanging 1 20 2 4|--cap 20000000
+hanging 2 20 2 4|--cap 20000000
+hanging 3 20 2 4|--cap 20000000
+hanging 1 20 2 3,4,5|--cap 20000000
+hanging 2 20 2 3,4,5|--cap 20000000
+hanging 3 20 2 3,4,5|--cap 20000000
+hanging 1 20 2 3,6|--cap 20000000
+hanging 2 20 2 3,6|--cap 20000000
+hanging 3 20 2 3,6|--cap 20000000
+hanging 1 20 3 3|--cap 20000000
+hanging 2 20 3 3|--cap 20000000
+hanging 3 20 3 3|--cap 20000000
+hanging 1 20 3 4|--cap 20000000
+hanging 2 20 3 4|--cap 20000000
+hanging 3 20 3 4|--cap 20000000
+hanging 1 20 3 3,4,5|--cap 20000000
+hanging 2 20 3 3,4,5|--cap 20000000
+hanging 3 20 3 3,4,5|--cap 20000000
+hanging 1 20 3 3,6|--cap 20000000
+hanging 2 20 3 3,6|--cap 20000000
+hanging 3 20 3 3,6|--cap 20000000
+hanging 1 20 4 3|--cap 20000000
+hanging 2 20 4 3|--cap 20000000
+hanging 3 20 4 3|--cap 20000000
+hanging 1 20 4 4|--cap 20000000
+hanging 2 20 4 4|--cap 20000000
+hanging 3 20 4 4|--cap 20000000
+hanging 1 20 4 3,4,5|--cap 20000000
+hanging 2 20 4 3,4,5|--cap 20000000
+hanging 3 20 4 3,4,5|--cap 20000000
+hanging 1 20 4 3,6|--cap 20000000
+hanging 2 20 4 3,6|--cap 20000000
+hanging 3 20 4 3,6|--cap 20000000
+hanging 1 30 1 3|--cap 20000000
+hanging 2 30 1 3|--cap 20000000
+hanging 3 30 1 3|--cap 20000000
+hanging 1 30 1 4|--cap 20000000
+hanging 2 30 1 4|--cap 20000000
+hanging 3 30 1 4|--cap 20000000
+hanging 1 30 1 3,4,5|--cap 20000000
+hanging 2 30 1 3,4,5|--cap 20000000
+hanging 3 30 1 3,4,5|--cap 20000000
+hanging 1 30 1 3,6|--cap 20000000
+hanging 2 30 1 3,6|--cap 20000000
+hanging 3 30 1 3,6|--cap 20000000
+hanging 1 30 2 3|--cap 20000000
+hanging 2 30 2 3|--cap 20000000
+hanging 3 30 2 3|--cap 20000000
+hanging 1 30 2 4|--cap 20000000
+hanging 2 30 2 4|--cap 20000000
+hanging 3 30 2 4|--cap 20000000
+hanging 1 30 2 3,4,5|--cap 20000000
+hanging 2 30 2 3,4,5|--cap 20000000
+hanging 3 30 2 3,4,5|--cap 20000000
+hanging 1 30 2 3,6|--cap 20000000
+hanging 2 30 2 3,6|--cap 20000000
+hanging 3 30 2 3,6|--cap 20000000
+hanging 1 30 3 3|--cap 20000000
+hanging 2 30 3 3|--cap 20000000
+hanging 3 30 3 3|--cap 20000000
+hanging 1 30 3 4|--cap 20000000
+hanging 2 30 3 4|--cap 20000000
+hanging 3 30 3 4|--cap 20000000
+hanging 1 30 3 3,4,5|--cap 20000000
+hanging 2 30 3 3,4,5|--cap 20000000
+hanging 3 30 3 3,4,5|--cap 20000000
+hanging 1 30 3 3,6|--cap 20000000
+hanging 2 30 3 3,6|--cap 20000000
+hanging 3 30 3 3,6|--cap 20000000
+hanging 1 30 4 3|--cap 20000000
+hanging 2 30 4 3|--cap 20000000
+hanging 3 30 4 3|--cap 20000000
+hanging 1 30 4 4|--cap 20000000
+hanging 2 30 4 4|--cap 20000000
+hanging 3 30 4 4|--cap 20000000
+hanging 1 30 4 3,4,5|--cap 20000000
+hanging 2 30 4 3,4,5|--cap 20000000
+hanging 3 30 4 3,4,5|--cap 20000000
+hanging 1 30 4 3,6|--cap 20000000
+hanging 2 30 4 3,6|--cap 20000000
+hanging 3 30 4 3,6|--cap 20000000
+tri 1 30 6|--cap 20000000
+tri 2 30 6|--cap 20000000
+tri 3 30 6|--cap 20000000
+tri 1 30 10|--cap 20000000
+tri 2 30 10|--cap 20000000
+tri 3 30 10|--cap 20000000
+tri 1 30 14|--cap 20000000
+tri 2 30 14|--cap 20000000
+tri 3 30 14|--cap 20000000
+tri 1 30 20|--cap 20000000
+tri 2 30 20|--cap 20000000
+tri 3 30 20|--cap 20000000
+tri 1 45 6|--cap 20000000
+tri 2 45 6|--cap 20000000
+tri 3 45 6|--cap 20000000
+tri 1 45 10|--cap 20000000
+tri 2 45 10|--cap 20000000
+tri 3 45 10|--cap 20000000
+tri 1 45 14|--cap 20000000
+tri 2 45 14|--cap 20000000
+tri 3 45 14|--cap 20000000
+tri 1 45 20|--cap 20000000
+tri 2 45 20|--cap 20000000
+tri 3 45 20|--cap 20000000
+tri 1 60 6|--cap 20000000
+tri 2 60 6|--cap 20000000
+tri 3 60 6|--cap 20000000
+tri 1 60 10|--cap 20000000
+tri 2 60 10|--cap 20000000
+tri 3 60 10|--cap 20000000
+tri 1 60 14|--cap 20000000
+tri 2 60 14|--cap 20000000
+tri 3 60 14|--cap 20000000
+tri 1 60 20|--cap 20000000
+tri 2 60 20|--cap 20000000
+tri 3 60 20|--cap 20000000
+tri 1 80 6|--cap 20000000
+tri 2 80 6|--cap 20000000
+tri 3 80 6|--cap 20000000
+tri 1 80 10|--cap 20000000
+tri 2 80 10|--cap 20000000
+tri 3 80 10|--cap 20000000
+tri 1 80 14|--cap 20000000
+tri 2 80 14|--cap 20000000
+tri 3 80 14|--cap 20000000
+tri 1 80 20|--cap 20000000
+tri 2 80 20|--cap 20000000
+tri 3 80 20|--cap 20000000
+tri 1 100 6|--cap 20000000
+tri 2 100 6|--cap 20000000
+tri 3 100 6|--cap 20000000
+tri 1 100 10|--cap 20000000
+tri 2 100 10|--cap 20000000
+tri 3 100 10|--cap 20000000
+tri 1 100 14|--cap 20000000
+tri 2 100 14|--cap 20000000
+tri 3 100 14|--cap 20000000
+tri 1 100 20|--cap 20000000
+tri 2 100 20|--cap 20000000
+tri 3 100 20|--cap 20000000
+tri 1 120 6|--cap 20000000
+tri 2 120 6|--cap 20000000
+tri 3 120 6|--cap 20000000
+tri 1 120 10|--cap 20000000
+tri 2 120 10|--cap 20000000
+tri 3 120 10|--cap 20000000
+tri 1 120 14|--cap 20000000
+tri 2 120 14|--cap 20000000
+tri 3 120 14|--cap 20000000
+tri 1 120 20|--cap 20000000
+tri 2 120 20|--cap 20000000
+tri 3 120 20|--cap 20000000
+hamcyc 1 30 3|--cap 20000000
+hamcyc 2 30 3|--cap 20000000
+hamcyc 3 30 3|--cap 20000000
+hamcyc 1 30 4|--cap 20000000
+hamcyc 2 30 4|--cap 20000000
+hamcyc 3 30 4|--cap 20000000
+hamcyc 1 30 6|--cap 20000000
+hamcyc 2 30 6|--cap 20000000
+hamcyc 3 30 6|--cap 20000000
+hamcyc 1 30 8|--cap 20000000
+hamcyc 2 30 8|--cap 20000000
+hamcyc 3 30 8|--cap 20000000
+hamcyc 1 45 3|--cap 20000000
+hamcyc 2 45 3|--cap 20000000
+hamcyc 3 45 3|--cap 20000000
+hamcyc 1 45 4|--cap 20000000
+hamcyc 2 45 4|--cap 20000000
+hamcyc 3 45 4|--cap 20000000
+hamcyc 1 45 6|--cap 20000000
+hamcyc 2 45 6|--cap 20000000
+hamcyc 3 45 6|--cap 20000000
+hamcyc 1 45 8|--cap 20000000
+hamcyc 2 45 8|--cap 20000000
+hamcyc 3 45 8|--cap 20000000
+hamcyc 1 60 3|--cap 20000000
+hamcyc 2 60 3|--cap 20000000
+hamcyc 3 60 3|--cap 20000000
+hamcyc 1 60 4|--cap 20000000
+hamcyc 2 60 4|--cap 20000000
+hamcyc 3 60 4|--cap 20000000
+hamcyc 1 60 6|--cap 20000000
+hamcyc 2 60 6|--cap 20000000
+hamcyc 3 60 6|--cap 20000000
+hamcyc 1 60 8|--cap 20000000
+hamcyc 2 60 8|--cap 20000000
+hamcyc 3 60 8|--cap 20000000
+hamcyc 1 80 3|--cap 20000000
+hamcyc 2 80 3|--cap 20000000
+hamcyc 3 80 3|--cap 20000000
+hamcyc 1 80 4|--cap 20000000
+hamcyc 2 80 4|--cap 20000000
+hamcyc 3 80 4|--cap 20000000
+hamcyc 1 80 6|--cap 20000000
+hamcyc 2 80 6|--cap 20000000
+hamcyc 3 80 6|--cap 20000000
+hamcyc 1 80 8|--cap 20000000
+hamcyc 2 80 8|--cap 20000000
+hamcyc 3 80 8|--cap 20000000
+hamcyc 1 100 3|--cap 20000000
+hamcyc 2 100 3|--cap 20000000
+hamcyc 3 100 3|--cap 20000000
+hamcyc 1 100 4|--cap 20000000
+hamcyc 2 100 4|--cap 20000000
+hamcyc 3 100 4|--cap 20000000
+hamcyc 1 100 6|--cap 20000000
+hamcyc 2 100 6|--cap 20000000
+hamcyc 3 100 6|--cap 20000000
+hamcyc 1 100 8|--cap 20000000
+hamcyc 2 100 8|--cap 20000000
+hamcyc 3 100 8|--cap 20000000
+hamcyc 1 120 3|--cap 20000000
+hamcyc 2 120 3|--cap 20000000
+hamcyc 3 120 3|--cap 20000000
+hamcyc 1 120 4|--cap 20000000
+hamcyc 2 120 4|--cap 20000000
+hamcyc 3 120 4|--cap 20000000
+hamcyc 1 120 6|--cap 20000000
+hamcyc 2 120 6|--cap 20000000
+hamcyc 3 120 6|--cap 20000000
+hamcyc 1 120 8|--cap 20000000
+hamcyc 2 120 8|--cap 20000000
+hamcyc 3 120 8|--cap 20000000

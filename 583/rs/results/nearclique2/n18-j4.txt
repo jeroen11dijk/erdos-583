@@ -1,0 +1,17 @@
+FALLBACK	Q~~~~~~~~~~~~~~~~~~~~~~{N~w	149	1355
+FALLBACK	Q~~~~~~~~~~~~~~~~~~~~^~{^~w	149	586
+FALLBACK	Q~~~~~~~~~~~~~~~~~~~~^~}N~w	149	1521
+FALLBACK	Q~~~~~~~~~~~~~~~~~~~~^~{~~o	149	578
+FALLBACK	Q~~~~~~~~~~~~~~~~~~~~N~{~~w	149	573
+FALLBACK	Q~~~~~~~~~~~~~~~~~~~~N~~N~w	149	208
+FALLBACK	Q~~~~~~~~~~~~~~~~~z~~n~{~~w	149	588
+FALLBACK	Q~~~~~~~~~~~~~~~~~z~~n~|^~w	149	1400
+FALLBACK	Q~~~~~~~~~~~~~~~~~z~~n~~N~w	149	1739
+FALLBACK	Q~~~~~~~~~~~~~~~~~z~~n~|~~g	149	1378
+FALLBACK	Q~~~~~~~~~~~~~~~n~|~~v~~n~w	149	254
+HIST	m=149	odd=10	lb=9	1
+HIST	m=149	odd=12	lb=9	2
+HIST	m=149	odd=14	lb=9	4
+HIST	m=149	odd=16	lb=9	3
+HIST	m=149	odd=18	lb=9	1
+SUMMARY	graphs=11	ok=11	semi=0	fail=0	nodes=10180	maxnodes=1739	maxg6=Q~~~~~~~~~~~~~~~~~z~~n~~N~w	greedy=0	beats=0	undecided=0

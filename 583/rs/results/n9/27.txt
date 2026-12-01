@@ -1,0 +1,21 @@
+STAT	H?r~vru	23	4	0
+STAT	H?r~vrm	23	6	0
+STAT	H?r~vq}	23	4	0
+STAT	H?r~vrf	23	4	0
+STAT	H?r~vqv	23	3	0
+STAT	H?r~vrN	23	4	0
+STAT	H?r~vqn	23	4	0
+STAT	H?r~vo~	23	4	0
+STAT	H?r~vr}	24	16	0
+STAT	H?r~vrv	24	4	0
+STAT	H?r~vrn	24	4	0
+STAT	H?r~vq~	24	4	0
+STAT	H?r~vr~	25	4	0
+STAT	H?r~vz}	25	4	0
+STAT	H?r~vz|	25	5	0
+STAT	H?r~vzv	25	5	0
+STAT	H?r~vz~	26	5	0
+STAT	H?r~v~}	26	6	0
+STAT	H?r~v~~	27	6	0
+STAT	H?r~~~~	28	5	0
+SUMMARY	graphs=20	ok=20	semi=0	fail=0	nodes=101	maxnodes=16	maxg6=H?r~vr}

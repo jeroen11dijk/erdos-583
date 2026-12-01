@@ -1,0 +1,10 @@
+FALLBACK	Q~~~~~~~~~~~~~~~~~~~~~~{^~w	150	1191
+FALLBACK	Q~~~~~~~~~~~~~~~~~~~~^~{~~w	150	531
+FALLBACK	Q~~~~~~~~~~~~~~~~~~~~^~}^~w	150	1626
+FALLBACK	Q~~~~~~~~~~~~~~~~~~~~^~|~~o	150	733
+FALLBACK	Q~~~~~~~~~~~~~~~~~z~~n~~^~w	150	1581
+HIST	m=150	odd=12	lb=9	1
+HIST	m=150	odd=14	lb=9	2
+HIST	m=150	odd=16	lb=9	1
+HIST	m=150	odd=18	lb=9	1
+SUMMARY	graphs=5	ok=5	semi=0	fail=0	nodes=5662	maxnodes=1626	maxg6=Q~~~~~~~~~~~~~~~~~~~~^~}^~w	greedy=0	beats=0	undecided=0

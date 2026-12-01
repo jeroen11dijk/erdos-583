@@ -1,0 +1,6 @@
+FALLBACK	K~~~~~~~~~b~	63	6
+HIST	m=63	odd=6	lb=6	1
+HIST	m=63	odd=8	lb=6	2
+HIST	m=63	odd=10	lb=6	1
+HIST	m=63	odd=12	lb=6	1
+SUMMARY	graphs=5	ok=5	semi=0	fail=0	nodes=6	maxnodes=6	maxg6=K~~~~~~~~~b~	greedy=4	beats=0	undecided=0

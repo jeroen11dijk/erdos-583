@@ -1,0 +1,363 @@
+FALLBACK	N~~~~~~~~~~~~~~~_Nw	98	986
+STAT	N~~~~~~~~~~~~~~~_Nw	98	986	2
+FALLBACK	N~~~~~~~~~~~~~^~_^w	98	1117
+STAT	N~~~~~~~~~~~~~^~_^w	98	1117	2
+FALLBACK	N~~~~~~~~~~~~~^~oNw	98	1326
+STAT	N~~~~~~~~~~~~~^~oNw	98	1326	2
+FALLBACK	N~~~~~~~~~~~~~^~_~o	98	7498
+STAT	N~~~~~~~~~~~~~^~_~o	98	7498	4
+FALLBACK	N~~~~~~~~~~~~~N~_~w	98	2484
+STAT	N~~~~~~~~~~~~~N~_~w	98	2484	3
+FALLBACK	N~~~~~~~~~~~~~N~g^w	98	4292
+STAT	N~~~~~~~~~~~~~N~g^w	98	4292	4
+FALLBACK	N~~~~~~~~~~~~~N~wNw	98	1381
+STAT	N~~~~~~~~~~~~~N~wNw	98	1381	2
+FALLBACK	N~~~~~~~~~~~~~N~`~o	98	1165
+STAT	N~~~~~~~~~~~~~N~`~o	98	1165	2
+FALLBACK	N~~~~~~~~~~~~~N~g~o	98	532
+STAT	N~~~~~~~~~~~~~N~g~o	98	532	1
+FALLBACK	N~~~~~~~~~~~~~N~w^o	98	1035
+STAT	N~~~~~~~~~~~~~N~w^o	98	1035	2
+FALLBACK	N~~~~~~~~~~~~~F~`~w	98	1088
+STAT	N~~~~~~~~~~~~~F~`~w	98	1088	2
+FALLBACK	N~~~~~~~~~~~~~F~c~w	98	4492
+STAT	N~~~~~~~~~~~~~F~c~w	98	4492	4
+FALLBACK	N~~~~~~~~~~~~~F~k^w	98	603
+STAT	N~~~~~~~~~~~~~F~k^w	98	603	1
+FALLBACK	N~~~~~~~~~~~~~F~{Nw	98	16715
+STAT	N~~~~~~~~~~~~~F~{Nw	98	16715	6
+FALLBACK	N~~~~~~~~~~~~~F~b~o	98	16295
+STAT	N~~~~~~~~~~~~~F~b~o	98	16295	6
+FALLBACK	N~~~~~~~~~~~~~F~d~o	98	2010
+STAT	N~~~~~~~~~~~~~F~d~o	98	2010	3
+FALLBACK	N~~~~~~~~~~~~~F~k~o	98	2591
+STAT	N~~~~~~~~~~~~~F~k~o	98	2591	3
+FALLBACK	N~~~~~~~~~~~~~F~{^o	98	511
+STAT	N~~~~~~~~~~~~~F~{^o	98	511	1
+FALLBACK	N~~~~~~~~~~~^~n~_~w	98	1437
+STAT	N~~~~~~~~~~~^~n~_~w	98	1437	2
+FALLBACK	N~~~~~~~~~~~^~n~g^w	98	595
+STAT	N~~~~~~~~~~~^~n~g^w	98	595	1
+FALLBACK	N~~~~~~~~~~~^~n~wNw	98	480
+STAT	N~~~~~~~~~~~^~n~wNw	98	480	1
+FALLBACK	N~~~~~~~~~~~^~n~`~g	98	1250
+STAT	N~~~~~~~~~~~^~n~`~g	98	1250	2
+FALLBACK	N~~~~~~~~~~~^~n~g~g	98	1444
+STAT	N~~~~~~~~~~~^~n~g~g	98	1444	2
+FALLBACK	N~~~~~~~~~~~^~n~b~_	98	3182
+STAT	N~~~~~~~~~~~^~n~b~_	98	3182	3
+FALLBACK	N~~~~~~~~~~~^~N~`~w	98	6684
+STAT	N~~~~~~~~~~~^~N~`~w	98	6684	4
+FALLBACK	N~~~~~~~~~~~^~N~g~w	98	5455
+STAT	N~~~~~~~~~~~^~N~g~w	98	5455	4
+FALLBACK	N~~~~~~~~~~~^~N~o~w	98	2180
+STAT	N~~~~~~~~~~~^~N~o~w	98	2180	3
+FALLBACK	N~~~~~~~~~~~^~N~w^w	98	2984
+STAT	N~~~~~~~~~~~^~N~w^w	98	2984	3
+FALLBACK	N~~~~~~~~~~~^~N~b~g	98	2345
+STAT	N~~~~~~~~~~~^~N~b~g	98	2345	3
+FALLBACK	N~~~~~~~~~~~^~N~h~g	98	2809
+STAT	N~~~~~~~~~~~^~N~h~g	98	2809	3
+FALLBACK	N~~~~~~~~~~~^~N~p~g	98	2121
+STAT	N~~~~~~~~~~~^~N~p~g	98	2121	3
+FALLBACK	N~~~~~~~~~~~^~N~b~o	98	701
+STAT	N~~~~~~~~~~~^~N~b~o	98	701	1
+FALLBACK	N~~~~~~~~~~~^~N~h~o	98	998
+STAT	N~~~~~~~~~~~^~N~h~o	98	998	2
+FALLBACK	N~~~~~~~~~~~^~N~f~_	98	2329
+STAT	N~~~~~~~~~~~^~N~f~_	98	2329	3
+FALLBACK	N~~~~~~~~~~~^~f~`~w	98	11487
+STAT	N~~~~~~~~~~~^~f~`~w	98	11487	5
+FALLBACK	N~~~~~~~~~~~^~f~c~w	98	2035
+STAT	N~~~~~~~~~~~^~f~c~w	98	2035	3
+FALLBACK	N~~~~~~~~~~~^~f~o~w	98	4088
+STAT	N~~~~~~~~~~~^~f~o~w	98	4088	4
+FALLBACK	N~~~~~~~~~~~^~f~k^w	98	2344
+STAT	N~~~~~~~~~~~^~f~k^w	98	2344	3
+FALLBACK	N~~~~~~~~~~~^~f~s^w	98	1370
+STAT	N~~~~~~~~~~~^~f~s^w	98	1370	2
+FALLBACK	N~~~~~~~~~~~^~f~{Nw	98	1096
+STAT	N~~~~~~~~~~~^~f~{Nw	98	1096	2
+FALLBACK	N~~~~~~~~~~~^~f~b~g	98	233
+STAT	N~~~~~~~~~~~^~f~b~g	98	233	0
+FALLBACK	N~~~~~~~~~~~^~f~d~g	98	1346
+STAT	N~~~~~~~~~~~^~f~d~g	98	1346	2
+FALLBACK	N~~~~~~~~~~~^~f~k~g	98	903
+STAT	N~~~~~~~~~~~^~f~k~g	98	903	2
+FALLBACK	N~~~~~~~~~~~^~f~b~o	98	4136
+STAT	N~~~~~~~~~~~^~f~b~o	98	4136	4
+FALLBACK	N~~~~~~~~~~~^~f~d~o	98	1331
+STAT	N~~~~~~~~~~~^~f~d~o	98	1331	2
+FALLBACK	N~~~~~~~~~~~^~f~p~o	98	1519
+STAT	N~~~~~~~~~~~^~f~p~o	98	1519	2
+FALLBACK	N~~~~~~~~~~~^~f~k~o	98	133
+STAT	N~~~~~~~~~~~^~f~k~o	98	133	0
+FALLBACK	N~~~~~~~~~~~^~f~s~o	98	2442
+STAT	N~~~~~~~~~~~^~f~s~o	98	2442	3
+FALLBACK	N~~~~~~~~~~~^~f~{^o	98	1564
+STAT	N~~~~~~~~~~~^~f~{^o	98	1564	2
+FALLBACK	N~~~~~~~~~~~^~f~f~_	98	13455
+STAT	N~~~~~~~~~~~^~f~f~_	98	13455	5
+FALLBACK	N~~~~~~~~~~~^~f~l~_	98	496
+STAT	N~~~~~~~~~~~^~f~l~_	98	496	1
+FALLBACK	N~~~~~~~~~~~^~^~@~w	98	5398
+STAT	N~~~~~~~~~~~^~^~@~w	98	5398	4
+FALLBACK	N~~~~~~~~~~~^~^~O~w	98	3219
+STAT	N~~~~~~~~~~~^~^~O~w	98	3219	3
+FALLBACK	N~~~~~~~~~~~^~^~B~g	98	679
+STAT	N~~~~~~~~~~~^~^~B~g	98	679	1
+FALLBACK	N~~~~~~~~~~~^~^~F~_	98	1445
+STAT	N~~~~~~~~~~~^~^~F~_	98	1445	2
+FALLBACK	N~~~~~~~~~~~^~F~r~g	98	1666
+STAT	N~~~~~~~~~~~^~F~r~g	98	1666	2
+FALLBACK	N~~~~~~~~~~~^~F~t~g	98	474
+STAT	N~~~~~~~~~~~^~F~t~g	98	474	1
+FALLBACK	N~~~~~~~~~~~^~F~{~g	98	465
+STAT	N~~~~~~~~~~~^~F~{~g	98	465	1
+FALLBACK	N~~~~~~~~~~~^~b~b~w	98	508
+STAT	N~~~~~~~~~~~^~b~b~w	98	508	1
+FALLBACK	N~~~~~~~~~~~^~b~p~w	98	1245
+STAT	N~~~~~~~~~~~^~b~p~w	98	1245	2
+FALLBACK	N~~~~~~~~~~~^~b~e~w	98	1103
+STAT	N~~~~~~~~~~~^~b~e~w	98	1103	2
+FALLBACK	N~~~~~~~~~~~^~b~q~w	98	4115
+STAT	N~~~~~~~~~~~^~b~q~w	98	4115	4
+FALLBACK	N~~~~~~~~~~~^~b~m^w	98	681
+STAT	N~~~~~~~~~~~^~b~m^w	98	681	1
+FALLBACK	N~~~~~~~~~~~^~b~u^w	98	380
+STAT	N~~~~~~~~~~~^~b~u^w	98	380	1
+FALLBACK	N~~~~~~~~~~~^~b~}Nw	98	733
+STAT	N~~~~~~~~~~~^~b~}Nw	98	733	1
+FALLBACK	N~~~~~~~~~~~^~b~f~g	98	227
+STAT	N~~~~~~~~~~~^~b~f~g	98	227	0
+FALLBACK	N~~~~~~~~~~~^~b~m~g	98	501
+STAT	N~~~~~~~~~~~^~b~m~g	98	501	1
+FALLBACK	N~~~~~~~~~~~N~N~b~w	98	586
+STAT	N~~~~~~~~~~~N~N~b~w	98	586	1
+FALLBACK	N~~~~~~~~~~~N~N~w~w	98	458
+STAT	N~~~~~~~~~~~N~N~w~w	98	458	1
+FALLBACK	N~~~~~~~~~~~N~N~f~g	98	1121
+STAT	N~~~~~~~~~~~N~N~f~g	98	1121	2
+FALLBACK	N~~~~~~~~~~~N~V~b~w	98	217
+STAT	N~~~~~~~~~~~N~V~b~w	98	217	0
+FALLBACK	N~~~~~~~~~~~N~V~p~w	98	553
+STAT	N~~~~~~~~~~~N~V~p~w	98	553	1
+FALLBACK	N~~~~~~~~~~~N~V~s~w	98	141
+STAT	N~~~~~~~~~~~N~V~s~w	98	141	0
+FALLBACK	N~~~~~~~~~~~N~V~{^w	98	393
+STAT	N~~~~~~~~~~~N~V~{^w	98	393	1
+FALLBACK	N~~~~~~~~~~~N~V~j~g	98	412
+STAT	N~~~~~~~~~~~N~V~j~g	98	412	1
+FALLBACK	N~~~~~~~~~~~N~V~r~g	98	2119
+STAT	N~~~~~~~~~~~N~V~r~g	98	2119	3
+FALLBACK	N~~~~~~~~~~~N~V~x~g	98	1374
+STAT	N~~~~~~~~~~~N~V~x~g	98	1374	2
+FALLBACK	N~~~~~~~~~~~N~V~n~_	98	613
+STAT	N~~~~~~~~~~~N~V~n~_	98	613	1
+FALLBACK	N~~~~~~~~~~~N~V~v~_	98	1168
+STAT	N~~~~~~~~~~~N~V~v~_	98	1168	2
+FALLBACK	N~~~~~~~~~~~N~V~|~_	98	4820
+STAT	N~~~~~~~~~~~N~V~|~_	98	4820	4
+FALLBACK	N~~~~~~~~~~~N~r~b~w	98	2003
+STAT	N~~~~~~~~~~~N~r~b~w	98	2003	3
+FALLBACK	N~~~~~~~~~~~N~r~e~w	98	680
+STAT	N~~~~~~~~~~~N~r~e~w	98	680	1
+FALLBACK	N~~~~~~~~~~~N~r~i~w	98	684
+STAT	N~~~~~~~~~~~N~r~i~w	98	684	1
+FALLBACK	N~~~~~~~~~~~N~r~m^w	98	1003
+STAT	N~~~~~~~~~~~N~r~m^w	98	1003	2
+FALLBACK	N~~~~~~~~~~~N~r~}Nw	98	2174
+STAT	N~~~~~~~~~~~N~r~}Nw	98	2174	3
+FALLBACK	N~~~~~~~~~~~N~r~f~g	98	930
+STAT	N~~~~~~~~~~~N~r~f~g	98	930	2
+FALLBACK	N~~~~~~~~~~~N~r~j~g	98	1689
+STAT	N~~~~~~~~~~~N~r~j~g	98	1689	2
+FALLBACK	N~~~~~~~~~~~N~r~x~g	98	1370
+STAT	N~~~~~~~~~~~N~r~x~g	98	1370	2
+FALLBACK	N~~~~~~~~~~~N~r~m~g	98	4271
+STAT	N~~~~~~~~~~~N~r~m~g	98	4271	4
+FALLBACK	N~~~~~~~~~~~N~r~y~g	98	1023
+STAT	N~~~~~~~~~~~N~r~y~g	98	1023	2
+FALLBACK	N~~~~~~~~~~~N~r~}^g	98	755
+STAT	N~~~~~~~~~~~N~r~}^g	98	755	1
+FALLBACK	N~~~~~~~~~~~N~r~n~_	98	510
+STAT	N~~~~~~~~~~~N~r~n~_	98	510	1
+FALLBACK	N~~~~~~~~~~~N~r~}~_	98	691
+STAT	N~~~~~~~~~~~N~r~}~_	98	691	1
+FALLBACK	N~~~~~~~~~n~n~v~`~w	98	1326
+STAT	N~~~~~~~~~n~n~v~`~w	98	1326	2
+FALLBACK	N~~~~~~~~~n~n~v~c~w	98	149
+STAT	N~~~~~~~~~n~n~v~c~w	98	149	0
+FALLBACK	N~~~~~~~~~n~n~v~k^w	98	742
+STAT	N~~~~~~~~~n~n~v~k^w	98	742	1
+FALLBACK	N~~~~~~~~~n~n~v~{Nw	98	1129
+STAT	N~~~~~~~~~n~n~v~{Nw	98	1129	2
+FALLBACK	N~~~~~~~~~n~n~v~b~W	98	477
+STAT	N~~~~~~~~~n~n~v~b~W	98	477	1
+FALLBACK	N~~~~~~~~~n~n~v~d~W	98	3474
+STAT	N~~~~~~~~~n~n~v~d~W	98	3474	3
+FALLBACK	N~~~~~~~~~n~n~v~k~W	98	1046
+STAT	N~~~~~~~~~n~n~v~k~W	98	1046	2
+FALLBACK	N~~~~~~~~~n~n~v~f~G	98	6200
+STAT	N~~~~~~~~~n~n~v~f~G	98	6200	4
+FALLBACK	N~~~~~~~~~n~n~V~b~w	98	225
+STAT	N~~~~~~~~~n~n~V~b~w	98	225	0
+FALLBACK	N~~~~~~~~~n~n~V~d~w	98	712
+STAT	N~~~~~~~~~n~n~V~d~w	98	712	1
+FALLBACK	N~~~~~~~~~n~n~V~h~w	98	128
+STAT	N~~~~~~~~~n~n~V~h~w	98	128	0
+FALLBACK	N~~~~~~~~~n~n~V~p~w	98	547
+STAT	N~~~~~~~~~n~n~V~p~w	98	547	1
+FALLBACK	N~~~~~~~~~n~n~V~s~w	98	2361
+STAT	N~~~~~~~~~n~n~V~s~w	98	2361	3
+FALLBACK	N~~~~~~~~~n~n~V~w~w	98	484
+STAT	N~~~~~~~~~n~n~V~w~w	98	484	1
+FALLBACK	N~~~~~~~~~n~n~V~{^w	98	731
+STAT	N~~~~~~~~~n~n~V~{^w	98	731	1
+FALLBACK	N~~~~~~~~~n~n~V~f~W	98	497
+STAT	N~~~~~~~~~n~n~V~f~W	98	497	1
+FALLBACK	N~~~~~~~~~n~n~V~j~W	98	4436
+STAT	N~~~~~~~~~n~n~V~j~W	98	4436	4
+FALLBACK	N~~~~~~~~~n~n~V~r~W	98	1002
+STAT	N~~~~~~~~~n~n~V~r~W	98	1002	2
+FALLBACK	N~~~~~~~~~n~n~V~x~W	98	2850
+STAT	N~~~~~~~~~n~n~V~x~W	98	2850	3
+FALLBACK	N~~~~~~~~~n~n~V~f~g	98	700
+STAT	N~~~~~~~~~n~n~V~f~g	98	700	1
+FALLBACK	N~~~~~~~~~n~n~V~r~g	98	180
+STAT	N~~~~~~~~~n~n~V~r~g	98	180	0
+FALLBACK	N~~~~~~~~~n~n~V~t~g	98	713
+STAT	N~~~~~~~~~n~n~V~t~g	98	713	1
+FALLBACK	N~~~~~~~~~n~n~V~f~o	98	251
+STAT	N~~~~~~~~~n~n~V~f~o	98	251	0
+FALLBACK	N~~~~~~~~~n~n~V~j~o	98	2333
+STAT	N~~~~~~~~~n~n~V~j~o	98	2333	3
+FALLBACK	N~~~~~~~~~n~n~V~l~o	98	1432
+STAT	N~~~~~~~~~n~n~V~l~o	98	1432	2
+FALLBACK	N~~~~~~~~~n~n~r~b~w	98	229
+STAT	N~~~~~~~~~n~n~r~b~w	98	229	0
+FALLBACK	N~~~~~~~~~n~n~r~h~w	98	568
+STAT	N~~~~~~~~~n~n~r~h~w	98	568	1
+FALLBACK	N~~~~~~~~~n~n~r~e~w	98	738
+STAT	N~~~~~~~~~n~n~r~e~w	98	738	1
+FALLBACK	N~~~~~~~~~n~n~r~i~w	98	1206
+STAT	N~~~~~~~~~n~n~r~i~w	98	1206	2
+FALLBACK	N~~~~~~~~~n~n~r~w~w	98	591
+STAT	N~~~~~~~~~n~n~r~w~w	98	591	1
+FALLBACK	N~~~~~~~~~n~n~r~m^w	98	1061
+STAT	N~~~~~~~~~n~n~r~m^w	98	1061	2
+FALLBACK	N~~~~~~~~~n~n~r~y^w	98	542
+STAT	N~~~~~~~~~n~n~r~y^w	98	542	1
+FALLBACK	N~~~~~~~~~n~n~r~}Nw	98	2025
+STAT	N~~~~~~~~~n~n~r~}Nw	98	2025	3
+FALLBACK	N~~~~~~~~~n~n~r~f~W	98	1452
+STAT	N~~~~~~~~~n~n~r~f~W	98	1452	2
+FALLBACK	N~~~~~~~~~n~n~r~j~W	98	231
+STAT	N~~~~~~~~~n~n~r~j~W	98	231	0
+FALLBACK	N~~~~~~~~~n~n~r~m~W	98	376
+STAT	N~~~~~~~~~n~n~r~m~W	98	376	1
+FALLBACK	N~~~~~~~~~n~n~r~f~o	98	4126
+STAT	N~~~~~~~~~n~n~r~f~o	98	4126	4
+FALLBACK	N~~~~~~~~~n~n~r~j~o	98	1167
+STAT	N~~~~~~~~~n~n~r~j~o	98	1167	2
+FALLBACK	N~~~~~~~~~n~n~r~x~o	98	698
+STAT	N~~~~~~~~~n~n~r~x~o	98	698	1
+FALLBACK	N~~~~~~~~~n~n~r~m~o	98	946
+STAT	N~~~~~~~~~n~n~r~m~o	98	946	2
+FALLBACK	N~~~~~~~~~n~n~r~y~o	98	1220
+STAT	N~~~~~~~~~n~n~r~y~o	98	1220	2
+FALLBACK	N~~~~~~~~~n~n~r~}^o	98	203
+STAT	N~~~~~~~~~n~n~r~}^o	98	203	0
+FALLBACK	N~~~~~~~~~n~n~r~n~O	98	1643
+STAT	N~~~~~~~~~n~n~r~n~O	98	1643	2
+FALLBACK	N~~~~~~~~~n~n~^}p~w	98	4604
+STAT	N~~~~~~~~~n~n~^}p~w	98	4604	4
+FALLBACK	N~~~~~~~~~n~n~^}w~w	98	1081
+STAT	N~~~~~~~~~n~n~^}w~w	98	1081	2
+FALLBACK	N~~~~~~~~~n~n~^}f~W	98	4311
+STAT	N~~~~~~~~~n~n~^}f~W	98	4311	4
+FALLBACK	N~~~~~~~~~n~n~^}f~g	98	1319
+STAT	N~~~~~~~~~n~n~^}f~g	98	1319	2
+FALLBACK	N~~~~~~~~~n~n~^}r~g	98	2877
+STAT	N~~~~~~~~~n~n~^}r~g	98	2877	3
+FALLBACK	N~~~~~~~~~n~n~^}n~O	98	2684
+STAT	N~~~~~~~~~n~n~^}n~O	98	2684	3
+FALLBACK	N~~~~~~~~~n~N~f~z~W	98	1054
+STAT	N~~~~~~~~~n~N~f~z~W	98	1054	2
+FALLBACK	N~~~~~~~~~n~N~r~x~w	98	238
+STAT	N~~~~~~~~~n~N~r~x~w	98	238	0
+FALLBACK	N~~~~~~~~~n~N~r~v~W	98	1325
+STAT	N~~~~~~~~~n~N~r~v~W	98	1325	2
+FALLBACK	N~~~~~~~~~n~f~j~j~w	98	641
+STAT	N~~~~~~~~~n~f~j~j~w	98	641	1
+FALLBACK	N~~~~~~~~~n~f~j~x~w	98	4383
+STAT	N~~~~~~~~~n~f~j~x~w	98	4383	4
+FALLBACK	N~~~~~~~~~n~f~x~f~w	98	3335
+STAT	N~~~~~~~~~n~f~x~f~w	98	3335	3
+FALLBACK	N~~~~~~~~~n~f~x~r~w	98	485
+STAT	N~~~~~~~~~n~f~x~r~w	98	485	1
+FALLBACK	N~~~~~~~~~n~f~x~n^w	98	1249
+STAT	N~~~~~~~~~n~f~x~n^w	98	1249	2
+FALLBACK	N~~~~~~~~~n~f~x~~Nw	98	1515
+STAT	N~~~~~~~~~n~f~x~~Nw	98	1515	2
+FALLBACK	N~~~~~~~~~n~f~x~n~W	98	2264
+STAT	N~~~~~~~~~n~f~x~n~W	98	2264	3
+FALLBACK	N~~~~~~~~~n~^}f~r~w	98	551
+STAT	N~~~~~~~~~n~^}f~r~w	98	551	1
+FALLBACK	N~~~~~~~z~v~v~z~b~w	98	468
+STAT	N~~~~~~~z~v~v~z~b~w	98	468	1
+FALLBACK	N~~~~~~~z~v~v~z~e~w	98	1570
+STAT	N~~~~~~~z~v~v~z~e~w	98	1570	2
+FALLBACK	N~~~~~~~z~v~v~z~m^w	98	213
+STAT	N~~~~~~~z~v~v~z~m^w	98	213	0
+FALLBACK	N~~~~~~~z~v~v~z~}Nw	98	595
+STAT	N~~~~~~~z~v~v~z~}Nw	98	595	1
+FALLBACK	N~~~~~~~z~v~v~z~f}w	98	679
+STAT	N~~~~~~~z~v~v~z~f}w	98	679	1
+FALLBACK	N~~~~~~~z~v~v~z~m}w	98	577
+STAT	N~~~~~~~z~v~v~z~m}w	98	577	1
+FALLBACK	N~~~~~~~z~v~v~Z~r~w	98	1364
+STAT	N~~~~~~~z~v~v~Z~r~w	98	1364	2
+FALLBACK	N~~~~~~~z~v~v~Z~t~w	98	944
+STAT	N~~~~~~~z~v~v~Z~t~w	98	944	2
+FALLBACK	N~~~~~~~z~v~v~Z~u~w	98	623
+STAT	N~~~~~~~z~v~v~Z~u~w	98	623	1
+FALLBACK	N~~~~~~~z~v~v~Z~|}w	98	2142
+STAT	N~~~~~~~z~v~v~Z~|}w	98	2142	3
+FALLBACK	N~~~~~~~z~v~v~Z~v~W	98	205
+STAT	N~~~~~~~z~v~v~Z~v~W	98	205	0
+FALLBACK	N~~~~~~~z~v~v~x~f~w	98	1969
+STAT	N~~~~~~~z~v~v~x~f~w	98	1969	3
+FALLBACK	N~~~~~~~z~v~v~x~l~w	98	1074
+STAT	N~~~~~~~z~v~v~x~l~w	98	1074	2
+FALLBACK	N~~~~~~~z~v~v~x~{~w	98	1069
+STAT	N~~~~~~~z~v~v~x~{~w	98	1069	2
+FALLBACK	N~~~~~~~z~v~v~x~n^w	98	944
+STAT	N~~~~~~~z~v~v~x~n^w	98	944	2
+FALLBACK	N~~~~~~~z~v~v~x~~Nw	98	1044
+STAT	N~~~~~~~z~v~v~x~~Nw	98	1044	2
+FALLBACK	N~~~~~~~z~v~v~x~n}w	98	3312
+STAT	N~~~~~~~z~v~v~x~n}w	98	3312	3
+FALLBACK	N~~~~~~~z~v~v~^|r~w	98	2348
+STAT	N~~~~~~~z~v~v~^|r~w	98	2348	3
+FALLBACK	N~~~~~~~z~v~v~^|v~W	98	2033
+STAT	N~~~~~~~z~v~v~^|v~W	98	2033	3
+FALLBACK	N~~~~~~^|~z~z~|~f~w	98	1191
+STAT	N~~~~~~^|~z~z~|~f~w	98	1191	2
+FALLBACK	N~~~~~~^|~z~z~|~n^w	98	513
+STAT	N~~~~~~^|~z~z~|~n^w	98	513	1
+FALLBACK	N~~~~~~^|~z~z~|~~Nw	98	1463
+STAT	N~~~~~~^|~z~z~|~~Nw	98	1463	2
+FALLBACK	N~~~~~~^|~z~z~|~n|w	98	1230
+STAT	N~~~~~~^|~z~z~|~n|w	98	1230	2
+FALLBACK	N~~~~|~n}~|~|~}~~nw	98	579
+STAT	N~~~~|~n}~|~|~}~~nw	98	579	1
+HIST	m=98	odd=0	lb=7	4
+HIST	m=98	odd=2	lb=7	27
+HIST	m=98	odd=4	lb=7	58
+HIST	m=98	odd=6	lb=7	51
+HIST	m=98	odd=8	lb=7	26
+HIST	m=98	odd=10	lb=7	8
+HIST	m=98	odd=12	lb=7	2
+HIST	m=98	odd=14	lb=7	1
+SUMMARY	graphs=177	ok=177	semi=0	fail=0	nodes=322902	maxnodes=16715	maxg6=N~~~~~~~~~~~~~F~{Nw	greedy=0	beats=0	undecided=0

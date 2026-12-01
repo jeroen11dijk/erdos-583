@@ -1,0 +1,7 @@
+FALLBACK	O~~~~~~~~~~~~~~~~~x~~	118	748
+STAT	O~~~~~~~~~~~~~~~~~x~~	118	748	1
+FALLBACK	O~~~~~~~~~~~~~~~n~|~~	118	1067
+STAT	O~~~~~~~~~~~~~~~n~|~~	118	1067	2
+HIST	m=118	odd=12	lb=8	1
+HIST	m=118	odd=14	lb=8	1
+SUMMARY	graphs=2	ok=2	semi=0	fail=0	nodes=1815	maxnodes=1067	maxg6=O~~~~~~~~~~~~~~~n~|~~	greedy=0	beats=0	undecided=0

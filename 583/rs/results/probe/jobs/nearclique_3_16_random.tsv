@@ -1,0 +1,1 @@
+PROBE	nearclique n=33 k=16 F=random seed=3	33	512	14	16	16	search	16	63464	193	16	193

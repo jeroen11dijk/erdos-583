@@ -1,0 +1,13 @@
+graphs checked: 261080  (692.6s)
+  ok           261071
+  semi-clique  9
+  semi-clique: HF~~~~~
+  semi-clique: HU~~~~~
+  semi-clique: HV~~~~~
+  semi-clique: HT~~~~~
+  semi-clique: H]~~~~~
+  semi-clique: H]z~~~~
+  semi-clique: H]~v~~~
+  semi-clique: H~~~~~~
+  semi-clique: H^~~~~~
+RESULT: no counterexample

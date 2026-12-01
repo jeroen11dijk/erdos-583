@@ -1,0 +1,18 @@
+FALLBACK	K~~~~~~^w~d|	58	73
+FALLBACK	K~~~~~~^w~f{	58	10
+FALLBACK	K~~~~~~^w~r{	58	9
+FALLBACK	K~~~~~~^x~F{	58	28
+FALLBACK	K~~~~~~Ny~o~	58	13
+FALLBACK	K~~~~~~N}^`~	58	13
+FALLBACK	K~~~~~~N}^b|	58	17
+FALLBACK	K~~~~|~ny~f{	58	13
+FALLBACK	K~~~~|~n}^fx	58	12
+FALLBACK	K~~~z}~^k~zz	58	58
+HIST	m=58	odd=0	lb=6	3
+HIST	m=58	odd=2	lb=6	25
+HIST	m=58	odd=4	lb=6	85
+HIST	m=58	odd=6	lb=6	154
+HIST	m=58	odd=8	lb=6	151
+HIST	m=58	odd=10	lb=6	60
+HIST	m=58	odd=12	lb=6	7
+SUMMARY	graphs=485	ok=485	semi=0	fail=0	nodes=246	maxnodes=73	maxg6=K~~~~~~^w~d|	greedy=475	beats=0	undecided=0

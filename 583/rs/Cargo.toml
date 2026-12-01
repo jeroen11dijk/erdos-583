@@ -1,0 +1,17 @@
+[package]
+name = "gallai"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[features]
+# large-graph probes: 5,120-edge masks and 128-vertex sets (slower); build with
+# cargo build --release --features wide --target-dir target-wide
+wide = []
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

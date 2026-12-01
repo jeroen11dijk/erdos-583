@@ -1,0 +1,1 @@
+SUMMARY	graphs=1142	ok=1142	semi=0	fail=0	nodes=0	maxnodes=0	maxg6=

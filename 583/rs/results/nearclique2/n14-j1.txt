@@ -1,0 +1,3 @@
+FALLBACK	M~~~~~~~~~~~~~^~_	90	387
+HIST	m=90	odd=12	lb=7	1
+SUMMARY	graphs=1	ok=1	semi=0	fail=0	nodes=387	maxnodes=387	maxg6=M~~~~~~~~~~~~~^~_	greedy=0	beats=0	undecided=0

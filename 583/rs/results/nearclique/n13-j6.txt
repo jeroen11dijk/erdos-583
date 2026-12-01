@@ -1,0 +1,143 @@
+FALLBACK	L~~~~~~~~~~~?~	72	8078
+STAT	L~~~~~~~~~~~?~	72	8078	5
+FALLBACK	L~~~~~~~~~n~@~	72	1440
+STAT	L~~~~~~~~~n~@~	72	1440	2
+FALLBACK	L~~~~~~~~~n~_~	72	438
+STAT	L~~~~~~~~~n~_~	72	438	1
+FALLBACK	L~~~~~~~~~n~B}	72	1042
+STAT	L~~~~~~~~~n~B}	72	1042	2
+FALLBACK	L~~~~~~~~~f~B~	72	1141
+STAT	L~~~~~~~~~f~B~	72	1141	2
+FALLBACK	L~~~~~~~~~f~P~	72	958
+STAT	L~~~~~~~~~f~P~	72	958	2
+FALLBACK	L~~~~~~~~~f~o~	72	629
+STAT	L~~~~~~~~~f~o~	72	629	1
+FALLBACK	L~~~~~~~~~f~F}	72	160
+STAT	L~~~~~~~~~f~F}	72	160	0
+FALLBACK	L~~~~~~~~~f~R}	72	538
+STAT	L~~~~~~~~~f~R}	72	538	1
+FALLBACK	L~~~~~~~~~f~p}	72	482
+STAT	L~~~~~~~~~f~p}	72	482	1
+FALLBACK	L~~~~~~~~~b~F~	72	900
+STAT	L~~~~~~~~~b~F~	72	900	2
+FALLBACK	L~~~~~~~~~b~J~	72	492
+STAT	L~~~~~~~~~b~J~	72	492	1
+FALLBACK	L~~~~~~~~~b~X~	72	669
+STAT	L~~~~~~~~~b~X~	72	669	1
+FALLBACK	L~~~~~~~~~b~w~	72	543
+STAT	L~~~~~~~~~b~w~	72	543	1
+FALLBACK	L~~~~~~~z~v~B~	72	401
+STAT	L~~~~~~~z~v~B~	72	401	1
+FALLBACK	L~~~~~~~z~v~P~	72	161
+STAT	L~~~~~~~z~v~P~	72	161	0
+FALLBACK	L~~~~~~~z~v~o~	72	444
+STAT	L~~~~~~~z~v~o~	72	444	1
+FALLBACK	L~~~~~~~z~v~F|	72	1993
+STAT	L~~~~~~~z~v~F|	72	1993	3
+FALLBACK	L~~~~~~~z~v~R|	72	649
+STAT	L~~~~~~~z~v~R|	72	649	1
+FALLBACK	L~~~~~~~z~v~N{	72	6854
+STAT	L~~~~~~~z~v~N{	72	6854	4
+FALLBACK	L~~~~~~~z~f~F~	72	354
+STAT	L~~~~~~~z~f~F~	72	354	1
+FALLBACK	L~~~~~~~z~f~b~	72	414
+STAT	L~~~~~~~z~f~b~	72	414	1
+FALLBACK	L~~~~~~~z~f~p~	72	662
+STAT	L~~~~~~~z~f~p~	72	662	1
+FALLBACK	L~~~~~~~z~f~N|	72	2315
+STAT	L~~~~~~~z~f~N|	72	2315	3
+FALLBACK	L~~~~~~~z~f~f|	72	202
+STAT	L~~~~~~~z~f~f|	72	202	0
+FALLBACK	L~~~~~~~z~f~N}	72	1573
+STAT	L~~~~~~~z~f~N}	72	1573	2
+FALLBACK	L~~~~~~~z~f~V}	72	899
+STAT	L~~~~~~~z~f~V}	72	899	2
+FALLBACK	L~~~~~~~z~r~F~	72	1197
+STAT	L~~~~~~~z~r~F~	72	1197	2
+FALLBACK	L~~~~~~~z~r~J~	72	175
+STAT	L~~~~~~~z~r~J~	72	175	0
+FALLBACK	L~~~~~~~z~r~b~	72	149
+STAT	L~~~~~~~z~r~b~	72	149	0
+FALLBACK	L~~~~~~~z~r~X~	72	424
+STAT	L~~~~~~~z~r~X~	72	424	1
+FALLBACK	L~~~~~~~z~r~h~	72	897
+STAT	L~~~~~~~z~r~h~	72	897	2
+FALLBACK	L~~~~~~~z~r~w~	72	656
+STAT	L~~~~~~~z~r~w~	72	656	1
+FALLBACK	L~~~~~~~z~r~N|	72	2041
+STAT	L~~~~~~~z~r~N|	72	2041	3
+FALLBACK	L~~~~~~~z~r~Z|	72	2226
+STAT	L~~~~~~~z~r~Z|	72	2226	3
+FALLBACK	L~~~~~~~z~r~N}	72	217
+STAT	L~~~~~~~z~r~N}	72	217	0
+FALLBACK	L~~~~~~~z~r~f}	72	568
+STAT	L~~~~~~~z~r~f}	72	568	1
+STAT	L~~~~~~~z~r~Z}	72	0	0
+FALLBACK	L~~~~~~~z~r~j}	72	1365
+STAT	L~~~~~~~z~r~j}	72	1365	2
+FALLBACK	L~~~~~~~z~r~x}	72	679
+STAT	L~~~~~~~z~r~x}	72	679	1
+FALLBACK	L~~~~~~~z~r~^{	72	1097
+STAT	L~~~~~~~z~r~^{	72	1097	2
+FALLBACK	L~~~~~~~z~n}b~	72	653
+STAT	L~~~~~~~z~n}b~	72	653	1
+FALLBACK	L~~~~~~~z~n}^{	72	153
+STAT	L~~~~~~~z~n}^{	72	153	0
+FALLBACK	L~~~~~~~x~j~f~	72	441
+STAT	L~~~~~~~x~j~f~	72	441	1
+FALLBACK	L~~~~~~~x~x~N~	72	758
+STAT	L~~~~~~~x~x~N~	72	758	1
+FALLBACK	L~~~~~~~x~x~{~	72	1059
+STAT	L~~~~~~~x~x~{~	72	1059	2
+FALLBACK	L~~~~~~^|~z~F~	72	417
+STAT	L~~~~~~^|~z~F~	72	417	1
+FALLBACK	L~~~~~~^|~z~J~	72	548
+STAT	L~~~~~~^|~z~J~	72	548	1
+FALLBACK	L~~~~~~^|~z~X~	72	599
+STAT	L~~~~~~^|~z~X~	72	599	1
+FALLBACK	L~~~~~~^|~z~w~	72	125
+STAT	L~~~~~~^|~z~w~	72	125	0
+FALLBACK	L~~~~~~^|~z~Nz	72	162
+STAT	L~~~~~~^|~z~Nz	72	162	0
+FALLBACK	L~~~~~~^|~z~Zz	72	142
+STAT	L~~~~~~^|~z~Zz	72	142	0
+FALLBACK	L~~~~~~^|~j~f~	72	125
+STAT	L~~~~~~^|~j~f~	72	125	0
+FALLBACK	L~~~~~~^|~j~j~	72	529
+STAT	L~~~~~~^|~j~j~	72	529	1
+FALLBACK	L~~~~~~^|~j~vz	72	222
+STAT	L~~~~~~^|~j~vz	72	222	0
+FALLBACK	L~~~~~~^|~j~n|	72	377
+STAT	L~~~~~~^|~j~n|	72	377	1
+FALLBACK	L~~~~~~^|~x~N~	72	370
+STAT	L~~~~~~^|~x~N~	72	370	1
+FALLBACK	L~~~~~~^|~x~V~	72	517
+STAT	L~~~~~~^|~x~V~	72	517	1
+FALLBACK	L~~~~~~^|~x~r~	72	1158
+STAT	L~~~~~~^|~x~r~	72	1158	2
+FALLBACK	L~~~~~~^|~x~\~	72	703
+STAT	L~~~~~~^|~x~\~	72	703	1
+FALLBACK	L~~~~~~^|~x~{~	72	239
+STAT	L~~~~~~^|~x~{~	72	239	0
+FALLBACK	L~~~~~~^|~x~^z	72	408
+STAT	L~~~~~~^|~x~^z	72	408	1
+FALLBACK	L~~~~~~^|~n|n|	72	369
+STAT	L~~~~~~^|~n|n|	72	369	1
+FALLBACK	L~~~~|~n}~|~N~	72	931
+STAT	L~~~~|~n}~|~N~	72	931	2
+FALLBACK	L~~~~|~n}~|~\~	72	748
+STAT	L~~~~|~n}~|~\~	72	748	1
+FALLBACK	L~~~~|~n}~|~{~	72	217
+STAT	L~~~~|~n}~|~{~	72	217	0
+FALLBACK	L~~~~|~n}~|~^v	72	631
+STAT	L~~~~|~n}~|~^v	72	631	1
+FALLBACK	L~~~z}~v~^}~}~	72	108
+STAT	L~~~z}~v~^}~}~	72	108	0
+HIST	m=72	odd=0	lb=6	3
+HIST	m=72	odd=2	lb=6	12
+HIST	m=72	odd=4	lb=6	24
+HIST	m=72	odd=6	lb=6	18
+HIST	m=72	odd=8	lb=6	8
+HIST	m=72	odd=10	lb=6	2
+HIST	m=72	odd=12	lb=6	1
+SUMMARY	graphs=68	ok=68	semi=0	fail=0	nodes=58831	maxnodes=8078	maxg6=L~~~~~~~~~~~?~	greedy=1	beats=0	undecided=0

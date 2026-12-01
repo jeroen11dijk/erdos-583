@@ -1,0 +1,15 @@
+FALLBACK	O~~~~~~~~~~~~~~~~~w~~	117	523
+STAT	O~~~~~~~~~~~~~~~~~w~~	117	523	1
+FALLBACK	O~~~~~~~~~~~~~~~n~x~~	117	1575
+STAT	O~~~~~~~~~~~~~~~n~x~~	117	1575	2
+FALLBACK	O~~~~~~~~~~~~~~~n~{~~	117	534
+STAT	O~~~~~~~~~~~~~~~n~{~~	117	534	1
+FALLBACK	O~~~~~~~~~~~~~~~n~z~}	117	434
+STAT	O~~~~~~~~~~~~~~~n~z~}	117	434	1
+FALLBACK	O~~~~~~~~~~~~~^~v~}~~	117	247
+STAT	O~~~~~~~~~~~~~^~v~}~~	117	247	0
+HIST	m=117	odd=10	lb=8	1
+HIST	m=117	odd=12	lb=8	2
+HIST	m=117	odd=14	lb=8	1
+HIST	m=117	odd=16	lb=8	1
+SUMMARY	graphs=5	ok=5	semi=0	fail=0	nodes=3313	maxnodes=1575	maxg6=O~~~~~~~~~~~~~~~n~x~~	greedy=0	beats=0	undecided=0

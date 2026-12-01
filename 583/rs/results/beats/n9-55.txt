@@ -1,0 +1,1 @@
+SUMMARY	graphs=568	ok=568	semi=0	fail=0	nodes=0	maxnodes=0	maxg6=

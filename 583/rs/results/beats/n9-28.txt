@@ -1,0 +1,2 @@
+BEATS	H?zf^zm	m=23	lb=3	p=4	[[1, 6], [2, 5, 0, 7, 1, 4, 8, 6], [0, 6, 2, 4, 7, 5, 8, 1], [1, 5, 6, 4, 0, 8, 2, 7, 3]]
+SUMMARY	graphs=904	ok=903	semi=0	fail=1	nodes=0	maxnodes=0	maxg6=

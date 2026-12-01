@@ -1,0 +1,3 @@
+FALLBACK	Q~~~~~~~~~~~~~~~~~~~~~~|~~w	152	668
+HIST	m=152	odd=16	lb=9	1
+SUMMARY	graphs=1	ok=1	semi=0	fail=0	nodes=668	maxnodes=668	maxg6=Q~~~~~~~~~~~~~~~~~~~~~~|~~w	greedy=0	beats=0	undecided=0

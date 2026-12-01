@@ -1,0 +1,1 @@
+PROBE	nearclique n=25 k=12 F=random seed=2	25	288	12	12	12	search	12	10267	60	12	60

@@ -1,0 +1,26 @@
+HIST	m=30	odd=4	lb=4	5
+HIST	m=30	odd=6	lb=4	5
+HIST	m=30	odd=8	lb=4	7
+HIST	m=31	odd=4	lb=4	10
+HIST	m=31	odd=6	lb=4	17
+HIST	m=31	odd=8	lb=4	16
+HIST	m=31	odd=10	lb=5	1
+HIST	m=32	odd=4	lb=4	31
+HIST	m=32	odd=6	lb=4	60
+HIST	m=32	odd=6	lb=5	2
+HIST	m=32	odd=8	lb=4	16
+HIST	m=32	odd=8	lb=5	1
+HIST	m=33	odd=4	lb=4	7
+HIST	m=33	odd=6	lb=4	20
+HIST	m=33	odd=6	lb=5	13
+HIST	m=33	odd=8	lb=4	3
+HIST	m=33	odd=8	lb=5	6
+HIST	m=33	odd=10	lb=5	1
+HIST	m=34	odd=4	lb=4	1
+HIST	m=34	odd=6	lb=4	3
+HIST	m=34	odd=6	lb=5	6
+HIST	m=34	odd=8	lb=5	5
+HIST	m=35	odd=6	lb=5	2
+HIST	m=35	odd=8	lb=5	2
+HIST	m=36	odd=8	lb=5	1
+SUMMARY	graphs=241	ok=241	semi=0	fail=0	nodes=0	maxnodes=0	maxg6=	greedy=241	beats=0

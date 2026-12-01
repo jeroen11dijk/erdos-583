@@ -1,0 +1,6 @@
+STAT	HCv~vz|	27	9	0
+STAT	HCv~vzv	27	4	0
+STAT	HCv~vz~	28	13	0
+STAT	HCv~v~~	29	7	0
+STAT	HCv~~~~	30	5	0
+SUMMARY	graphs=5	ok=5	semi=0	fail=0	nodes=38	maxnodes=13	maxg6=HCv~vz~

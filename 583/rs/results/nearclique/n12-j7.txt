@@ -1,0 +1,15 @@
+FALLBACK	K~~~~~~^{~b|	59	15
+FALLBACK	K~~~~~~^{^p~	59	189
+FALLBACK	K~~~~~~Nx~f|	59	10
+FALLBACK	K~~~~~~Ny~j|	59	6
+FALLBACK	K~~~~~~Ny~r|	59	8
+FALLBACK	K~~~~|~ny~r|	59	13
+FALLBACK	K~~~~|~ny~t|	59	14
+HIST	m=59	odd=0	lb=6	1
+HIST	m=59	odd=2	lb=6	8
+HIST	m=59	odd=4	lb=6	26
+HIST	m=59	odd=6	lb=6	51
+HIST	m=59	odd=8	lb=6	58
+HIST	m=59	odd=10	lb=6	27
+HIST	m=59	odd=12	lb=6	4
+SUMMARY	graphs=175	ok=175	semi=0	fail=0	nodes=255	maxnodes=189	maxg6=K~~~~~~^{^p~	greedy=168	beats=0	undecided=0

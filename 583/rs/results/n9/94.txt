@@ -1,0 +1,2 @@
+STAT	HC~~~~~	31	4	0
+SUMMARY	graphs=1	ok=1	semi=0	fail=0	nodes=4	maxnodes=4	maxg6=HC~~~~~
