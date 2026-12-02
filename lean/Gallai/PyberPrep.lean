@@ -70,7 +70,7 @@ variable [Fintype V]
 /-- **Re-list a cycle to start at `x`.** -/
 theorem LDecomp.rotate {G : SimpleGraph V} (L : LDecomp G) {c : List V} (hc : (c, true) ∈ L.pieces)
     {x : V} (hx : x ∈ c) : ∃ (L' : LDecomp G) (m : List V), (x :: m, true) ∈ L'.pieces ∧
-      L'.pieces.length = L.pieces.length ∧ L'.ncyc = L.ncyc := by
+      L'.pieces.length = L.pieces.length ∧ L'.ncyc = L.ncyc ∧ ∀ w ∈ m, w ∈ c := by
   obtain ⟨A, B, rfl⟩ := List.append_of_mem hx
   let g : List V × Bool → List V × Bool :=
     fun q ↦ if q = (A ++ x :: B, true) then (x :: B ++ A, true) else q
@@ -90,7 +90,7 @@ theorem LDecomp.rotate {G : SimpleGraph V} (L : LDecomp G) {c : List V} (hc : (c
     refine ⟨hperm.nodup_iff.mpr hnd, isChain_of_edgesOf fun e he ↦ ?_, by
       rw [hperm.length_eq]; exact hlen⟩
     exact pieceEdges_subset (L.valid _ hc) e ((pieceEdges_rotate A B).subset he)
-  refine ⟨⟨L.pieces.map g, ?_, ?_, ?_⟩, B ++ A, ?_, by simp, ?_⟩
+  refine ⟨⟨L.pieces.map g, ?_, ?_, ?_⟩, B ++ A, ?_, by simp, ?_, ?_⟩
   · intro q hq
     obtain ⟨q₀, hq₀, rfl⟩ := List.mem_map.mp hq
     simp only [g]
@@ -105,6 +105,9 @@ theorem LDecomp.rotate {G : SimpleGraph V} (L : LDecomp G) {c : List V} (hc : (c
   · exact List.mem_map.mpr ⟨_, hc, by simp [g]⟩
   · simp only [LDecomp.ncyc, List.countP_map]
     exact List.countP_congr fun q _ ↦ by simp [Function.comp, hg2]
+  · intro w hw
+    simp only [List.mem_append, List.mem_cons] at hw ⊢
+    tauto
 
 /-- A sum over a duplicate-free list where only `q₀` can contribute. -/
 theorem sum_map_single {α : Type*} [DecidableEq α] {l : List α} (hl : l.Nodup) {q₀ : α}
