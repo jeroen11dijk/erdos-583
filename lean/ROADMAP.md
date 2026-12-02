@@ -25,6 +25,16 @@ Paper proof followed: vault `Areas/Algorithmics/Graph theory/Proofs/Cactus theor
 | `FreeBreak.lean` | free-break lemma: pair across classes of size ≤ 2, leave ≤ #s mod 2 |
 | `CactusUpper.lean` | cactus pairings, two breaks per cycle, ≤ odd + 2h unpaired ends; **upper bound, theorem, corollary** |
 | `Examples.lean` | sanity: the triangle is a cycle set; the 5-vertex path has p = 1 |
+| `Converse.lean` | **converse** (any graph): every decomposition comes from pairings with ≥ 2 breaks per cycle and ≤ 2 unpaired ends per path. `pathNumber_isLeast`: p(G) = least (unpaired ends)/2 over such pairings |
+
+## Done: p(G) as a pairing problem (2026-12-02)
+
+`Gallai.pathNumber_isLeast G : IsLeast {k | ∃ T : Transitions G, T.TwoBreaks ∧ T.freeCount / 2 = k} (pathNumber G)`.
+Gallai's conjecture is therefore equivalent to: every connected graph on n vertices has
+pairings at its vertices with two breaks on every cycle and at most 2⌈n/2⌉ unpaired ends.
+Proof of the converse half: pair the two path edges at each inner vertex (`ofDecomposition`).
+A cycle with ≤ 1 break, started at that break, has every consecutive edge pair on one path
+(`edges_of_link`), so one path holds the whole cycle (`not_contains_cycle`).
 
 Design notes:
 - The upper bound went through a general **transition theorem**, by induction on edges
@@ -33,11 +43,9 @@ Design notes:
 - In Lean the lower bound needs no "not a single cycle" condition.
 
 ## Next ideas
-- **Converse of the transition theorem** (likely folklore): every path decomposition comes
-  from pairings with ≥ 2 breaks per cycle (else one path would contain a whole cycle). Then
-  `p(G) = min over such pairings of (unpaired ends)/2`, an exact restatement of Gallai's
-  conjecture as a pairing problem. Most pieces exist (`not_contains_cycle`, closure along
-  a cycle).
+- ~~Converse of the transition theorem~~: done, `Converse.lean`.
+- State Gallai's conjecture itself in Lean (connected `G` → `pathNumber G ≤ (n+1)/2`), and
+  prove its equivalence with the pairing form as a one-liner from `pathNumber_isLeast`.
 - Beyond cacti (handover question): the transition theorem applies to every graph, so
   "find pairings with two breaks per cycle and few unpaired ends" is the general tool.
 - Lovász 1968 (decomposition into ⌊n/2⌋ paths and cycles), the root of the literature.
