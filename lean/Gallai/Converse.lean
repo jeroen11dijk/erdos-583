@@ -229,4 +229,23 @@ theorem pathNumber_isLeast (G : SimpleGraph V) [DecidableRel G.Adj] :
   rintro k ⟨T, hT, rfl⟩
   exact T.pathNumber_le hT
 
+/-- `p(G) ≤ k` iff some pairings with two breaks per cycle leave at most `2k + 1` unpaired
+ends. With `k = ⌈n/2⌉` this is Gallai's conjecture for `G` in pairing form. -/
+theorem pathNumber_le_iff (G : SimpleGraph V) [DecidableRel G.Adj] (k : ℕ) :
+    pathNumber G ≤ k ↔ ∃ T : Transitions G, T.TwoBreaks ∧ T.freeCount ≤ 2 * k + 1 := by
+  constructor
+  · intro h
+    obtain ⟨T, hT, hTk⟩ := exists_transitions_eq G
+    exact ⟨T, hT, by omega⟩
+  · rintro ⟨T, hT, hTk⟩
+    have := T.pathNumber_le hT
+    omega
+
+/-- **Gallai's conjecture for one graph**, in pairing form: `p(G) ≤ ⌈n/2⌉` iff there are
+pairings with two breaks per cycle and at most `2⌈n/2⌉ + 1` unpaired ends. -/
+theorem gallai_iff (G : SimpleGraph V) [DecidableRel G.Adj] :
+    pathNumber G ≤ (Fintype.card V + 1) / 2 ↔
+      ∃ T : Transitions G, T.TwoBreaks ∧ T.freeCount ≤ 2 * ((Fintype.card V + 1) / 2) + 1 :=
+  pathNumber_le_iff G _
+
 end Gallai
