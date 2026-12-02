@@ -9,3 +9,5 @@ import Gallai.Examples
 import Gallai.Converse
 import Gallai.PathsCycles
 import Gallai.ListPieces
+import Gallai.Reroute
+import Gallai.RerouteGlobal
