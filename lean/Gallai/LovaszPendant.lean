@@ -112,7 +112,8 @@ theorem LDecomp.pendant_end {H : SimpleGraph W} [DecidableRel H.Adj] {w z : W}
 /-- **Drop a pendant edge.** -/
 theorem LDecomp.dropPendant {H : SimpleGraph W} [DecidableRel H.Adj] {w z : W}
     (hnb : ∀ u, H.Adj w u ↔ u = z) (L : LDecomp H) :
-    ∃ L' : LDecomp (H.deleteEdges {s(w, z)}), L'.pieces.length ≤ L.pieces.length := by
+    ∃ L' : LDecomp (H.deleteEdges {s(w, z)}), L'.pieces.length ≤ L.pieces.length ∧
+      ∀ q' ∈ L'.pieces, ∃ q ∈ L.pieces, q'.2 = q.2 := by
   classical
   let trim : List W × Bool → List W × Bool := fun q ↦ (q.1.filter fun v ↦ v ≠ w, q.2)
   -- what trimming does to one piece
@@ -205,7 +206,7 @@ theorem LDecomp.dropPendant {H : SimpleGraph W} [DecidableRel H.Adj] {w z : W}
     obtain ⟨q₀, hq₀, rfl⟩ := List.mem_map.mp hq'
     rw [Set.mem_singleton_iff] at hS
     exact (key q₀ hq₀).2.2.1 e he (hS ▸ Sym2.mem_mk_left w z)
-  refine ⟨⟨pieces', ?_, ?_, ?_⟩, ?_⟩
+  refine ⟨⟨pieces', ?_, ?_, ?_⟩, ?_, ?_⟩
   · intro q hq
     have hq2 := (List.mem_filter.mp hq)
     obtain ⟨q₀, hq₀, rfl⟩ := List.mem_map.mp hq2.1
@@ -248,6 +249,9 @@ theorem LDecomp.dropPendant {H : SimpleGraph W} [DecidableRel H.Adj] {w z : W}
         exact decide_eq_true (by rw [htr]; omega)
   · simp only [pieces']
     exact (List.length_filter_le _ _).trans (by simp)
+  · intro q hq
+    obtain ⟨q₀, hq₀, rfl⟩ := List.mem_map.mp (List.mem_filter.mp hq).1
+    exact ⟨q₀, hq₀, rfl⟩
 
 /-! ### Back from `Option V` -/
 
@@ -283,7 +287,8 @@ theorem map_filterMap_id {l : List (Option V)} (h : none ∉ l) : (l.filterMap i
 /-- A decomposition of `G.map some` (on `Option V`) gives one of `G`. -/
 theorem LDecomp.ofMapSome {G : SimpleGraph V} [DecidableRel G.Adj]
     (L : LDecomp (G.map (Function.Embedding.some : V ↪ Option V))) :
-    ∃ L' : LDecomp G, L'.pieces.length = L.pieces.length := by
+    ∃ L' : LDecomp G, L'.pieces.length = L.pieces.length ∧
+      ∀ q' ∈ L'.pieces, ∃ q ∈ L.pieces, q'.2 = q.2 := by
   classical
   have hnone : ∀ q ∈ L.pieces, none ∉ q.1 := by
     intro q hq hn
@@ -321,7 +326,10 @@ theorem LDecomp.ofMapSome {G : SimpleGraph V} [DecidableRel G.Adj]
     intro q hq
     conv_lhs => rw [hback q hq]
     exact pieceEdges_map some _ _
-  refine ⟨⟨L.pieces.map back, ?_, ?_, ?_⟩, by simp⟩
+  refine ⟨⟨L.pieces.map back, ?_, ?_, ?_⟩, by simp, fun q' hq' ↦ ?_⟩
+  rotate_left 3
+  · obtain ⟨q, hq, rfl⟩ := List.mem_map.mp hq'
+    exact ⟨q, hq, rfl⟩
   · intro q' hq'
     obtain ⟨q, hq, rfl⟩ := List.mem_map.mp hq'
     have hv := L.valid q hq

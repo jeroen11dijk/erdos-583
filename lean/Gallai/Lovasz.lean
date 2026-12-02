@@ -259,11 +259,11 @@ theorem lovasz_aux : ∀ (n : ℕ) {V : Type u} [Fintype V] [DecidableEq V] (G :
         exact G.even_card_odd_degree_vertices
       obtain ⟨L', hL'⟩ := ih (pivG (pend G z) (some x)) (by omega)
       obtain ⟨L₁, hL₁⟩ := L'.reroute_piv (some x)
-      obtain ⟨L₂, hL₂⟩ := L₁.dropPendant (w := none) (z := some z) pend_adj_none
+      obtain ⟨L₂, hL₂, -⟩ := L₁.dropPendant (w := none) (z := some z) pend_adj_none
       obtain ⟨L₃, hL₃⟩ : ∃ L₃ : LDecomp (G.map (Function.Embedding.some : V ↪ Option V)),
           L₃.pieces.length ≤ L₁.pieces.length := by
         rw [← pend_deleteEdges]; exact ⟨L₂, hL₂⟩
-      obtain ⟨L, hL⟩ := L₃.ofMapSome
+      obtain ⟨L, hL, -⟩ := L₃.ofMapSome
       refine ⟨L, ?_⟩
       obtain ⟨k, hk⟩ := hσeven
       omega

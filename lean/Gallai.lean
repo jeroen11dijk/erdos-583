@@ -14,3 +14,4 @@ import Gallai.RerouteGlobal
 import Gallai.LovaszPivot
 import Gallai.LovaszPendant
 import Gallai.Lovasz
+import Gallai.LovaszPaths
