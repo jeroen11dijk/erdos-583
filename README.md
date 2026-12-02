@@ -26,13 +26,14 @@ covering every edge of `G`, and `pcNumber G` the same for paths and cycles.
 | **Lovász 1968, Theorem 1**: every graph is at most ⌊n/2⌋ paths and cycles | `lovasz`, `lovasz_sigma` | `Lovasz.lean` |
 | **Gallai for graphs with at most one even-degree vertex** | `pathNumber_le_of_one_even` | `Lovasz.lean` |
 | **Lovász 1968, Theorem 2**: with u odd and g ≥ 1 even vertices, at most u/2 + g − 1 paths; so every graph is at most n − 1 paths | `lovasz_paths`, `pathNumber_le_card_sub_one` | `LovaszPaths.lean` |
+| **Pyber 1996**: if the even-degree vertices induce a forest (every cycle has an odd-degree vertex), at most ⌊n/2⌋ paths | `pyber`, `pyber_of_cycles` | `Pyber.lean`, `PyberMain.lean` |
 
 The bound p ≤ ⌊n/2⌋ for cacti already follows from published results (cacti are 2-degenerate,
 planar and of treewidth ≤ 2). The exact formula p = odd/2 + h extends the classical tree result
 p = odd/2 by one path per hanging cycle (a cycle with exactly one vertex of degree ≥ 3). We have
 not found it in the literature, but have not yet ruled out that it is known. The pairing
 characterisation holds for every graph and is the tool behind the cactus proof. As far as we know,
-none of these, nor Lovász's theorems, have been formalised before. Where the Lean proofs differ from the papers (pieces as
+none of these, nor the theorems of Lovász and Pyber, have been formalised before. Where the Lean proofs differ from the papers (pieces as
 vertex lists, rerouting without Lovász's indexed chains, a pendant vertex where Lovász subdivides
 an edge), [`lean/ROADMAP.md`](lean/ROADMAP.md) explains why.
 

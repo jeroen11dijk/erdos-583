@@ -33,6 +33,9 @@ Paper proof followed: vault `Areas/Algorithmics/Graph theory/Proofs/Cactus theor
 | `LovaszPendant.lean` | case A helpers: drop a pendant edge; move a decomposition from `Option V` back to `V` |
 | `Lovasz.lean` | **Lovász 1968**: `lovasz` (≤ ⌊n/2⌋), `lovasz_sigma` (≤ σ/2), `pcNumber_eq_of_one_even` |
 | `LovaszPaths.lean` | **Lovász Theorem 2**: `lovasz_paths` (≤ u/2 + g − 1 paths when g ≥ 1), `pathNumber_le_card_sub_one` (≤ n − 1 paths, any graph) |
+| `PyberPrep.lean` | cycle-piece count `ncyc`, rotating a cycle to start at any vertex, list helpers |
+| `Pyber.lean` | **Pyber's Lemma 1.1** `LDecomp.pyber_chain`: in a cycle-minimal decomposition every cycle vertex has two even neighbours on the cycle |
+| `PyberMain.lean` | **Pyber 1996**: `pyber` (even vertices induce a forest → ≤ ⌊n/2⌋ paths), `pyber_of_cycles` (every cycle has an odd vertex) |
 | `Converse.lean` | **converse** (any graph): every decomposition comes from pairings with ≥ 2 breaks per cycle and ≤ 2 unpaired ends per path. `pathNumber_isLeast`: p(G) = least (unpaired ends)/2 over such pairings |
 
 ## Done: p(G) as a pairing problem (2026-12-02)
@@ -82,6 +85,31 @@ them one at a time (induction on `g`). Base `g = 1`: Theorem 1's `⌊n/2⌋ = u/
 room for a cycle. Step: recurse on `pend G z` for an even `z`, then drop the pendant
 (`dropPendant` and `ofMapSome` now also report that each piece keeps its open/closed flag).
 
+## Done: Pyber 1996, no sorry (2026-12-02)
+
+`Gallai.pyber G (hF : (G.induce {v | Even (G.degree v)}).IsAcyclic) : pathNumber G ≤ n / 2`.
+`Gallai.pyber_of_cycles`: the same, with the paper's hypothesis "every cycle of G contains a
+vertex of odd degree". Neither needs connectivity.
+
+Source: L. Pyber, "Covering the edges of a connected graph by paths", JCTB 66 (1996) 152–159,
+Theorem 0 with Lemma 1.1 and Corollary 1.2. The scan is at `~/Documents/erdos/pyber-1996.pdf`,
+gitignored. Fan 2005 (`fan-2005.pdf`) generalises it, but its proof needs more machinery.
+
+Proof as in the paper:
+- Among Lovász decompositions with ≤ ⌊n/2⌋ pieces, take one with the fewest cycles.
+- If a cycle C remains, then every x ∈ C has two even neighbours on C (`pyber_chain`). The
+  argument follows a chain of path ends from each cycle-neighbour of x. If the chain stops at an
+  odd vertex whose path avoids x, or at an even vertex off C, an exchange removes a cycle.
+- So the even vertices of C induce a graph of minimum degree ≥ 2. That graph is not acyclic
+  (Mathlib: `IsAcyclic.ncard_edgeSet_add_one_le_card`), a contradiction.
+
+Lean differences: as in Lovász, the chain is a closure under an injective `pred`, and
+disjointness comes from counting. The cycle is first rotated to start at x (`LDecomp.rotate`),
+so both of its edges at x are explicit list ends. The two exchanges are one construction: the
+opened cycle `Cs` absorbs the edge `ex` when the chain stops at an even vertex e.
+
+Not done: Fan 2005 (blocks of the E-subgraph triangle-free with max degree ≤ 3).
+
 ## Literature context (laptop-session check, 2026-12-02; not yet verified first-hand)
 - Computation to n = 11 is published: "On Computing the Path Number of a Graph" (ENTCS 2019,
   ILP) covers all graphs with ≤ 11 vertices, bipartite graphs ≤ 16, regular graphs ≤ 14. The
@@ -100,7 +128,12 @@ room for a cycle. Step: recurse on `pend G z` for an even `z`, then drop the pen
 - Beyond cacti (handover question): the transition theorem applies to every graph, so
   "find pairings with two breaks per cycle and few unpaired ends" is the general tool.
 - ~~Lovász 1968~~: done, `Lovasz.lean`, including Gallai with ≤ 1 even vertex. Theorem 2
-  done too (`LovaszPaths.lean`). Next: Pyber 1996 (even-degree vertices induce a forest).
+  done too (`LovaszPaths.lean`). ~~Pyber 1996~~: done (`PyberMain.lean`).
+- Bridge to the official statement `Erdos583.erdos_583` (google-deepmind/formal-conjectures,
+  `FormalConjectures/ErdosProblems/583.lean`): connected G → ∃ D : Finset G.Subgraph of path
+  subgraphs decomposing G with D.card ≤ ⌈n/2⌉₊. Translate `PathDecomposition` into that form so
+  our results (≤ 1 even vertex, Pyber, cacti) can be stated against it.
+- Possibly Fan 2005 (generalises Pyber).
 - Small exhaustive results (n ≤ 11 runs) are too big for `decide`. Individual
   certificates (a given graph's decomposition) can be checked by kernel computation.
 
