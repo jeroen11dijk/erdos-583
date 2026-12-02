@@ -25,7 +25,13 @@ Paper proof followed: vault `Areas/Algorithmics/Graph theory/Proofs/Cactus theor
 | `FreeBreak.lean` | free-break lemma: pair across classes of size ≤ 2, leave ≤ #s mod 2 |
 | `CactusUpper.lean` | cactus pairings, two breaks per cycle, ≤ odd + 2h unpaired ends; **upper bound, theorem, corollary** |
 | `Examples.lean` | sanity: the triangle is a cycle set; the 5-vertex path has p = 1 |
-| `PathsCycles.lean` | paths-and-cycles decompositions, `pcNumber ≤ pathNumber`, `odd/2 ≤ pcNumber`, sharpness of Lovász with ≤ 1 even vertex (Lovász's upper bound itself: not yet) |
+| `PathsCycles.lean` | paths-and-cycles decompositions, `pcNumber ≤ pathNumber`, `odd/2 ≤ pcNumber`, sharpness of Lovász with ≤ 1 even vertex, `sigma`, base case |
+| `ListPieces.lean` | pieces as vertex lists (`LDecomp`), conversion to `PCDecomposition` via `Walk.ofSupport`; odd vertices are path ends |
+| `Reroute.lean` | Lovász rerouting, one piece (`newOpen`: reverse the part before/after `x`, or extend/close at `x`) |
+| `RerouteGlobal.lean` | **rerouting lemma** `LDecomp.reroute` (H' = closure under "vertex before x", counting for disjointness) |
+| `LovaszPivot.lean` | delete the edges from `x` to its even neighbours: degrees, `|E|`, `σ` |
+| `LovaszPendant.lean` | case A helpers: drop a pendant edge; move a decomposition from `Option V` back to `V` |
+| `Lovasz.lean` | **Lovász 1968**: `lovasz` (≤ ⌊n/2⌋), `lovasz_sigma` (≤ σ/2), `pcNumber_eq_of_one_even` |
 | `Converse.lean` | **converse** (any graph): every decomposition comes from pairings with ≥ 2 breaks per cycle and ≤ 2 unpaired ends per path. `pathNumber_isLeast`: p(G) = least (unpaired ends)/2 over such pairings |
 
 ## Done: p(G) as a pairing problem (2026-12-02)
@@ -43,34 +49,32 @@ Design notes:
   no route-following and no auxiliary graph.
 - In Lean the lower bound needs no "not a single cycle" condition.
 
-## In progress: Lovász 1968 (≤ ⌊n/2⌋ paths and cycles)
+## Done: Lovász 1968, no sorry (2026-12-02)
 
-`PathsCycles.lean` (2026-12-02, no sorry): `PCDecomposition`, `pcNumber`,
-`pcNumber_le_pathNumber`, `card_odd_div_two_le_pcNumber` (cycles have no ends), and
-`half_le_pcNumber`: with at most one even vertex, `⌊n/2⌋ ≤ pcNumber`, so the bound is sharp.
+`Gallai.lovasz G : pcNumber G ≤ Fintype.card V / 2`: every graph splits into at most ⌊n/2⌋
+paths and cycles. Stronger: `lovasz_sigma` (≤ σ/2, σ = non-isolated vertices).
+`pcNumber_eq_of_one_even`: with at most one even vertex, exactly ⌊n/2⌋.
+`pathNumber_le_of_one_even`: **Gallai holds for every graph with at most one even vertex**
+(connected or not): no room for cycles, so the pieces are all paths.
 
-Also done: `sigma` (non-isolated vertices), `pathNumber_le_card_edges`, and the **base case**
-`pcNumber_le_of_lambda_nonpos` (`2|E| ≤ σ` → `pcNumber ≤ σ/2`).
+Source: Lovász, "On covering of graphs", Tihany 1966 / Academic Press 1968, Theorem 1,
+pp. 231–234. The scan is at `~/Documents/erdos/lovasz-1968-covering.pdf`, gitignored because
+it is copyrighted. Paper proof: vault `Proofs/Lovász paths and cycles.md`.
 
-**Source found** (2026-12-02): Lovász, "On covering of graphs", Tihany 1966 / Academic Press
-1968, Theorem 1, pp. 231–234. The scan is at `~/Documents/erdos/lovasz-1968-covering.pdf`,
-gitignored because it is copyrighted. Paper proof with two clarifications: vault
-`Proofs/Lovász paths and cycles.md`.
+Differences from the paper (all simplifications for Lean):
+- **Pieces as vertex lists** (`LDecomp`), converted to walks only once at the end. Cutting and
+  re-gluing paths is list surgery.
+- **Rerouting without chains.** Lovász indexes chains `a_{i,μ}` and proves them distinct. Here
+  `H'` is the closure of the removed neighbours under `pred` ("vertex just before x"). Only
+  injectivity of `pred` is needed, never termination. Disjointness of the new pieces follows
+  from counting: a covering edge list of length |E| has no repeats.
+- **Case A by a pendant, not a subdivision.** Lovász subdivides `xz` by `y` and later contracts.
+  We hang `none — some z` on `Option V`; pivoting at `x` then deletes exactly `xz`, so the
+  induction runs on the same graph `G − xz + zy`. Afterwards we only drop the pendant edge from
+  the path that ends there.
+- Induction on `λ = 2|E| − σ` over all vertex types in one universe (case A changes the type).
 
-Plan for the rest (prove `pcNumber G ≤ sigma G / 2` by strong induction on `2|E| − σ`):
-1. **Rerouting lemma (the core).** `G₁`, a vertex `x`, `R` = the even neighbours of `x`,
-   `G' = G₁ − {ax : a ∈ R}`. If every neighbour of `x` is odd in `G'`, any decomposition of `G'`
-   gives one of `G₁` of the same size. Proof by Lovász's chains `a_{i,μ}` (a choice `U(a)` of a
-   path starting at each neighbour, injectivity, then the four cases (1)–(4)). Possible
-   simplification to try first: insert the removed edges one at a time, each step following
-   one chain. That would avoid indexing all chains at once.
-2. **Case B** (a non-isolated even vertex `y`, `x ~ y`): `λ(G') < λ(G)`, `σ(G') ≤ σ(G)`, apply 1.
-3. **Case A** (all non-isolated vertices odd, some `deg x ≥ 3`): subdivide `xz` by a new vertex
-   (graph on `Option V`, so the induction must quantify over vertex types). Apply 1 with
-   `R = {y}`. Contract back: by counting ends, `y` is not a path end. This is fiddly walk surgery.
-4. Assemble: `pcNumber G ≤ sigma G / 2 ≤ n / 2`. Corollaries: Gallai holds with ≤ 1 even
-   vertex (with `half_le_pcNumber`: `pcNumber = ⌊n/2⌋` there), and Theorem 2
-   (`u/2 + g − 1` paths).
+Not done yet: Lovász's Theorem 2 (`u/2 + g − 1` paths when `g ≥ 1`).
 
 ## Next ideas
 - ~~Converse of the transition theorem~~: done, `Converse.lean`.
@@ -78,7 +82,9 @@ Plan for the rest (prove `pcNumber G ≤ sigma G / 2` by strong induction on `2|
   prove its equivalence with the pairing form as a one-liner from `pathNumber_isLeast`.
 - Beyond cacti (handover question): the transition theorem applies to every graph, so
   "find pairings with two breaks per cycle and few unpaired ends" is the general tool.
-- Lovász 1968 (decomposition into ⌊n/2⌋ paths and cycles), the root of the literature.
+- ~~Lovász 1968~~: done, `Lovasz.lean`, including Gallai with ≤ 1 even vertex. Natural
+  follow-ups: Theorem 2 (`u/2 + g − 1` paths, so `p ≤ n − 1` for every graph); then
+  Pyber 1996 (even-degree vertices induce a forest).
 - Small exhaustive results (n ≤ 11 runs) are too big for `decide`. Individual
   certificates (a given graph's decomposition) can be checked by kernel computation.
 

@@ -287,4 +287,28 @@ theorem pcNumber_eq_of_one_even {V : Type u} [Fintype V] [DecidableEq V] (G : Si
     pcNumber G = Fintype.card V / 2 :=
   le_antisymm (lovasz G) (half_le_pcNumber h)
 
+/-- **Gallai's conjecture for graphs with at most one even vertex** (Lovász): such a graph,
+connected or not, splits into at most `⌊n/2⌋` paths. In an optimal Lovász decomposition every
+odd vertex needs a path end, which already uses up all `⌊n/2⌋` pieces, so there is no cycle. -/
+theorem pathNumber_le_of_one_even {V : Type u} [Fintype V] [DecidableEq V] (G : SimpleGraph V)
+    [DecidableRel G.Adj] (h : #({v | Even (G.degree v)} : Finset V) ≤ 1) :
+    pathNumber G ≤ Fintype.card V / 2 := by
+  obtain ⟨D, hD⟩ := pcNumber_spec (G := G)
+  have hl := lovasz G
+  have hodd := D.card_odd_le
+  have hsplit : #({v | Even (G.degree v)} : Finset V) + oddCount G = Fintype.card V := by
+    rw [oddCount, ← card_univ, ← card_filter_add_card_filter_not
+      (s := univ) (p := fun v ↦ Even (G.degree v))]
+    congr 2
+    ext v; simp [Nat.not_even_iff_odd]
+  obtain ⟨k, hk⟩ := G.even_card_odd_degree_vertices
+  have hk' : oddCount G = k + k := hk
+  simp only [PCDecomposition.size] at hD
+  have hc : D.cycles = [] := by
+    rw [← List.length_eq_zero_iff]
+    omega
+  let P : PathDecomposition G :=
+    ⟨D.paths, by simpa [hc] using D.nodup, fun e he ↦ (D.covers e he).resolve_right (by simp [hc])⟩
+  exact (Gallai.pathNumber_le P).trans (by show D.paths.length ≤ _; omega)
+
 end Gallai
