@@ -25,6 +25,7 @@ Paper proof followed: vault `Areas/Algorithmics/Graph theory/Proofs/Cactus theor
 | `FreeBreak.lean` | free-break lemma: pair across classes of size ≤ 2, leave ≤ #s mod 2 |
 | `CactusUpper.lean` | cactus pairings, two breaks per cycle, ≤ odd + 2h unpaired ends; **upper bound, theorem, corollary** |
 | `Examples.lean` | sanity: the triangle is a cycle set; the 5-vertex path has p = 1 |
+| `PathsCycles.lean` | paths-and-cycles decompositions, `pcNumber ≤ pathNumber`, `odd/2 ≤ pcNumber`, sharpness of Lovász with ≤ 1 even vertex (Lovász's upper bound itself: not yet) |
 | `Converse.lean` | **converse** (any graph): every decomposition comes from pairings with ≥ 2 breaks per cycle and ≤ 2 unpaired ends per path. `pathNumber_isLeast`: p(G) = least (unpaired ends)/2 over such pairings |
 
 ## Done: p(G) as a pairing problem (2026-12-02)
@@ -41,6 +42,24 @@ Design notes:
   (delete an edge at an unpaired end, recurse, reattach). This replaced the split-graph plan:
   no route-following and no auxiliary graph.
 - In Lean the lower bound needs no "not a single cycle" condition.
+
+## In progress: Lovász 1968 (≤ ⌊n/2⌋ paths and cycles)
+
+`PathsCycles.lean` (2026-12-02, no sorry): `PCDecomposition`, `pcNumber`,
+`pcNumber_le_pathNumber`, `card_odd_div_two_le_pcNumber` (cycles have no ends), and
+`half_le_pcNumber`: with at most one even vertex, `⌊n/2⌋ ≤ pcNumber`, so the bound is sharp.
+
+**Blocker: no source for the proof.** The original (Lovász, "On covering of graphs", Theory
+of Graphs, Tihany 1966, Academic Press 1968, pp. 231–236) is not online. Every paper found only
+cites the statement. The dml.cz "Remark on a paper of Lovász" (Chvátal 1968) concerns a
+*different* Lovász theorem (vertex partitions with bounded degree). Options:
+1. Get the proof from a library copy, or from Bollobás, *Extremal Graph Theory* (1978),
+   which, as far as I remember, reproduces it. Not verified.
+2. Reconstruct a proof ourselves. Lean will check it either way. Promising handle: delete a
+   vertex `x` and reattach each edge `xv` to a path ending at `v` (a path with both ends at
+   neighbours closes into a cycle through `x`). This is free for neighbours that are even in
+   `G` (odd in `G − x`, so they carry an end). The hard part is odd neighbours, which needs a
+   stronger induction hypothesis about where path ends sit.
 
 ## Next ideas
 - ~~Converse of the transition theorem~~: done, `Converse.lean`.

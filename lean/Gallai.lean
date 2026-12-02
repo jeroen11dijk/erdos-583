@@ -7,3 +7,4 @@ import Gallai.FreeBreak
 import Gallai.CactusUpper
 import Gallai.Examples
 import Gallai.Converse
+import Gallai.PathsCycles
