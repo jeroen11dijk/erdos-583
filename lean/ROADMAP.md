@@ -32,6 +32,7 @@ Paper proof followed: vault `Areas/Algorithmics/Graph theory/Proofs/Cactus theor
 | `LovaszPivot.lean` | delete the edges from `x` to its even neighbours: degrees, `|E|`, `σ` |
 | `LovaszPendant.lean` | case A helpers: drop a pendant edge; move a decomposition from `Option V` back to `V` |
 | `Lovasz.lean` | **Lovász 1968**: `lovasz` (≤ ⌊n/2⌋), `lovasz_sigma` (≤ σ/2), `pcNumber_eq_of_one_even` |
+| `LovaszPaths.lean` | **Lovász Theorem 2**: `lovasz_paths` (≤ u/2 + g − 1 paths when g ≥ 1), `pathNumber_le_card_sub_one` (≤ n − 1 paths, any graph) |
 | `Converse.lean` | **converse** (any graph): every decomposition comes from pairings with ≥ 2 breaks per cycle and ≤ 2 unpaired ends per path. `pathNumber_isLeast`: p(G) = least (unpaired ends)/2 over such pairings |
 
 ## Done: p(G) as a pairing problem (2026-12-02)
@@ -74,7 +75,23 @@ Differences from the paper (all simplifications for Lean):
   the path that ends there.
 - Induction on `λ = 2|E| − σ` over all vertex types in one universe (case A changes the type).
 
-Not done yet: Lovász's Theorem 2 (`u/2 + g − 1` paths when `g ≥ 1`).
+**Theorem 2, also done (2026-12-02, `LovaszPaths.lean`):** `lovasz_paths`: with `u` odd and
+`g ≥ 1` even vertices, at most `u/2 + g − 1` paths. `pathNumber_le_card_sub_one`: every graph
+is at most `n − 1` paths. Lovász hangs pendants on all but one even vertex at once. Here we hang
+them one at a time (induction on `g`). Base `g = 1`: Theorem 1's `⌊n/2⌋ = u/2` pieces leave no
+room for a cycle. Step: recurse on `pend G z` for an even `z`, then drop the pendant
+(`dropPendant` and `ofMapSome` now also report that each piece keeps its open/closed flag).
+
+## Literature context (laptop-session check, 2026-12-02; not yet verified first-hand)
+- Computation to n = 11 is published: "On Computing the Path Number of a Graph" (ENTCS 2019,
+  ILP) covers all graphs with ≤ 11 vertices, bipartite graphs ≤ 16, regular graphs ≤ 14. The
+  ⌈n/2⌉ form to n = 11 is also on the Erdős #583 forum (Aug 2026) and in
+  github.com/Darrenus/erdos583-gallai (n = 12 running). Possibly new on our side: the ⌊n/2⌋ /
+  semi-clique form and the Eulerian n = 12/13 runs.
+- Zhang–Liu–Hong, arXiv:2611.21673: ⌊n/2⌋ for connected K5-minor-free graphs except K3 and
+  K5 − e. With Bonamy–Perrett (max degree ≤ 5), any counterexample has a K5 minor and a vertex of
+  degree ≥ 6.
+- No Lean formalisation of Lovász 1968 was found.
 
 ## Next ideas
 - ~~Converse of the transition theorem~~: done, `Converse.lean`.
@@ -82,9 +99,8 @@ Not done yet: Lovász's Theorem 2 (`u/2 + g − 1` paths when `g ≥ 1`).
   prove its equivalence with the pairing form as a one-liner from `pathNumber_isLeast`.
 - Beyond cacti (handover question): the transition theorem applies to every graph, so
   "find pairings with two breaks per cycle and few unpaired ends" is the general tool.
-- ~~Lovász 1968~~: done, `Lovasz.lean`, including Gallai with ≤ 1 even vertex. Natural
-  follow-ups: Theorem 2 (`u/2 + g − 1` paths, so `p ≤ n − 1` for every graph); then
-  Pyber 1996 (even-degree vertices induce a forest).
+- ~~Lovász 1968~~: done, `Lovasz.lean`, including Gallai with ≤ 1 even vertex. Theorem 2
+  done too (`LovaszPaths.lean`). Next: Pyber 1996 (even-degree vertices induce a forest).
 - Small exhaustive results (n ≤ 11 runs) are too big for `decide`. Individual
   certificates (a given graph's decomposition) can be checked by kernel computation.
 
