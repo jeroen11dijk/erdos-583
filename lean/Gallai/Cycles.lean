@@ -71,6 +71,28 @@ theorem mem_support_of_mem_edge {u v x : V} {p : G.Walk u v} {e : Sym2 V} (he : 
     (hx : x ∈ e) : x ∈ p.support :=
   Walk.mem_support_iff_exists_mem_edges.mpr (Or.inr ⟨e, he, hx⟩)
 
+/-- A cycle meets any vertex in at most two edges. -/
+theorem _root_.SimpleGraph.Walk.IsCycle.countP_le_two {u : V} {c : G.Walk u u} (hc : c.IsCycle)
+    (v : V) : c.edges.countP (fun e ↦ v ∈ e) ≤ 2 := by
+  by_cases hv : v ∈ c.support
+  · have hperm := (c.rotate_edges v hv).perm
+    rw [← hperm.countP_eq]
+    have hc' : (c.rotate v hv).IsCycle := (Walk.isCycle_rotate hv).mpr hc
+    generalize c.rotate v hv = c' at hc'
+    cases c' with
+    | nil => exact absurd hc' Walk.IsCycle.not_of_nil
+    | cons h p =>
+      have hp := ((Walk.cons_isCycle_iff p h).mp hc').1
+      have := hp.countP_le_end v
+      rw [if_pos rfl] at this
+      rw [Walk.edges_cons, List.countP_cons]
+      split_ifs <;> omega
+  · have : c.edges.countP (fun e ↦ v ∈ e) = 0 := by
+      rw [List.countP_eq_zero]
+      intro e he hve
+      exact hv (mem_support_of_mem_edge he (by simpa using hve))
+    omega
+
 /-- On a path, a vertex of a cycle contained in the path meets at least two path edges. -/
 theorem two_le_countP_of_cycle_subset {a b u y : V} {p : G.Walk a b} (hp : p.IsPath)
     {c : G.Walk u u} (hc : c.IsCycle) (hsub : ∀ e ∈ c.edges, e ∈ p.edges) (hy : y ∈ c.support) :

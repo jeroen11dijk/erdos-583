@@ -20,29 +20,6 @@ open SimpleGraph Finset
 
 variable {V : Type*} [Fintype V] [DecidableEq V] {G : SimpleGraph V} [DecidableRel G.Adj]
 
-/-! ### Cycles meet a vertex in at most two edges -/
-
-theorem _root_.SimpleGraph.Walk.IsCycle.countP_le_two {u : V} {c : G.Walk u u} (hc : c.IsCycle)
-    (v : V) : c.edges.countP (fun e ↦ v ∈ e) ≤ 2 := by
-  by_cases hv : v ∈ c.support
-  · have hperm := (c.rotate_edges v hv).perm
-    rw [← hperm.countP_eq]
-    have hc' : (c.rotate v hv).IsCycle := (Walk.isCycle_rotate hv).mpr hc
-    generalize c.rotate v hv = c' at hc'
-    cases c' with
-    | nil => exact absurd hc' Walk.IsCycle.not_of_nil
-    | cons h p =>
-      have hp := ((Walk.cons_isCycle_iff p h).mp hc').1
-      have := hp.countP_le_end v
-      rw [if_pos rfl] at this
-      rw [Walk.edges_cons, List.countP_cons]
-      split_ifs <;> omega
-  · have : c.edges.countP (fun e ↦ v ∈ e) = 0 := by
-      rw [List.countP_eq_zero]
-      intro e he hve
-      exact hv (mem_support_of_mem_edge he (by simpa using hve))
-    omega
-
 /-! ### Classes: the cycle an edge lies on -/
 
 /-- The class of an edge: its cycle (in a cactus there is at most one), or itself if it lies on
