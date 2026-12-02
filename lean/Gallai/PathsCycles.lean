@@ -163,4 +163,39 @@ theorem half_le_pcNumber (h : #({v | Even (G.degree v)} : Finset V) ≤ 1) :
   obtain ⟨k, hk⟩ := heven
   omega
 
+/-! ### Lovász's induction: setting and base case
+
+Paper: vault `Proofs/Lovász paths and cycles.md`. Claim: `pcNumber G ≤ σ(G) / 2` with `σ` the
+number of non-isolated vertices, by induction on `λ(G) = 2|E| − σ(G)`. -/
+
+variable (G) in
+/-- `σ(G)`: the number of non-isolated vertices. -/
+def sigma : ℕ := #{v | G.degree v ≠ 0}
+
+theorem sigma_le_card : sigma G ≤ Fintype.card V := card_le_univ _
+
+/-- Every edge on its own: a path decomposition with `|E|` paths. -/
+theorem exists_decomposition_card_edges :
+    ∃ D : PathDecomposition G, D.paths.length = #G.edgeFinset := by
+  choose f hf using fun e : G.edgeSet ↦ exists_single e.1 e.2
+  refine ⟨⟨(univ : Finset G.edgeSet).toList.map f, ?_, ?_⟩, ?_⟩
+  · have : ((univ : Finset G.edgeSet).toList.map f).flatMap (fun P ↦ P.walk.edges) =
+        (univ : Finset G.edgeSet).toList.map Subtype.val := by
+      simp [List.flatMap_map, hf]
+    rw [this]
+    exact (nodup_toList _).map Subtype.val_injective
+  · intro e he
+    exact ⟨f ⟨e, he⟩, List.mem_map.mpr ⟨⟨e, he⟩, by simp, rfl⟩, by simp [hf]⟩
+  · simp [edgeFinset_card]
+
+theorem pathNumber_le_card_edges : pathNumber G ≤ #G.edgeFinset := by
+  obtain ⟨D, hD⟩ := exists_decomposition_card_edges (G := G)
+  exact hD ▸ pathNumber_le D
+
+/-- **Base case** (`λ ≤ 0`): then `G` is a matching, one path per edge. -/
+theorem pcNumber_le_of_lambda_nonpos (h : 2 * #G.edgeFinset ≤ sigma G) :
+    pcNumber G ≤ sigma G / 2 := by
+  have := (pcNumber_le_pathNumber (G := G)).trans (pathNumber_le_card_edges (G := G))
+  omega
+
 end Gallai

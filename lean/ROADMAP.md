@@ -49,17 +49,28 @@ Design notes:
 `pcNumber_le_pathNumber`, `card_odd_div_two_le_pcNumber` (cycles have no ends), and
 `half_le_pcNumber`: with at most one even vertex, `⌊n/2⌋ ≤ pcNumber`, so the bound is sharp.
 
-**Blocker: no source for the proof.** The original (Lovász, "On covering of graphs", Theory
-of Graphs, Tihany 1966, Academic Press 1968, pp. 231–236) is not online. Every paper found only
-cites the statement. The dml.cz "Remark on a paper of Lovász" (Chvátal 1968) concerns a
-*different* Lovász theorem (vertex partitions with bounded degree). Options:
-1. Get the proof from a library copy, or from Bollobás, *Extremal Graph Theory* (1978),
-   which, as far as I remember, reproduces it. Not verified.
-2. Reconstruct a proof ourselves. Lean will check it either way. Promising handle: delete a
-   vertex `x` and reattach each edge `xv` to a path ending at `v` (a path with both ends at
-   neighbours closes into a cycle through `x`). This is free for neighbours that are even in
-   `G` (odd in `G − x`, so they carry an end). The hard part is odd neighbours, which needs a
-   stronger induction hypothesis about where path ends sit.
+Also done: `sigma` (non-isolated vertices), `pathNumber_le_card_edges`, and the **base case**
+`pcNumber_le_of_lambda_nonpos` (`2|E| ≤ σ` → `pcNumber ≤ σ/2`).
+
+**Source found** (2026-12-02): Lovász, "On covering of graphs", Tihany 1966 / Academic Press
+1968, Theorem 1, pp. 231–234. The scan is at `~/Documents/erdos/lovasz-1968-covering.pdf`,
+gitignored because it is copyrighted. Paper proof with two clarifications: vault
+`Proofs/Lovász paths and cycles.md`.
+
+Plan for the rest (prove `pcNumber G ≤ sigma G / 2` by strong induction on `2|E| − σ`):
+1. **Rerouting lemma (the core).** `G₁`, a vertex `x`, `R` = the even neighbours of `x`,
+   `G' = G₁ − {ax : a ∈ R}`. If every neighbour of `x` is odd in `G'`, any decomposition of `G'`
+   gives one of `G₁` of the same size. Proof by Lovász's chains `a_{i,μ}` (a choice `U(a)` of a
+   path starting at each neighbour, injectivity, then the four cases (1)–(4)). Possible
+   simplification to try first: insert the removed edges one at a time, each step following
+   one chain. That would avoid indexing all chains at once.
+2. **Case B** (a non-isolated even vertex `y`, `x ~ y`): `λ(G') < λ(G)`, `σ(G') ≤ σ(G)`, apply 1.
+3. **Case A** (all non-isolated vertices odd, some `deg x ≥ 3`): subdivide `xz` by a new vertex
+   (graph on `Option V`, so the induction must quantify over vertex types). Apply 1 with
+   `R = {y}`. Contract back: by counting ends, `y` is not a path end. This is fiddly walk surgery.
+4. Assemble: `pcNumber G ≤ sigma G / 2 ≤ n / 2`. Corollaries: Gallai holds with ≤ 1 even
+   vertex (with `half_le_pcNumber`: `pcNumber = ⌊n/2⌋` there), and Theorem 2
+   (`u/2 + g − 1` paths).
 
 ## Next ideas
 - ~~Converse of the transition theorem~~: done, `Converse.lean`.

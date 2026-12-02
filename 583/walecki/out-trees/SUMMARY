@@ -1,0 +1,77 @@
+all trees k=2 graphs=1 none=0
+all trees k=3 graphs=2 none=0
+all trees k=4 graphs=3 none=0
+all trees k=5 graphs=6 none=0
+all trees k=6 graphs=11 none=0
+all trees k=7 graphs=23 none=0
+all trees k=8 graphs=47 none=0
+all trees k=9 graphs=106 none=0
+all trees k=10 graphs=235 none=0
+all trees k=11 graphs=551 none=0
+all trees k=12 graphs=1301 none=0
+all trees k=13 graphs=3159 none=0
+all trees k=14 graphs=7741 none=0
+all trees k=15 graphs=19320 none=0
+all trees k=16 graphs=48629 none=0
+all trees k=17 graphs=123867 none=0
+all trees k=18 graphs=317955 none=0
+all trees k=19 graphs=823065 none=0
+all trees k=20 graphs=2144505 none=0
+family k trees greedy_rate_mean min_rate local NONE
+binary 20 20 0.703 0.595 0 0
+binary 50 20 0.641 0.510 0 0
+binary 100 20 0.615 0.460 0 0
+binary 200 20 0.602 0.420 0 0
+binary 500 20 0.597 0.410 0 0
+binary 1000 20 0.585 0.455 0 0
+binary 2000 20 0.582 0.465 0 0
+caterpillar 20 20 0.600 0.475 0 0
+caterpillar 50 20 0.457 0.225 0 0
+caterpillar 100 20 0.457 0.295 0 0
+caterpillar 200 20 0.408 0.165 0 0
+caterpillar 500 20 0.393 0.280 0 0
+caterpillar 1000 20 0.373 0.155 0 0
+caterpillar 2000 20 0.389 0.080 0 0
+doublestar 20 20 0.610 0.555 0 0
+doublestar 50 20 0.383 0.315 0 0
+doublestar 100 20 0.265 0.190 0 0
+doublestar 200 20 0.247 0.190 0 0
+doublestar 500 20 0.255 0.195 0 0
+doublestar 1000 20 0.243 0.195 0 0
+doublestar 2000 20 0.251 0.195 0 0
+hubs 20 20 0.571 0.410 0 0
+hubs 50 20 0.174 0.075 0 0
+hubs 100 20 0.030 0.005 0 0
+hubs 200 20 0.001 0.000 18 0
+hubs 500 20 0.000 0.000 20 0
+hubs 1000 20 0.000 0.000 20 0
+hubs 2000 20 0.000 0.000 20 0
+path 20 20 0.744 0.690 0 0
+path 50 20 0.686 0.635 0 0
+path 100 20 0.667 0.610 0 0
+path 200 20 0.648 0.595 0 0
+path 500 20 0.643 0.580 0 0
+path 1000 20 0.635 0.590 0 0
+path 2000 20 0.642 0.590 0 0
+prufer 20 20 0.693 0.570 0 0
+prufer 50 20 0.616 0.440 0 0
+prufer 100 20 0.639 0.575 0 0
+prufer 200 20 0.617 0.445 0 0
+prufer 500 20 0.607 0.445 0 0
+prufer 1000 20 0.579 0.375 0 0
+prufer 2000 20 0.554 0.380 0 0
+recursive 20 20 0.708 0.605 0 0
+recursive 50 20 0.645 0.480 0 0
+recursive 100 20 0.624 0.515 0 0
+recursive 200 20 0.591 0.245 0 0
+recursive 500 20 0.602 0.500 0 0
+recursive 1000 20 0.572 0.370 0 0
+recursive 2000 20 0.589 0.420 0 0
+spider 20 20 0.728 0.680 0 0
+spider 50 20 0.693 0.630 0 0
+spider 100 20 0.659 0.580 0 0
+spider 200 20 0.642 0.580 0 0
+spider 500 20 0.649 0.595 0 0
+spider 1000 20 0.636 0.570 0 0
+spider 2000 20 0.631 0.555 0 0
+done
