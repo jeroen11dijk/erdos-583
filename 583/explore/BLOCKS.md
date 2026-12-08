@@ -60,6 +60,28 @@ equals the exact p(G) for **all 4,796** outerplanar graphs with n ≤ 9.
   0, a cycle with ≥ 2 cut vertices costs 0 (two root-to-root paths), a hanging cycle costs 1, and
   the penalties can always be made 0.
 
+## Update (same day): proved in Lean, and what the penalties need
+
+- **The gluing lemma is proved** in pairing form: `Gallai.Glue.pathNumber_glue` in
+  `lean/Gallai/Glue.lean`, no sorry. Every cycle of `B ⊔ R` lies in one side; pairings split and
+  glue, and p(B ⊔ R) = least (free(B) + free(R) − 2 min(t_B, t_R)) / 2.
+- **Local demand/capacity test** (`local_condition.py`). For a block B at cut vertex v, let D and
+  C be the least and greatest number of ends at v over B's minimum-cost end vectors. Condition:
+  at every v, each block's D ≤ the other blocks' C summed, + [deg v odd].
+  - Necessary: it never fails on a tight graph (4,423 tight, all satisfy it).
+  - Not sufficient: 29 of the 373 non-tight graphs satisfy it. Example `G?B@l[`: a block of two
+    triangles 5-6-7 with ears 5-0-7 and 6-2-7, pendant edges at 5 and 6. Its minimum-cost vectors
+    at (5, 6) are (1,3), (3,1), (3,3): either root alone can take 1 end, but not both at once.
+  So an exact zero-penalty criterion has to look at a block's end vectors jointly, not root by
+  root. For blocks whose minimum-cost set is a product over the roots, the local condition is
+  exact.
+- **Cut-vertex reduction: known.** With the gluing lemma, hanging one or two pendant edges at v
+  on each side shows that a smallest counterexample to the ⌊n/2⌋ form has no cut vertex
+  splitting it into two sides with ≥ 3 vertices (≥ 4 for the side whose parity needs it).
+  This is the leaf trick used by Zhang–Liu–Hong (arXiv:2611.21673) and, in a similar form, by
+  Anto–Basavaraju (2-degenerate graphs). Worth formalizing as a corollary of
+  `pathNumber_glue`, but it is not new.
+
 ## Next
 
 1. Profiles of the families from the handover (diamonds, fans, more generally 2-connected
