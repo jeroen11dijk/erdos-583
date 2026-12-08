@@ -105,6 +105,21 @@ Gallai directly, "the bound is met with t ≤ 2 ends at an even root, t = 1 at a
 false: K7 minus a K_{1,3}, rooted at its degree-3 vertex, needs t = 3 (the other exceptions at
 n ≤ 7 are odd semi-cliques).
 
+## Update: exactly when a cut vertex costs nothing extra (proved)
+
+Rooted profiles are non-increasing: x(t + 2) ≤ x(t) (in pairing form: unpair one pair at v; no
+other vertex changes and breaks only increase). So x(t) = c_v for every t from the **demand**
+D_v (least t reaching the cost) up to deg v. At one cut vertex, with ε = [deg_G v odd]:
+
+    p(B ∪ R) = odd/2 + c_v(B) + c_v(R)   ⟺   D_v(B) ≤ deg_R v + ε  and  D_v(R) ≤ deg_B v + ε.
+
+`cut_exact.py`: agrees on all 9,928 cut-vertex splits of the outerplanar graphs with n ≤ 9, and
+no profile increases. Lean: `Gallai.Sep.pathNumber_eq_iff` (`lean/Gallai/CutExact.lean`).
+Examples: a hanging cycle has D = 2 at its root, so it is free exactly when the rest has degree
+≥ 2 at v (or ≥ 1 with v odd); the diamond rooted at a degree-3 vertex has D = 1, always free.
+For several cut vertices the demands of one block are coupled across its roots (`G?B@l[`), so
+the multi-vertex version needs joint demand sets, not one number per root.
+
 ## Next
 
 1. Profiles of the families from the handover (diamonds, fans, more generally 2-connected

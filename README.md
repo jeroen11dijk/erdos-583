@@ -31,6 +31,7 @@ covering every edge of `G`, and `pcNumber G` the same for paths and cycles.
 | **Gluing at a cut vertex**: if G = B ∪ R with B ∩ R = {v}, p(G) is the least combined count over pairings of B and R, ends at v joined across | `Glue.pathNumber_glue` | `Glue.lean` |
 | **Block lower bound at a cut vertex**: p(B ∪ R) ≥ odd/2 + c<sub>v</sub>(B) + c<sub>v</sub>(R), with c the rooted cost of a side | `Sep.pathNumber_ge`, `pathNumber_eq_rootedCost` | `BlockBound.lean` |
 | **Pendant leaves at a vertex**: L ≥ deg v leaves at v give p = ⌈(oi + L)/2⌉ + c<sub>v</sub>(B) exactly | `pathNumber_leaves` | `Leaves.lean` |
+| **Exactness at a cut vertex**: the bound above is attained iff each side's demand at v (fewest ends there at least cost) is at most the other side's degree at v, plus 1 if v is odd | `Sep.pathNumber_eq_iff` | `CutExact.lean` |
 
 The bound p ≤ ⌊n/2⌋ for cacti already follows from published results (cacti are 2-degenerate,
 planar and of treewidth ≤ 2). The exact formula p = odd/2 + h extends the classical tree result

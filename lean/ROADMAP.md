@@ -76,6 +76,12 @@ of `t_B`. Lower bound: `pathNumber_glue` and parity (`freeCount_even`, `freeCoun
 star has no cycles (`IsStar.twoBreaks`, via `IsCycle.getVert_injOn`). This makes the rooted
 bound of `583/explore/rooted_gallai.py` the `⌊n/2⌋` form for `B` plus leaves.
 
+`CutExact.lean`: `Sep.pathNumber_eq_iff`. The block lower bound at one cut vertex is attained
+iff `D_v(B) ≤ deg_R v + ε` and `D_v(R) ≤ deg_B v + ε` (`ε = [deg v odd]`), where `demand H v` is
+the least number of free ends at `v` over pairings reaching `c_v(H)`. Tool:
+`Transitions.unpair` / `exists_raise` (unpairing at `v` raises the ends there by 2, keeps two
+breaks, changes nothing elsewhere). Also `Sep.oddCount_sup`, `Sep.degree_at`.
+
 `Official.lean`: `pathNumber_le_two_of_cycle` (one edge plus the rest) and
 `erdos_583_of_cactus'`, the official form for every cactus, a single cycle included.
 
