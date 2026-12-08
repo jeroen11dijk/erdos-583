@@ -27,7 +27,9 @@ covering every edge of `G`, and `pcNumber G` the same for paths and cycles.
 | **Gallai for graphs with at most one even-degree vertex** | `pathNumber_le_of_one_even` | `Lovasz.lean` |
 | **Lovász 1968, Theorem 2**: with u odd and g ≥ 1 even vertices, at most u/2 + g − 1 paths; so every graph is at most n − 1 paths | `lovasz_paths`, `pathNumber_le_card_sub_one` | `LovaszPaths.lean` |
 | **Pyber 1996**: if the even-degree vertices induce a forest (every cycle has an odd-degree vertex), at most ⌊n/2⌋ paths | `pyber`, `pyber_of_cycles` | `Pyber.lean`, `PyberMain.lean` |
-| **Bridge to the official statement** `Erdos583.erdos_583` of formal-conjectures: its conclusion with bound k holds iff p(G) ≤ k, so the official statement is equivalent to Gallai's conjecture about p(G) and to the pairing form. The results above are restated in the official form | `hasPathDecomp_iff`, `statement_iff`, `gallaiConjecture_iff_pairings`, `erdos_583_of_one_even`, `erdos_583_of_pyber`, `erdos_583_of_cactus` | `Official.lean` |
+| **Bridge to the official statement** `Erdos583.erdos_583` of formal-conjectures: its conclusion with bound k holds iff p(G) ≤ k, so the official statement is equivalent to Gallai's conjecture about p(G) and to the pairing form. The results above are restated in the official form, cacti including a single cycle | `hasPathDecomp_iff`, `statement_iff`, `gallaiConjecture_iff_pairings`, `erdos_583_of_one_even`, `erdos_583_of_pyber`, `erdos_583_of_cactus'` | `Official.lean` |
+| **Gluing at a cut vertex**: if G = B ∪ R with B ∩ R = {v}, p(G) is the least combined count over pairings of B and R, ends at v joined across | `Glue.pathNumber_glue` | `Glue.lean` |
+| **Block lower bound at a cut vertex**: p(B ∪ R) ≥ odd/2 + c<sub>v</sub>(B) + c<sub>v</sub>(R), with c the rooted cost of a side | `Sep.pathNumber_ge`, `pathNumber_eq_rootedCost` | `BlockBound.lean` |
 
 The bound p ≤ ⌊n/2⌋ for cacti already follows from published results (cacti are 2-degenerate,
 planar and of treewidth ≤ 2). The exact formula p = odd/2 + h extends the classical tree result

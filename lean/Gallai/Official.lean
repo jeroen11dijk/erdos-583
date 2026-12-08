@@ -188,6 +188,51 @@ theorem erdos_583_of_cactus (hG : IsCactus G) (hne : G.edgeFinset ∉ cycleSets 
     HasPathDecomp G ⌈(Fintype.card V : ℚ) / 2⌉₊ :=
   hasPathDecomp_of_le_half (pathNumber_cactus_le_half hG hne)
 
+/-- A graph whose edges form one cycle splits into two paths: one edge, and the rest. -/
+theorem pathNumber_le_two_of_cycle {u : V} {c : G.Walk u u} (hc : c.IsCycle)
+    (hE : c.edges.toFinset = G.edgeFinset) : pathNumber G ≤ 2 := by
+  cases c with
+  | nil => exact absurd hc Walk.not_isCycle_nil
+  | @cons _ v _ h p =>
+    have hp := (Walk.cons_isCycle_iff p h).mp hc
+    let P1 : GPath G := ⟨u, v, h.toWalk, h.isPath_toWalk⟩
+    let P2 : GPath G := ⟨v, u, p, hp.1⟩
+    let D : PathDecomposition G :=
+      { paths := [P1, P2]
+        nodup := by simpa [P1, P2] using hc.edges_nodup
+        covers := fun e he ↦ by
+          have : e ∈ (Walk.cons h p).edges.toFinset := hE ▸ (mem_edgeFinset.mpr he)
+          rw [List.mem_toFinset, Walk.edges_cons, List.mem_cons] at this
+          rcases this with rfl | h2
+          · exact ⟨P1, by simp, by simp [P1]⟩
+          · exact ⟨P2, by simp, h2⟩ }
+    exact pathNumber_le D
+
+/-- A graph with a cycle has at least 3 vertices. -/
+theorem three_le_card_of_cycle {u : V} {c : G.Walk u u} (hc : c.IsCycle) :
+    3 ≤ Fintype.card V := by
+  have h1 := hc.three_le_length
+  have h2 := hc.support_nodup.length_le_card
+  rw [List.length_tail, Walk.length_support] at h2
+  omega
+
+/-- Erdős 583 (official form) for a graph whose edges form one cycle: 2 ≤ ⌈n/2⌉ paths. -/
+theorem erdos_583_of_cycle (hS : G.edgeFinset ∈ cycleSets G) :
+    HasPathDecomp G ⌈(Fintype.card V : ℚ) / 2⌉₊ := by
+  classical
+  obtain ⟨u, c, hc, hE⟩ : IsCycleSet G G.edgeFinset := by simpa [cycleSets] using hS
+  rw [hasPathDecomp_iff, ceil_half]
+  have := pathNumber_le_two_of_cycle hc hE
+  have := three_le_card_of_cycle hc
+  omega
+
+/-- Erdős 583 (official form) for every cactus, a single cycle included. -/
+theorem erdos_583_of_cactus' (hG : IsCactus G) :
+    HasPathDecomp G ⌈(Fintype.card V : ℚ) / 2⌉₊ := by
+  by_cases hne : G.edgeFinset ∈ cycleSets G
+  · exact erdos_583_of_cycle hne
+  · exact erdos_583_of_cactus hG hne
+
 /-- Gallai's conjecture as a statement about pairings at vertices (`pathNumber_isLeast`): every
 connected graph has pairings with two breaks on every cycle and at most `2⌈n/2⌉` unpaired
 ends. -/

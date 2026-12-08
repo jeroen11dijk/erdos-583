@@ -55,6 +55,22 @@ Paper proof followed: vault `Areas/Algorithmics/Graph theory/Proofs/Cactus theor
   over such pairs of pairings. This is the gluing lemma of `583/explore/BLOCKS.md` in pairing
   form; it was checked there on all 8,066 cut-vertex splits of outerplanar graphs with n ≤ 9.
 
+## Done: block lower bound at a cut vertex, and single cycles (2026-12-08)
+
+`BlockBound.lean`.
+- `Transitions.card_freeAt_add_even`: the unpaired ends at `x` have the parity of `deg x` (the
+  paired edges come in pairs, `even_card_of_pairing`).
+- `Transitions.excess T U`: unpaired ends away from the roots `U`, beyond the one each odd vertex
+  must have; `rootedCost H U` is its least value over pairings with two breaks, halved.
+- `pathNumber_eq_rootedCost`: `p(G) = odd(G)/2 + rootedCost G ∅`.
+- `Sep.rootedCost_le_sup`: `c_{U+v}(B) + c_{U+v}(R) ≤ c_U(B ⊔ R)`. Away from `v` each vertex
+  lies on one side, so its unpaired ends split exactly; at `v` the term is dropped.
+- `Sep.pathNumber_ge`: `p(B ⊔ R) ≥ odd/2 + c_v(B) + c_v(R)`. Iterating over the block-cut tree
+  gives the lower bound `odd/2 + Σ_B c(B)` of `583/explore/BLOCKS.md`.
+
+`Official.lean`: `pathNumber_le_two_of_cycle` (one edge plus the rest) and
+`erdos_583_of_cactus'`, the official form for every cactus, a single cycle included.
+
 ## Done: bridge to the official statement (2026-12-08)
 
 `Official.lean` copies `IsPathSubgraph` and `IsDecomposition` verbatim from
@@ -160,7 +176,8 @@ Not done: Fan 2005 (blocks of the E-subgraph triangle-free with max degree ≤ 3
 - ~~State Gallai's conjecture in Lean, equivalent to the pairing form~~: done,
   `Official.GallaiConjecture`, `gallaiConjecture_iff_pairings`.
 - ~~Bridge to the official statement~~: done, `Official.lean`.
-- p(C_n) = 2, so `erdos_583_of_cactus` can drop the "not a single cycle" condition.
+- ~~p(C_n) ≤ 2, so the cactus corollary can drop the "not a single cycle" condition~~: done,
+  `erdos_583_of_cactus'`.
 - Beyond cacti (handover question): the transition theorem applies to every graph, so
   "find pairings with two breaks per cycle and few unpaired ends" is the general tool.
 - ~~Lovász 1968~~: done, `Lovasz.lean`, including Gallai with ≤ 1 even vertex. Theorem 2
