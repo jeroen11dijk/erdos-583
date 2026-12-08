@@ -224,4 +224,48 @@ theorem pathNumber_eq_iff :
 
 end Sep
 
+/-! ### Leaves again: how many are needed -/
+
+section Star
+
+variable {S : SimpleGraph V} [DecidableRel S.Adj] {v : V} (hst : IsStar S v)
+include hst
+
+theorem IsStar.excess_eq_zero (T : Transitions S) : T.excess {v} = 0 := by
+  unfold Transitions.excess
+  refine sum_eq_zero fun x hx ↦ ?_
+  have hxv : x ≠ v := by simpa using hx
+  rw [hst.card_freeAt T hxv]
+  have := hst.degree_le_one hxv
+  omega
+
+theorem IsStar.rootedCost_eq_zero : rootedCost S {v} = 0 := by
+  have := rootedCost_le (U := {v}) (hst.twoBreaks (Transitions.pairUp (G := S) v 0))
+  rw [hst.excess_eq_zero] at this
+  omega
+
+theorem IsStar.demand_le : demand S v ≤ S.degree v % 2 := by
+  have hk : 2 * (S.degree v / 2) ≤ S.degree v := by omega
+  have h := Gallai.demand_le (hst.twoBreaks (Transitions.pairUp (G := S) v (S.degree v / 2)))
+    (by rw [hst.excess_eq_zero, hst.rootedCost_eq_zero])
+  rw [Transitions.card_freeAt_pairUp v _ hk] at h
+  omega
+
+end Star
+
+/-- **Leaves at `v`, exactly when the formula holds.** With `L` leaves at `v`,
+`p(B ⊔ S) = odd/2 + c_v(B)` iff `D_v(B) ≤ L + ε`. In particular `L ≥ deg_B v` suffices
+(`pathNumber_leaves`), and a single leaf suffices when `D_v(B) ≤ 1`. -/
+theorem pathNumber_leaves_iff {B S : SimpleGraph V} [DecidableRel B.Adj] [DecidableRel S.Adj]
+    {v : V} (hS : Sep B S v) (hst : IsStar S v) :
+    pathNumber (B ⊔ S) = oddCount (B ⊔ S) / 2 + rootedCost B {v} ↔
+      demand B v ≤ S.degree v + (B.degree v + S.degree v) % 2 := by
+  have h := hS.pathNumber_eq_iff
+  rw [hst.rootedCost_eq_zero, add_zero] at h
+  rw [h]
+  have := hst.demand_le
+  constructor
+  · exact fun h ↦ h.1
+  · exact fun h ↦ ⟨h, by omega⟩
+
 end Gallai
