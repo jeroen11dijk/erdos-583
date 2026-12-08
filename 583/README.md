@@ -23,6 +23,8 @@ Explainer (private artifact): https://claude.ai/artifact/TcxMuaFmGy6zbG8MLgRg4n
 | 9 | 261,080 | all pass; exactly 9 need 5 paths, all semi-cliques (K9 minus ≤ 3 edges) | 693 s Python / 2 s Rust, 16 cores |
 | 10 | 11,716,571 | all pass with ≤ 5 paths (Gallai = stronger form for even n) | 4 min 48 s Rust, 16 cores (0.35 ms CPU/graph) |
 | 11 | 1,006,700,565 | all pass; exactly 20 need 6 paths, all semi-cliques (K11 minus ≤ 4 edges: 1+1+2+5+11 = 20) | 1 h 30 min Rust v2, 16 cores (2026-11-22) |
+| 12, Eulerian | 226,326,795 | all pass with ≤ 6 paths | `rs/run-euler.sh 12` |
+| 13, Eulerian | 34,214,478,949 | all pass; exactly 4 need 7 paths: K13 and K13 minus a C3, C4 or C5 (the only Eulerian graphs K13 minus ≤ 5 edges) | `rs/run-euler.sh 13`, 4,096 slices, finished 2026-12-02 |
 
 Near-cliques beyond n = 11 (`rs/results/nearclique2/`, `geng -q n j:j | complg -q | gallai verify`):
 all 371,092 graphs K_n minus j edges pass for n = 13–22 (odd n: j = k … k+3, i.e. 0–3 spare edges;

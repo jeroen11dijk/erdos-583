@@ -50,7 +50,7 @@ every decomposition it reports can be checked independently.
 | all connected, n = 10 | 11,716,571 | all split into ≤ 5 paths |
 | all connected, n = 11 | 1,006,700,565 | all pass; exactly 20 need 6 paths, all odd semi-cliques |
 | connected Eulerian (every degree even), n = 12 | 226,326,795 | all split into ≤ 6 paths |
-| connected Eulerian, n = 13 | ≈ 27 billion of ≈ 35 billion so far | no failures; 4 need 7 paths, all odd semi-cliques (run in progress) |
+| connected Eulerian, n = 13 | 34,214,478,949 | all pass; exactly 4 need 7 paths: K<sub>13</sub> and K<sub>13</sub> minus a C<sub>3</sub>, C<sub>4</sub> or C<sub>5</sub>, the only Eulerian odd semi-cliques on 13 vertices |
 | K<sub>n</sub> minus few edges, n = 13–22 | 371,092 | all pass |
 
 Eulerian graphs are the hardest case for this conjecture: the known general results draw their
