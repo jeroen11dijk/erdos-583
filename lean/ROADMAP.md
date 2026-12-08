@@ -39,6 +39,22 @@ Paper proof followed: vault `Areas/Algorithmics/Graph theory/Proofs/Cactus theor
 | `Converse.lean` | **converse** (any graph): every decomposition comes from pairings with ≥ 2 breaks per cycle and ≤ 2 unpaired ends per path. `pathNumber_isLeast`: p(G) = least (unpaired ends)/2 over such pairings |
 | `Official.lean` | **bridge to the official statement** `Erdos583.erdos_583`: `hasPathDecomp_iff` (official form with bound k ⟺ `pathNumber G ≤ k`), `statement_iff` (official statement ⟺ `GallaiConjecture`), official-form corollaries for ≤ 1 even vertex, Pyber, cacti |
 
+## Done: gluing at a cut vertex (2026-12-08)
+
+`Glue.lean`. Setting: `G = B ⊔ R` with `Sep B R v` (no vertex other than `v` has edges in both).
+- `Sep.isCycle_oneSide`: every cycle of `B ⊔ R` lies in `B` or in `R` (rotate the cycle to `v`
+  if it passes `v`; along a path whose inner vertices avoid `v`, consecutive edges stay on one
+  side).
+- `Sep.exists_split`: a pairing of `B ⊔ R` with two breaks restricts (`Transitions.toSub`) to such
+  pairings of `B` and `R` with `free(B) + free(R) ≤ free(T) + 2 min(t_B, t_R)`. At `v` the
+  `B`-edges paired across and the `R`-edges paired across are equally many (`card_cross_le`).
+- `Glue.exists_glue`: pairings of `B` and `R` with two breaks combine (`Glue.glue`: keep both, and
+  pair the i-th unpaired `B`-edge at `v` with the i-th unpaired `R`-edge, i < min) into one of
+  `B ⊔ R` with exactly `free(B) + free(R) − 2 min(t_B, t_R)` unpaired ends.
+- `Glue.pathNumber_glue`: `p(B ⊔ R)` is the least `(free(B) + free(R) − 2 min(t_B, t_R)) / 2`
+  over such pairs of pairings. This is the gluing lemma of `583/explore/BLOCKS.md` in pairing
+  form; it was checked there on all 8,066 cut-vertex splits of outerplanar graphs with n ≤ 9.
+
 ## Done: bridge to the official statement (2026-12-08)
 
 `Official.lean` copies `IsPathSubgraph` and `IsDecomposition` verbatim from
