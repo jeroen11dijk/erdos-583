@@ -121,6 +121,19 @@ path; the diamond rooted at a degree-3 vertex has c = 1, D = 1.
 For several cut vertices the demands of one block are coupled across its roots (`G?B@l[`), so
 the multi-vertex version needs joint demand sets, not one number per root.
 
+Leaves, sharpened (Lean `pathNumber_leaves_iff`): a star of L leaves has cost 0 and demand
+L mod 2, so p(B + L leaves at v) = odd/2 + c_v(B) iff D_v(B) ≤ L + ε. One leaf suffices when
+D_v(B) ≤ 1.
+
+## Dead end: count profiles at 2-vertex cuts
+
+At a 2-cut {u, w} a G-path can cross between the sides twice (side B to R at u, back to B at w),
+so joining depends on which of u, w each piece contains, and a three-piece join needs the two
+outer pieces (same side) to be vertex-disjoint. A profile made of end counts at u and w cannot
+see either. A quick test of the optimistic count formula on 2-connected graphs (n ≤ 7) matched
+p(G) at only 153 of 730 cuts. Any 2-cut gluing lemma needs path types and disjointness, which is
+the treewidth-style dynamic program, not a short formula.
+
 ## Next
 
 1. Profiles of the families from the handover (diamonds, fans, more generally 2-connected
