@@ -82,6 +82,28 @@ equals the exact p(G) for **all 4,796** outerplanar graphs with n ≤ 9.
   Anto–Basavaraju (2-degenerate graphs). Worth formalizing as a corollary of
   `pathNumber_glue`, but it is not new.
 
+## Update: the rooted Gallai bound (same day)
+
+Lean: `lean/Gallai/BlockBound.lean` proves the lower bound at one cut vertex,
+`p(B ∪ R) ≥ odd/2 + c_v(B) + c_v(R)` (`Sep.pathNumber_ge`), with `c_U` the rooted cost; it
+iterates over the block-cut tree. Also `p(G) = odd/2 + c_∅(G)` (`pathNumber_eq_rootedCost`).
+
+Computation (`rooted_gallai.py`): for every connected graph with n ≤ 7 and every root v,
+
+    c_v(G) ≤ ⌊e_in / 2⌋,     e_in = even-degree vertices other than v.
+
+No violations (4,306 rooted graphs at n = 7). But it is not new: `leaf_identity.py` checks (all
+1,554 cases with n ≤ 6), and the gluing lemma with a star shows, that for L ≥ deg v leaves at v
+
+    p(G + L leaves at v) = ⌈(oi + L) / 2⌉ + c_v(G),
+
+so with oi + L odd the rooted bound is exactly the Bonamy–Perrett ⌊n/2⌋ form for G + L leaves
+(never an odd semi-clique). The exhaustive runs to n = 11 therefore cover it for n + L ≤ 11, and
+the rooted bound at a leaf root alone already implies Gallai. A refinement that would have given
+Gallai directly, "the bound is met with t ≤ 2 ends at an even root, t = 1 at an odd root", is
+false: K7 minus a K_{1,3}, rooted at its degree-3 vertex, needs t = 3 (the other exceptions at
+n ≤ 7 are odd semi-cliques).
+
 ## Next
 
 1. Profiles of the families from the handover (diamonds, fans, more generally 2-connected
