@@ -115,8 +115,9 @@ D_v (least t reaching the cost) up to deg v. At one cut vertex, with ε = [deg_G
 
 `cut_exact.py`: agrees on all 9,928 cut-vertex splits of the outerplanar graphs with n ≤ 9, and
 no profile increases. Lean: `Gallai.Sep.pathNumber_eq_iff` (`lean/Gallai/CutExact.lean`).
-Examples: a hanging cycle has D = 2 at its root, so it is free exactly when the rest has degree
-≥ 2 at v (or ≥ 1 with v odd); the diamond rooted at a degree-3 vertex has D = 1, always free.
+Examples: a hanging cycle has c = 1 and D = 2 at its root, and D = 2 always fits (the rest has
+degree ≥ 2 at v, or degree 1 and then v is odd), so only the other side's demand can add a
+path; the diamond rooted at a degree-3 vertex has c = 1, D = 1.
 For several cut vertices the demands of one block are coupled across its roots (`G?B@l[`), so
 the multi-vertex version needs joint demand sets, not one number per root.
 
