@@ -18,3 +18,4 @@ import Gallai.LovaszPaths
 import Gallai.PyberPrep
 import Gallai.Pyber
 import Gallai.PyberMain
+import Gallai.Official

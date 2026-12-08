@@ -37,6 +37,24 @@ Paper proof followed: vault `Areas/Algorithmics/Graph theory/Proofs/Cactus theor
 | `Pyber.lean` | **Pyber's Lemma 1.1** `LDecomp.pyber_chain`: in a cycle-minimal decomposition every cycle vertex has two even neighbours on the cycle |
 | `PyberMain.lean` | **Pyber 1996**: `pyber` (even vertices induce a forest → ≤ ⌊n/2⌋ paths), `pyber_of_cycles` (every cycle has an odd vertex) |
 | `Converse.lean` | **converse** (any graph): every decomposition comes from pairings with ≥ 2 breaks per cycle and ≤ 2 unpaired ends per path. `pathNumber_isLeast`: p(G) = least (unpaired ends)/2 over such pairings |
+| `Official.lean` | **bridge to the official statement** `Erdos583.erdos_583`: `hasPathDecomp_iff` (official form with bound k ⟺ `pathNumber G ≤ k`), `statement_iff` (official statement ⟺ `GallaiConjecture`), official-form corollaries for ≤ 1 even vertex, Pyber, cacti |
+
+## Done: bridge to the official statement (2026-12-08)
+
+`Official.lean` copies `IsPathSubgraph` and `IsDecomposition` verbatim from
+google-deepmind/formal-conjectures (Apache-2.0), so nothing depends on that repository.
+- `hasPathDecomp_iff`: a `Finset G.Subgraph` of path subgraphs decomposing `G` with at most k
+  members exists iff `pathNumber G ≤ k`. Our → official: map each path to `toSubgraph` and take
+  the `toFinset`; duplicates can only shrink it, and different paths share no edge
+  (`PathDecomposition.eq_of_mem_edges`). Official → ours: choose a path for each member.
+- `ceil_half`: `⌈(n : ℚ)/2⌉₊ = (n+1)/2`.
+- `statement_iff : Statement.{u} ↔ GallaiConjecture.{u}`, where `Statement` is the official
+  theorem's proposition and `GallaiConjecture` says connected `G` → `pathNumber G ≤ (n+1)/2`.
+- `erdos_583_of_one_even`, `erdos_583_of_pyber`, `erdos_583_of_cactus`: the official conclusion
+  for these classes. The cactus one excludes a single cycle; C_n needs 2 paths, which is in
+  bounds for n ≥ 3, but `pathNumber` of a cycle is not proved yet.
+- `gallaiConjecture_iff_pairings`: the conjecture ⟺ every connected graph has pairings with two
+  breaks per cycle and `freeCount / 2 ≤ (n+1)/2` (from `pathNumber_isLeast`).
 
 ## Done: p(G) as a pairing problem (2026-12-02)
 
@@ -123,16 +141,14 @@ Not done: Fan 2005 (blocks of the E-subgraph triangle-free with max degree ≤ 3
 
 ## Next ideas
 - ~~Converse of the transition theorem~~: done, `Converse.lean`.
-- State Gallai's conjecture itself in Lean (connected `G` → `pathNumber G ≤ (n+1)/2`), and
-  prove its equivalence with the pairing form as a one-liner from `pathNumber_isLeast`.
+- ~~State Gallai's conjecture in Lean, equivalent to the pairing form~~: done,
+  `Official.GallaiConjecture`, `gallaiConjecture_iff_pairings`.
+- ~~Bridge to the official statement~~: done, `Official.lean`.
+- p(C_n) = 2, so `erdos_583_of_cactus` can drop the "not a single cycle" condition.
 - Beyond cacti (handover question): the transition theorem applies to every graph, so
   "find pairings with two breaks per cycle and few unpaired ends" is the general tool.
 - ~~Lovász 1968~~: done, `Lovasz.lean`, including Gallai with ≤ 1 even vertex. Theorem 2
   done too (`LovaszPaths.lean`). ~~Pyber 1996~~: done (`PyberMain.lean`).
-- Bridge to the official statement `Erdos583.erdos_583` (google-deepmind/formal-conjectures,
-  `FormalConjectures/ErdosProblems/583.lean`): connected G → ∃ D : Finset G.Subgraph of path
-  subgraphs decomposing G with D.card ≤ ⌈n/2⌉₊. Translate `PathDecomposition` into that form so
-  our results (≤ 1 even vertex, Pyber, cacti) can be stated against it.
 - Possibly Fan 2005 (generalises Pyber).
 - Small exhaustive results (n ≤ 11 runs) are too big for `decide`. Individual
   certificates (a given graph's decomposition) can be checked by kernel computation.
