@@ -68,6 +68,14 @@ Paper proof followed: vault `Areas/Algorithmics/Graph theory/Proofs/Cactus theor
 - `Sep.pathNumber_ge`: `p(B ⊔ R) ≥ odd/2 + c_v(B) + c_v(R)`. Iterating over the block-cut tree
   gives the lower bound `odd/2 + Σ_B c(B)` of `583/explore/BLOCKS.md`.
 
+`Leaves.lean`: `pathNumber_leaves`. A star `S` at `v` with `L ≥ deg_B v` edges, meeting `B`
+only at `v`, gives `p(B ⊔ S) = ⌈(oi + L)/2⌉ + c_v(B)` (`oi`: odd vertices of `B` other than `v`).
+Upper bound: glue an optimal rooted pairing of `B` with `Transitions.pairUp`, which pairs the
+first `2k` edges at `v` and leaves `L − 2k` free (`card_freeAt_pairUp`); pick `L − 2k` within 1
+of `t_B`. Lower bound: `pathNumber_glue` and parity (`freeCount_even`, `freeCount_eq_root`). A
+star has no cycles (`IsStar.twoBreaks`, via `IsCycle.getVert_injOn`). This makes the rooted
+bound of `583/explore/rooted_gallai.py` the `⌊n/2⌋` form for `B` plus leaves.
+
 `Official.lean`: `pathNumber_le_two_of_cycle` (one edge plus the rest) and
 `erdos_583_of_cactus'`, the official form for every cactus, a single cycle included.
 

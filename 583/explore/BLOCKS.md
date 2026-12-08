@@ -97,6 +97,7 @@ No violations (4,306 rooted graphs at n = 7). But it is not new: `leaf_identity.
 
     p(G + L leaves at v) = ⌈(oi + L) / 2⌉ + c_v(G),
 
+(proved in Lean: `Gallai.pathNumber_leaves`, `lean/Gallai/Leaves.lean`),
 so with oi + L odd the rooted bound is exactly the Bonamy–Perrett ⌊n/2⌋ form for G + L leaves
 (never an odd semi-clique). The exhaustive runs to n = 11 therefore cover it for n + L ≤ 11, and
 the rooted bound at a leaf root alone already implies Gallai. A refinement that would have given
