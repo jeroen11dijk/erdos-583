@@ -16,6 +16,8 @@ out=results/n$n
 mkdir -p "$out"
 slow=${SLOW:-500}   # log graphs needing at least this many search nodes
 bin=$PWD/target/release/gallai
+[ -x "$bin" ] || { echo "missing $bin: run 'cargo build --release' first" >&2; exit 1; }
+command -v geng >/dev/null || { echo "geng not found: install nauty (nix shell nixpkgs#nauty)" >&2; exit 1; }
 # Per-graph records (4 bytes each, geng order) go to $out/{slice}.rec. Graphs are not stored:
 # `geng -cq n slice/mod` with nauty 2.9.3 regenerates the same graphs in the same order.
 seq "$first" "$last" | xargs -P "$jobs" -I{} sh -c \

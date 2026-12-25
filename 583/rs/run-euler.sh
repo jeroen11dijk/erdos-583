@@ -17,6 +17,8 @@ last=${5:-$((mod - 1))}
 out=results/euler$n
 mkdir -p "$out"
 bin=$PWD/target/release/gallai
+[ -x "$bin" ] || { echo "missing $bin: run 'cargo build --release' first" >&2; exit 1; }
+command -v geng >/dev/null || { echo "geng not found: install nauty (nix shell nixpkgs#nauty)" >&2; exit 1; }
 m=$((n - 1))
 seq "$first" "$last" | xargs -P "$jobs" -I{} sh -c \
   "[ -s $out/{}.txt ] || { geng -q $m {}/$mod | $bin euler 2>$out/{}.gen | $bin verify --beats > $out/{}.tmp && mv $out/{}.tmp $out/{}.txt; }"

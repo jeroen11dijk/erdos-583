@@ -59,7 +59,10 @@ outerplanar graphs with n ≤ 9.
 
 The Rust verifier in `583/rs` enumerates graphs with nauty's `geng` and searches for a path
 decomposition of each. A randomised greedy runs first, with exhaustive search as a fallback, and
-every decomposition it reports can be checked independently.
+every decomposition it reports can be checked independently (`583/gallai.py` has a separate
+checker). Per-slice outputs for n ≤ 10 are committed under `583/rs/results/`; for the larger runs
+(n = 11 and the Eulerian runs, several GB) only the totals (`results/*/SUMMARY`) are, and the
+runs can be repeated with the commands below.
 
 | Graphs | Count | Result |
 |---|---|---|
@@ -121,14 +124,16 @@ Install `elan` first: with Nix, `nix profile add nixpkgs#elan`; otherwise see
 **Verifier** (`583/rs`), Rust plus nauty:
 
 ```sh
-nix shell nixpkgs#nauty         # or install nauty, which provides geng
+nix shell nixpkgs#nauty nixpkgs#cargo nixpkgs#rustc   # or install nauty (geng) and Rust
 cd 583/rs
 cargo build --release
+mv results/n9 results/n9-ours   # our results are committed; move them to rerun from scratch
 ./run.sh 9                      # all connected 9-vertex graphs, about a second on 16 cores
 ```
 
-`./run.sh n [slices jobs first last]` is resumable, and its slice ranges can be split across
-machines. `./run-euler.sh n` runs the Eulerian graphs only. Results land in `results/`, and
+It should print `graphs=261080 ok=261071 semi=9 fail=0`.
+`./run.sh n [slices jobs first last]` is resumable (finished slices are skipped), and its slice
+ranges can be split across machines. `./run-euler.sh n` runs the Eulerian graphs only. Results land in `results/`, and
 `results/*/SUMMARY` holds the totals.
 
 **Python prototype** (`583/gallai.py`): exact path numbers for small graphs, plus a certificate

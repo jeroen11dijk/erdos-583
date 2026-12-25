@@ -1,0 +1,8 @@
+n=11 slices=4096 graphs=1006700565 ok=1006700545 semi=20 fail=0 beats=623196 undecided=62822 greedy=1006700564
+# Totals of the 4,096 per-slice outputs of `./run.sh 11 4096` (2026-11-22), which are not committed
+# (3.8 GB). graphs = all connected graphs on 11 vertices; ok = split into ≤ ⌊n/2⌋ = 5 paths;
+# semi = need 6 = ⌈n/2⌉ paths, exactly the 20 odd semi-cliques (K11 minus ≤ 4 edges); fail = 0.
+# greedy = decided by the randomised greedy (one graph needed the exhaustive fallback).
+# beats / undecided: graphs whose path number is below / not proven to reach the counting lower
+# bound (diagnostics only; every graph has a decomposition within the bound either way).
+# Rerun: `./run.sh 11 4096` (about 1.5 h on 16 cores).
