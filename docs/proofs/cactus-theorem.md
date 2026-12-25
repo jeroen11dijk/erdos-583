@@ -6,8 +6,12 @@ Context: [the README](../../README.md).
 - Computer checks: `583/rs/probe/cactus.py` (exact path numbers, all cacti with n ≤ 10) and
   `583/rs/probe/cactus_split.py` (the construction, on 6,100 random cacti up to 10,000 vertices).
 - Known special cases: trees (classical, p = odd/2), unicyclic graphs (Arumugam–Suresh Suseela
-  1998) and maximum degree 3 (Masařík–Włodarczyk–Yıldız 2026). We have not found the general
-  formula in the literature, but have not ruled out that it is known.
+  1998) and maximum degree 3 (Masařík–Włodarczyk–Yıldız 2026). Arumugam–Sahul Hamid–Abraham
+  (J. Discrete Math. 2013, doi 10.1155/2013/721051), where p is the "acyclic path decomposition
+  number" π_a, has only trees, unicyclic graphs and cycles sharing one vertex (Theorem 22,
+  consistent with p = h here). Their open problem (i) asks which graphs have π = k/2 (cycles
+  allowed); for p and cacti, the answer here is: exactly those with no hanging cycle. We have not
+  found the general formula in the literature.
 
 ## Statement
 

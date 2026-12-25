@@ -37,8 +37,10 @@ The bound p ≤ ⌊n/2⌋ for cacti already follows from published results (cact
 planar and of treewidth ≤ 2). The exact formula p = odd/2 + h extends the classical tree result
 p = odd/2 by one path per hanging cycle (a cycle with exactly one vertex of degree ≥ 3). Special
 cases are known: unicyclic graphs (Arumugam–Suresh Suseela 1998) and maximum degree 3
-(Masařík–Włodarczyk–Yıldız 2026). We have not found the general formula in the literature, but
-have not yet ruled out that it is known. The pairing characterisation holds for every graph and is
+(Masařík–Włodarczyk–Yıldız 2026). Arumugam–Sahul Hamid–Abraham
+([J. Discrete Math. 2013](https://doi.org/10.1155/2013/721051)), which studies this parameter as
+the *acyclic path decomposition number* π<sub>a</sub>, has only trees, unicyclic graphs and
+cycles sharing one vertex. We have not found the general formula in the literature. The pairing characterisation holds for every graph and is
 the tool behind the cactus proof. Lovász 1968 and Pyber 1996 have also been formalised,
 independently, in [truth-mines/gallai-path-decomposition](https://github.com/truth-mines/gallai-path-decomposition)
 (Lean 4.35); as far as we know, the cactus theorem, the pairing characterisation and the
