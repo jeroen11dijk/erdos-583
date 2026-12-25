@@ -1,13 +1,13 @@
 # Gallai in Lean — roadmap
 
 Lean 4 v4.36.0 + Mathlib v4.36.0 (pinned in `lean-toolchain` / `lakefile.toml`).
-Setup on the home NixOS box: `elan` from nixpkgs (`nix profile add nixpkgs#elan`). Its
+Setup on NixOS: `elan` from nixpkgs (`nix profile add nixpkgs#elan`). Its
 toolchains are patchelf'd, so no nix-ld is needed. Prebuilt Mathlib: `lake exe cache get`.
 Check one file in ~7 s: `lake env lean Gallai/Cactus.lean`. Everything: `lake build`.
 Check that nothing hides a sorry: `#print axioms <theorem>` should list only
 `propext, Classical.choice, Quot.sound`.
 
-Paper proof followed: vault `Areas/Algorithmics/Graph theory/Proofs/Cactus theorem.md`.
+Paper proof followed: [`docs/proofs/cactus-theorem.md`](../docs/proofs/cactus-theorem.md).
 
 ## Done: the cactus theorem, no sorry anywhere (2026-12-02)
 
@@ -126,8 +126,8 @@ paths and cycles. Stronger: `lovasz_sigma` (≤ σ/2, σ = non-isolated vertices
 (connected or not): no room for cycles, so the pieces are all paths.
 
 Source: Lovász, "On covering of graphs", Tihany 1966 / Academic Press 1968, Theorem 1,
-pp. 231–234. The scan is at `~/Documents/erdos/lovasz-1968-covering.pdf`, gitignored because
-it is copyrighted. Paper proof: vault `Proofs/Lovász paths and cycles.md`.
+pp. 231–234. The paper is copyrighted, so it is not in this repository. Our write-up of the
+proof: [`docs/proofs/lovasz-1968.md`](../docs/proofs/lovasz-1968.md).
 
 Differences from the paper (all simplifications for Lean):
 - **Pieces as vertex lists** (`LDecomp`), converted to walks only once at the end. Cutting and
@@ -156,8 +156,9 @@ room for a cycle. Step: recurse on `pend G z` for an even `z`, then drop the pen
 vertex of odd degree". Neither needs connectivity.
 
 Source: L. Pyber, "Covering the edges of a connected graph by paths", JCTB 66 (1996) 152–159,
-Theorem 0 with Lemma 1.1 and Corollary 1.2. The scan is at `~/Documents/erdos/pyber-1996.pdf`,
-gitignored. Fan 2005 (`fan-2005.pdf`) generalises it, but its proof needs more machinery.
+Theorem 0 with Lemma 1.1 and Corollary 1.2. Our write-up:
+[`docs/proofs/pyber-1996.md`](../docs/proofs/pyber-1996.md). Fan 2005 generalises it, but its
+proof needs more machinery.
 
 Proof as in the paper:
 - Among Lovász decompositions with ≤ ⌊n/2⌋ pieces, take one with the fewest cycles.
@@ -174,16 +175,11 @@ opened cycle `Cs` absorbs the edge `ex` when the chain stops at an even vertex e
 
 Not done: Fan 2005 (blocks of the E-subgraph triangle-free with max degree ≤ 3).
 
-## Literature context (laptop-session check, 2026-12-02; not yet verified first-hand)
-- Computation to n = 11 is published: "On Computing the Path Number of a Graph" (ENTCS 2019,
-  ILP) covers all graphs with ≤ 11 vertices, bipartite graphs ≤ 16, regular graphs ≤ 14. The
-  ⌈n/2⌉ form to n = 11 is also on the Erdős #583 forum (Aug 2026) and in
-  github.com/Darrenus/erdos583-gallai (n = 12 running). Possibly new on our side: the ⌊n/2⌋ /
-  semi-clique form and the Eulerian n = 12/13 runs.
-- Zhang–Liu–Hong, arXiv:2611.21673: ⌊n/2⌋ for connected K5-minor-free graphs except K3 and
-  K5 − e. With Bonamy–Perrett (max degree ≤ 5), any counterexample has a K5 minor and a vertex of
-  degree ≥ 6.
-- No Lean formalisation of Lovász 1968 was found.
+## Literature context
+
+See "Related work" in the top-level [README](../README.md). In short: the ⌈n/2⌉ form is
+computer-checked for all graphs up to n = 12, and truth-mines/gallai-path-decomposition reports
+its own Lean proofs of Lovász 1968 and Pyber 1996 (MIT, Lean 4.35), done independently of ours.
 
 ## Next ideas
 - ~~Converse of the transition theorem~~: done, `Converse.lean`.
@@ -192,7 +188,7 @@ Not done: Fan 2005 (blocks of the E-subgraph triangle-free with max degree ≤ 3
 - ~~Bridge to the official statement~~: done, `Official.lean`.
 - ~~p(C_n) ≤ 2, so the cactus corollary can drop the "not a single cycle" condition~~: done,
   `erdos_583_of_cactus'`.
-- Beyond cacti (handover question): the transition theorem applies to every graph, so
+- Beyond cacti: the transition theorem applies to every graph, so
   "find pairings with two breaks per cycle and few unpaired ends" is the general tool.
 - ~~Lovász 1968~~: done, `Lovasz.lean`, including Gallai with ≤ 1 even vertex. Theorem 2
   done too (`LovaszPaths.lean`). ~~Pyber 1996~~: done (`PyberMain.lean`).

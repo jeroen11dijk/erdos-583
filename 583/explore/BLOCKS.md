@@ -1,6 +1,6 @@
 # Direction 1: blocks and the extra paths they cost (2026-12-08)
 
-Jeroen picked direction 1 from `HANDOVER.md`: find exactly when a leaf block costs an extra path.
+Direction 1 from [`OUTERPLANAR.md`](OUTERPLANAR.md): find exactly when a leaf block costs an extra path.
 The answer below goes further: an exact formula for p(G) in terms of the blocks of G, checked
 against every connected outerplanar graph with n ≤ 9.
 
@@ -48,7 +48,7 @@ equals the exact p(G) for **all 4,796** outerplanar graphs with n ≤ 9.
   - a cycle rooted anywhere: x(0) = 2, x(2) = 1, cost 1 (the hanging cycle of the cactus theorem);
   - the diamond K4 − e rooted at a degree-3 vertex: cost 1 for every t, by density (5 edges, but
     paths in 4 vertices have ≤ 3 edges, so ≥ 2 paths while parity allows 1). This is the
-    `F?ouW` exception of the handover: the old rule "all inner vertices even" missed it.
+    `F?ouW` exception of `OUTERPLANAR.md`: the old rule "all inner vertices even" missed it.
   - Among the 143 rooted 2-connected outerplanar graphs with n ≤ 7, 81 cost 0, 58 cost 1 and 4
     cost 2 (`rooted-blocks-3to7.tsv`, all 2,483 rooted 2-connected graphs with n ≤ 7).
 - **The remaining gap is balance at cut vertices.** Example `E?zW`: a diamond whose two
@@ -136,7 +136,7 @@ the treewidth-style dynamic program, not a short formula.
 
 ## Next
 
-1. Profiles of the families from the handover (diamonds, fans, more generally 2-connected
+1. Profiles of the families from `OUTERPLANAR.md` (diamonds, fans, more generally 2-connected
    outerplanar blocks) in closed form, with roots anywhere.
 2. When are all penalties 0? A sufficient condition would turn the lower bound into an exact
    formula p = odd/2 + Σ c(B) for a class strictly larger than cacti.

@@ -3,7 +3,7 @@ import Gallai.LovaszPendant
 /-!
 # Lovász 1968: every graph is `⌊n/2⌋` paths and cycles
 
-Paper: vault `Proofs/Lovász paths and cycles.md` (L. Lovász, "On covering of graphs", Theory of
+Paper: `docs/proofs/lovasz-1968.md` (L. Lovász, "On covering of graphs", Theory of
 Graphs, Tihany 1966, Academic Press 1968, Theorem 1).
 
 `lovasz_sigma`: `pcNumber G ≤ σ(G) / 2`, with `σ` the number of non-isolated vertices.

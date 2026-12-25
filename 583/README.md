@@ -4,8 +4,6 @@ Every connected graph on n vertices splits into at most ⌈n/2⌉ edge-disjoint 
 Stronger form (Bonamy–Perrett): ⌊n/2⌋, unless the graph is an odd semi-clique
 (K_{2k+1} minus at most k−1 edges).
 
-Explainer (private artifact): https://claude.ai/artifact/TcxMuaFmGy6zbG8MLgRg4n
-
 ## Files
 - `gallai.py` — search for path decompositions, independent certificate checker, drivers.
 - `gallery_data.py` → `gallery.json` — exact path numbers + decompositions for n ≤ 6 and the n = 7 extremal graphs.

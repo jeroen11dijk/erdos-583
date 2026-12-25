@@ -3,7 +3,7 @@ import Gallai.Reroute
 /-!
 # Lovász's rerouting step: the whole decomposition
 
-Paper: vault `Proofs/Lovász paths and cycles.md`, Steps 3–4.
+Paper: `docs/proofs/lovasz-1968.md`, Steps 3–4.
 
 `G'` is `G₁` without the edges `a x` for `a ∈ R`, and every neighbour of `x` is odd in `G'`.
 Then a decomposition of `G'` gives one of `G₁` with the same number of pieces

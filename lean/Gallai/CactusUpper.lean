@@ -5,7 +5,7 @@ import Gallai.FreeBreak
 /-!
 # The cactus theorem: upper bound
 
-Paper: vault `Proofs/Cactus theorem.md`, "Upper bound". We build pairings on a cactus:
+Paper: `docs/proofs/cactus-theorem.md`, "Upper bound". We build pairings on a cactus:
 * at a vertex of degree `≥ 3`: the free-break lemma, with classes = cycles;
 * at a vertex of degree 2: pair its two edges, except at one chosen vertex per hanging cycle.
 Every cycle then has two breaks (`twoBreaks`), and there are at most `odd + 2h` unpaired

@@ -3,7 +3,7 @@ import Gallai.RerouteGlobal
 /-!
 # Lovász: deleting the edges from `x` to its even neighbours
 
-Paper: vault `Proofs/Lovász paths and cycles.md`, Step 2. For a vertex `x`, `pivR G x` is the
+Paper: `docs/proofs/lovasz-1968.md`, Step 2. For a vertex `x`, `pivR G x` is the
 set of even neighbours of `x`, and `pivG G x` is `G` without the edges from `x` to them. Facts:
 * every neighbour of `x` is odd in `pivG G x` (`odd_degree_pivG`), so `LDecomp.reroute`
   applies;

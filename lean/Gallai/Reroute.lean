@@ -3,7 +3,7 @@ import Gallai.ListPieces
 /-!
 # Lovász's rerouting step: one piece
 
-Paper: vault `Proofs/Lovász paths and cycles.md`, Step 4. A path `p` of `G'` either passes
+Paper: `docs/proofs/lovasz-1968.md`, Step 4. A path `p` of `G'` either passes
 through the special vertex `x` or not. Some of its two ends (`uh`: the head, `ul`: the last
 vertex) get a new edge to `x`. Then:
 * if `x ∈ p`, split `p = A ++ x :: B`. A new edge at the head reverses `A`

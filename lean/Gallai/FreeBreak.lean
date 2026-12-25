@@ -5,7 +5,7 @@ import Mathlib.Tactic
 /-!
 # The free-break lemma
 
-Paper (vault `Proofs/Cactus theorem.md`, "Lemma (free breaks)"): at a vertex of degree
+Paper (`docs/proofs/cactus-theorem.md`, "Lemma (free breaks)"): at a vertex of degree
 `d ≥ 3`, the edges can be paired so that no pair lies inside one class (one cycle), leaving
 `d mod 2` edges unpaired.
 

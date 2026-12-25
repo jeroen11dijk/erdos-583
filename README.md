@@ -35,12 +35,25 @@ covering every edge of `G`, and `pcNumber G` the same for paths and cycles.
 
 The bound p ≤ ⌊n/2⌋ for cacti already follows from published results (cacti are 2-degenerate,
 planar and of treewidth ≤ 2). The exact formula p = odd/2 + h extends the classical tree result
-p = odd/2 by one path per hanging cycle (a cycle with exactly one vertex of degree ≥ 3). We have
-not found it in the literature, but have not yet ruled out that it is known. The pairing
-characterisation holds for every graph and is the tool behind the cactus proof. As far as we know,
-none of these, nor the theorems of Lovász and Pyber, have been formalised before. Where the Lean proofs differ from the papers (pieces as
+p = odd/2 by one path per hanging cycle (a cycle with exactly one vertex of degree ≥ 3). Special
+cases are known: unicyclic graphs (Arumugam–Suresh Suseela 1998) and maximum degree 3
+(Masařík–Włodarczyk–Yıldız 2026). We have not found the general formula in the literature, but
+have not yet ruled out that it is known. The pairing characterisation holds for every graph and is
+the tool behind the cactus proof. Lovász 1968 and Pyber 1996 have also been formalised,
+independently, in [truth-mines/gallai-path-decomposition](https://github.com/truth-mines/gallai-path-decomposition)
+(Lean 4.35); as far as we know, the cactus theorem, the pairing characterisation and the
+cut-vertex results have not.
+
+Paper versions of the proofs are in [`docs/proofs/`](docs/proofs/): the cactus theorem, and our
+write-ups of Lovász's and Pyber's proofs. Where the Lean proofs differ from the papers (pieces as
 vertex lists, rerouting without Lovász's indexed chains, a pendant vertex where Lovász subdivides
 an edge), [`lean/ROADMAP.md`](lean/ROADMAP.md) explains why.
+
+The cut-vertex results come from [`583/explore/BLOCKS.md`](583/explore/BLOCKS.md). It also has a
+**block formula**, not yet in Lean: p(G) − odd(G)/2 is the minimum, over the numbers of path
+ends each block puts at each cut vertex, of the blocks' costs plus a penalty for ends that cannot
+be paired across blocks. By computer it equals the exact path number of all 4,796 connected
+outerplanar graphs with n ≤ 9.
 
 ## Computer search
 
@@ -67,12 +80,18 @@ Our literature check, not yet verified against every source:
 
 - Gallai's ⌈n/2⌉ form is published to n = 11 ("On Computing the Path Number of a Graph", ENTCS
   2019, by integer programming; also bipartite graphs to 16 and regular graphs to 14 vertices). It
-  is also on the Erdős #583 forum, and in
-  [Darrenus/erdos583-gallai](https://github.com/Darrenus/erdos583-gallai), which reports n = 12 in
-  progress. A submission to
-  [Erdős Problem a Day](https://erdosproblemaday.com/submission/mpxvm5) (30 Nov 2026) reports the
-  same n ≤ 11 counts with a similar greedy-first search. Its code is unpublished, and the site rates
-  it partial.
+  is also on the Erdős #583 forum, in
+  [Darrenus/erdos583-gallai](https://github.com/Darrenus/erdos583-gallai), and in a submission to
+  [Erdős Problem a Day](https://erdosproblemaday.com/submission/mpxvm5) (30 Nov 2026) with the
+  same n ≤ 11 counts as ours.
+- [thefullnacho/gallai-n12](https://github.com/thefullnacho/gallai-n12) reports all
+  164,059,830,476 connected graphs on 12 vertices, checked with two independent deciders
+  (November 2026). That covers our Eulerian n = 12 run.
+- Erdős Problem a Day collects further (AI-assisted, partly Lean-checked) partial results on
+  [its #583 page](https://erdosproblemaday.com/problem/583): complete multipartite graphs,
+  graphs with many universal vertices, cut-dense graphs, and J. Williams's notes
+  ([gallaiatlas.com](https://gallaiatlas.com)) with a ⌊131n/200⌋ bound for all graphs and
+  ⌊n/2⌋ for graphs whose blocks have maximum degree ≤ 9.
 - Bonamy–Perrett settle maximum degree ≤ 5. Zhang–Liu–Hong
   ([arXiv:2611.21673](https://arxiv.org/abs/2611.21673)) prove ⌊n/2⌋ for every connected
   K<sub>5</sub>-minor-free graph except K<sub>3</sub> and K<sub>5</sub> − e. So a counterexample
@@ -80,8 +99,9 @@ Our literature check, not yet verified against every source:
 - Chu–Fan–Zhou (Discrete Math. 2026) study the path number of odd semi-cliques, the exceptions
   above.
 
-What may be new here: the ⌊n/2⌋ form with its exact semi-clique exceptions, the Eulerian runs at
-n = 12 and 13, and the Lean formalisations.
+What may be new here: the ⌊n/2⌋ form with its exact semi-clique exceptions for all graphs at
+n = 9 and 11, the Eulerian run at n = 13, the exact cactus formula, the pairing characterisation
+and the cut-vertex (block) results, and their Lean proofs.
 
 ## Getting started
 

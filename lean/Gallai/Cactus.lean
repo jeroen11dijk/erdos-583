@@ -3,7 +3,7 @@ import Gallai.Cycles
 /-!
 # The cactus theorem
 
-Vault: `Areas/Algorithmics/Graph theory/Proofs/Cactus theorem.md` (the paper proof this
+Paper: `docs/proofs/cactus-theorem.md` (the paper proof this
 file follows; section names below match it).
 
 For a cactus `G` that is not a single cycle, `p(G) = odd(G) / 2 + h(G)`, where `h` counts the

@@ -3,7 +3,7 @@ import Gallai.Lovasz
 /-!
 # Lovász 1968, Theorem 2: `u/2 + g − 1` paths
 
-Paper: vault `Proofs/Lovász paths and cycles.md` (L. Lovász, "On covering of graphs", Theorem 2).
+Paper: `docs/proofs/lovasz-1968.md` (L. Lovász, "On covering of graphs", Theorem 2).
 
 `lovasz_paths`: a graph with `u` odd and `g ≥ 1` even vertices splits into at most
 `u/2 + g − 1` paths.

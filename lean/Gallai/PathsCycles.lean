@@ -165,7 +165,7 @@ theorem half_le_pcNumber (h : #({v | Even (G.degree v)} : Finset V) ≤ 1) :
 
 /-! ### Lovász's induction: setting and base case
 
-Paper: vault `Proofs/Lovász paths and cycles.md`. Claim: `pcNumber G ≤ σ(G) / 2` with `σ` the
+Paper: `docs/proofs/lovasz-1968.md`. Claim: `pcNumber G ≤ σ(G) / 2` with `σ` the
 number of non-isolated vertices, by induction on `λ(G) = 2|E| − σ(G)`. -/
 
 variable (G) in
